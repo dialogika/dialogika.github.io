@@ -76,7 +76,7 @@ class Header extends HTMLElement {
               <li><a href="../event/">Event</a></li>
                 <li><a href="../intern">Internship</a></li>
                 <li><a href="javascript:void(0)" onclick="return false;">Shop</a></li> 
-                <li><a href="../blog">Blog</a></li>
+                <li><a href="../blog-dialogika">Blog</a></li>
                 <li><a href="javascript:void(0)" onclick="return false;">Service</a></li> 
               </ul>
             </li>
