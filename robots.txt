@@ -1,9 +1,7 @@
-# *
+# Aturan untuk semua mesin pencari
 User-agent: *
 Allow: /
 
-# Host
-Host: https://www.dialogika.co/blog
-
-# Sitemaps
+# Daftar halaman situs utama & blog
 Sitemap: https://www.dialogika.co/sitemap.xml
+Sitemap: https://www.dialogika.co/blog/sitemap.xml

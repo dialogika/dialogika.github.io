@@ -405,7 +405,7 @@ class Footer extends HTMLElement {
                 <li class="clearfix">
                   <img loading="lazy" src="https://i.pinimg.com/736x/c6/f9/78/c6f978feb7a8f99fb4df7753983d7e63.jpg" alt="3 Kemampuan Komunikasi Dalam Dunia Kerja" class="rounded ig-post float-left" style="margin-right: 10px;width: 70px;height: 70px; object-fit: cover; border-radius: 10px;">
                   <div class="post float-left">
-                    <a target="__blank" href="https://www.dialogika.co/blog-dialogika/blog/3-kemampuan-komunikasi-dalam-dunia-kerja-yang-paling-diperlukan-rugi-kalau-gak-tahu-teori-komunikasi-organisasi.html">3 Kemampuan Komunikasi Dalam Dunia Kerja yang Paling Diperlukan, Rugi Kalau Gak Tahu!</a>
+                    <a target="__blank" href="https://www.dialogika.co/blog/3-kemampuan-komunikasi-dalam-dunia-kerja-yang-paling-diperlukan-rugi-kalau-gak-tahu-teori-komunikasi-organisasi">3 Kemampuan Komunikasi Dalam Dunia Kerja yang Paling Diperlukan, Rugi Kalau Gak Tahu!</a>
                     <div class="date"><i class="bx bx-calendar" aria-hidden="true"></i> Oct 25, 2026</div>
                   </div>
                 </li>
