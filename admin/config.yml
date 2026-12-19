@@ -1,0 +1,20 @@
+backend:
+  name: github
+  repo: dialogika/dialogika.github.io
+  branch: Coba-controller-web
+
+media_folder: assets/img/uploads
+public_folder: /assets/img/uploads
+
+collections:
+  - name: site-content
+    label: Konten Website
+    files:
+      - name: main-content
+        label: Konten & Tampilan Utama
+        file: data/content.json
+        fields:
+          - { label: "Judul Hero", name: "heroTitle", widget: "string" }
+          - { label: "Subjudul Hero", name: "heroSubtitle", widget: "string" }
+          - { label: "Warna Aksen", name: "accentColor", widget: "string", pattern: ["^#[0-9A-Fa-f]{6}$", "Gunakan format HEX #RRGGBB"] }
+          - { label: "Email Kontak", name: "contactEmail", widget: "string" }

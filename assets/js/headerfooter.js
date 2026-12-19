@@ -11,7 +11,7 @@ class Header extends HTMLElement {
   <div id="topbar" class="d-flex align-items-center fixed-top">
     <div class="container d-flex justify-content-between">
       <div class="contact-info d-flex align-items-center">
-        <i class="bi bi-envelope"></i> <a href="mailto:admin@dialogika.co">admin@dialogika.co</a>
+        <i class="bi bi-envelope"></i> <a data-field="contactEmail" href="mailto:admin@dialogika.co">admin@dialogika.co</a>
         <i class="bi bi-phone"></i> +62 851 6299 2597
       </div>
       <div class="d-none d-lg-flex social-links align-items-center">
@@ -250,7 +250,7 @@ class Footer extends HTMLElement {
           <div class="social-link d-flex mt-3">
             <a href="https://wa.me/6285162992597"
               class="text-light d-flex align-items-center justify-content-center"><i class="bx bxl-whatsapp"></i></a>
-            <a href="mailto:hello@dialogika.co" class="d-flex align-items-center justify-content-center"><i
+            <a data-field="contactEmail" href="mailto:hello@dialogika.co" class="d-flex align-items-center justify-content-center"><i
                 class="bi bi-envelope-at-fill"></i></a>
           </div>
           <hr />
@@ -259,7 +259,7 @@ class Footer extends HTMLElement {
           <p>
             <strong>Phone:</strong> +62 851-6299-2597<br>
             <strong>Whatsapp: </strong> +62 857-8000-7799<br>
-            <strong>Email:</strong> hello@dialogika.co<br>
+            <strong>Email:</strong> <span data-field="contactEmail">hello@dialogika.co</span><br>
           </p>
           <br><br>
           <h4 class="d-flex justify-content-between">Follow Us<i class='bx bx-chevron-down d-md-none'></i></h4>

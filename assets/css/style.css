@@ -577,7 +577,7 @@ h6 {
   font-weight: 800;
   line-height: 1.1;
   text-transform: uppercase;
-  color: #0b2b6a;
+  color: var(--accent, #0b2b6a);
 }
 
 #hero h2 {
