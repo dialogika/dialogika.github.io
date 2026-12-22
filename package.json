@@ -1,0 +1,13 @@
+{
+  "name": "dialogika-homepage",
+  "private": true,
+  "description": "Build tooling untuk compile Tailwind CSS homepage Dialogika",
+  "scripts": {
+    "build:css": "tailwindcss -c tailwind.config.js -i ./assets/css/homepage.src.css -o ./assets/css/homepage.css --minify"
+  },
+  "devDependencies": {
+    "@tailwindcss/container-queries": "^0.1.1",
+    "@tailwindcss/forms": "^0.5.10",
+    "tailwindcss": "^3.4.17"
+  }
+}
