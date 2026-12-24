@@ -210,41 +210,62 @@
                 class="bg-surface text-on-surface rounded-md shadow-xl border border-outline-variant p-3 flex flex-col gap-1">
                 <span
                   class="px-3 pt-1 pb-1 font-label text-label-sm uppercase tracking-wider text-secondary">Online</span>
-                <a href="#program" onclick="filterPrograms('online', document.getElementById('tab-online'))"
+                <a href="program/basic-play.html"
                   class="px-3 py-1.5 rounded-sm hover:bg-surface-container-low font-body text-body-sm text-on-surface">Basic
                   Play</a>
-                <a href="#program" onclick="filterPrograms('online', document.getElementById('tab-online'))"
+                <a href="program/basic-class.html"
                   class="px-3 py-1.5 rounded-sm hover:bg-surface-container-low font-body text-body-sm text-on-surface flex items-center justify-between">
                   <span>Basic Class</span>
                   <span class="px-2 py-0.5 rounded-full bg-accent text-on-accent font-label text-label-sm">Best
                     Buy</span>
                 </a>
-                <a href="#program" onclick="filterPrograms('kids', document.getElementById('tab-kids'))"
+                <a href="program/kids-play.html"
                   class="px-3 py-1.5 rounded-sm hover:bg-surface-container-low font-body text-body-sm text-on-surface">Kids
-                  Play &amp; Kids Class</a>
+                  Play</a>
+                <a href="program/kids-class.html"
+                  class="px-3 py-1.5 rounded-sm hover:bg-surface-container-low font-body text-body-sm text-on-surface flex items-center justify-between">
+                  <span>Kids Class</span>
+                  <span class="px-2 py-0.5 rounded-full bg-accent text-on-accent font-label text-label-sm">Best
+                    Buy</span>
+                </a>
                 <span
                   class="px-3 pt-2 pb-1 font-label text-label-sm uppercase tracking-wider text-secondary border-t border-outline-variant mt-1">Offline</span>
-                <a href="#program" onclick="filterPrograms('offline', document.getElementById('tab-offline'))"
+                <a href="program/first-class.html"
                   class="px-3 py-1.5 rounded-sm hover:bg-surface-container-low font-body text-body-sm text-on-surface flex items-center justify-between">
                   <span>First Class</span>
                   <span
                     class="px-2 py-0.5 rounded-full bg-primary-container text-primary font-label text-label-sm">Best
                     Buy</span>
                 </a>
-                <a href="#program" onclick="filterPrograms('offline', document.getElementById('tab-offline'))"
+                <a href="program/first-lite.html"
                   class="px-3 py-1.5 rounded-sm hover:bg-surface-container-low font-body text-body-sm text-on-surface">First
-                  Lite &amp; First Kids</a>
-                <a href="#program" onclick="filterPrograms('offline', document.getElementById('tab-offline'))"
+                  Lite</a>
+                <a href="program/first-kids.html"
+                  class="px-3 py-1.5 rounded-sm hover:bg-surface-container-low font-body text-body-sm text-on-surface">First
+                  Kids</a>
+                <a href="program/first-private.html"
                   class="px-3 py-1.5 rounded-sm hover:bg-surface-container-low font-body text-body-sm text-on-surface">First
                   Private</a>
-                <span
-                  class="px-3 pt-2 pb-1 font-label text-label-sm uppercase tracking-wider text-on-surface-variant border-t border-outline-variant mt-1">Area:
-                  Yogyakarta, Bintaro, Solo, Pontianak, Surabaya</span>
+                <div class="px-3 pt-2 pb-1 border-t border-outline-variant mt-1 flex flex-col gap-1">
+                  <span class="font-label text-label-sm uppercase tracking-wider text-on-surface-variant">Area</span>
+                  <div class="flex flex-wrap gap-1 font-body text-label-sm">
+                    <a href="program/index-jogja.html"
+                      class="px-2 py-0.5 rounded-full bg-surface-container-low text-on-surface-variant hover:text-secondary">Yogyakarta</a>
+                    <a href="program/index-tangsel.html"
+                      class="px-2 py-0.5 rounded-full bg-surface-container-low text-on-surface-variant hover:text-secondary">Bintaro</a>
+                    <a href="program/index-solo.html"
+                      class="px-2 py-0.5 rounded-full bg-surface-container-low text-on-surface-variant hover:text-secondary">Solo</a>
+                    <a href="program/index-banjarbaru.html"
+                      class="px-2 py-0.5 rounded-full bg-surface-container-low text-on-surface-variant hover:text-secondary">Pontianak</a>
+                    <a href="program/index-surabaya.html"
+                      class="px-2 py-0.5 rounded-full bg-surface-container-low text-on-surface-variant hover:text-secondary">Surabaya</a>
+                  </div>
+                </div>
               </div>
             </div>
           </div>
           <a href="https://www.dialogika.co/sertifikasi/" class="hover:text-secondary transition-colors">Sertifikasi</a>
-          <a href="#program" onclick="filterPrograms('corporate', document.getElementById('tab-corporate'))"
+          <a href="https://www.dialogika.co/corporate/"
             class="hover:text-secondary transition-colors">Corporate</a>
           <div class="relative group">
             <button type="button"
@@ -663,12 +684,12 @@
                 </div>
               </div>
               <div class="px-3.5 pb-3.5 lg:px-6 lg:pb-6 lg:pt-0">
-                <button type="button" onclick="openRegisterModal('First Class — Offline')"
+                <a href="program/first-class.html"
                   class="w-full lg:w-auto inline-flex items-center justify-center lg:justify-start gap-1.5 lg:gap-2 px-3.5 lg:px-4 py-2 rounded-full bg-primary text-on-primary lg:bg-surface-container-low lg:text-primary lg:group-hover:bg-primary lg:group-hover:text-on-primary font-label text-label-sm lg:text-label-md transition-colors duration-200 lg:self-start cursor-pointer">
                   <span>Daftar Program</span>
                   <span
                     class="material-symbols-outlined text-body-sm lg:text-body-md lg:group-hover:translate-x-1 transition-transform duration-200">arrow_forward</span>
-                </button>
+                </a>
               </div>
             </article>
 
@@ -718,12 +739,12 @@
                 </div>
               </div>
               <div class="px-3.5 pb-3.5 lg:px-6 lg:pb-6 lg:pt-0">
-                <button type="button" onclick="openRegisterModal('Basic Class — Online')"
+                <a href="program/basic-class.html"
                   class="w-full lg:w-auto inline-flex items-center justify-center lg:justify-start gap-1.5 lg:gap-2 px-3.5 lg:px-4 py-2 rounded-full bg-surface-container-low text-primary lg:group-hover:bg-primary lg:group-hover:text-on-primary font-label text-label-sm lg:text-label-md transition-colors duration-200 lg:self-start cursor-pointer">
                   <span>Daftar Program</span>
                   <span
                     class="material-symbols-outlined text-body-sm lg:text-body-md lg:group-hover:translate-x-1 transition-transform duration-200">arrow_forward</span>
-                </button>
+                </a>
               </div>
             </article>
 
@@ -772,12 +793,12 @@
                 </div>
               </div>
               <div class="px-3.5 pb-3.5 lg:px-6 lg:pb-6 lg:pt-0">
-                <button type="button" onclick="openRegisterModal('First Kids &amp; Kids Plus')"
+                <a href="program/first-kids.html"
                   class="w-full lg:w-auto inline-flex items-center justify-center lg:justify-start gap-1.5 lg:gap-2 px-3.5 lg:px-4 py-2 rounded-full bg-surface-container-low text-primary lg:group-hover:bg-primary lg:group-hover:text-on-primary font-label text-label-sm lg:text-label-md transition-colors duration-200 lg:self-start cursor-pointer">
                   <span>Daftar Program</span>
                   <span
                     class="material-symbols-outlined text-body-sm lg:text-body-md lg:group-hover:translate-x-1 transition-transform duration-200">arrow_forward</span>
-                </button>
+                </a>
               </div>
             </article>
 
@@ -828,12 +849,12 @@
                 </div>
               </div>
               <div class="px-3.5 pb-3.5 lg:px-6 lg:pb-6 lg:pt-0">
-                <button type="button" onclick="openRegisterModal('First Private 1-on-1')"
+                <a href="program/first-private.html"
                   class="w-full lg:w-auto inline-flex items-center justify-center lg:justify-start gap-1.5 lg:gap-2 px-3.5 lg:px-4 py-2 rounded-full bg-surface-container-low text-primary lg:group-hover:bg-primary lg:group-hover:text-on-primary font-label text-label-sm lg:text-label-md transition-colors duration-200 lg:self-start cursor-pointer">
                   <span>Daftar Program</span>
                   <span
                     class="material-symbols-outlined text-body-sm lg:text-body-md lg:group-hover:translate-x-1 transition-transform duration-200">arrow_forward</span>
-                </button>
+                </a>
               </div>
             </article>
 
@@ -882,12 +903,12 @@
                 </div>
               </div>
               <div class="px-3.5 pb-3.5 lg:px-6 lg:pb-6 lg:pt-0">
-                <button type="button" onclick="openRegisterModal('Corporate In-House')"
+                <a href="https://www.dialogika.co/corporate/"
                   class="w-full lg:w-auto inline-flex items-center justify-center lg:justify-start gap-1.5 lg:gap-2 px-3.5 lg:px-4 py-2 rounded-full bg-surface-container-low text-primary lg:group-hover:bg-primary lg:group-hover:text-on-primary font-label text-label-sm lg:text-label-md transition-colors duration-200 lg:self-start cursor-pointer">
                   <span>Request Penawaran</span>
                   <span
                     class="material-symbols-outlined text-body-sm lg:text-body-md lg:group-hover:translate-x-1 transition-transform duration-200">arrow_forward</span>
-                </button>
+                </a>
               </div>
             </article>
 
@@ -936,12 +957,12 @@
                 </div>
               </div>
               <div class="px-3.5 pb-3.5 lg:px-6 lg:pb-6 lg:pt-0">
-                <button type="button" onclick="openRegisterModal('Basic Play &amp; Kids Play')"
+                <a href="program/basic-play.html"
                   class="w-full lg:w-auto inline-flex items-center justify-center lg:justify-start gap-1.5 lg:gap-2 px-3.5 lg:px-4 py-2 rounded-full bg-surface-container-low text-primary lg:group-hover:bg-primary lg:group-hover:text-on-primary font-label text-label-sm lg:text-label-md transition-colors duration-200 lg:self-start cursor-pointer">
                   <span>Gabung Kelas</span>
                   <span
                     class="material-symbols-outlined text-body-sm lg:text-body-md lg:group-hover:translate-x-1 transition-transform duration-200">arrow_forward</span>
-                </button>
+                </a>
               </div>
             </article>
           </div>
@@ -1878,48 +1899,62 @@
             </summary>
             <div class="pl-3 pr-1 py-1.5 flex flex-col gap-1 border-l-2 border-outline-variant ml-3 mt-1">
               <span class="px-2 py-0.5 font-label text-label-sm uppercase tracking-wider text-secondary">Online</span>
-              <a href="#program"
-                onclick="filterPrograms('online', document.getElementById('tab-online')); toggleMobileDrawer(false);"
+              <a href="program/basic-play.html" onclick="toggleMobileDrawer(false);"
                 class="px-2 py-1.5 rounded-sm hover:bg-surface-container-low font-body text-body-sm text-on-surface">Basic
                 Play</a>
-              <a href="#program"
-                onclick="filterPrograms('online', document.getElementById('tab-online')); toggleMobileDrawer(false);"
+              <a href="program/basic-class.html" onclick="toggleMobileDrawer(false);"
                 class="px-2 py-1.5 rounded-sm hover:bg-surface-container-low font-body text-body-sm text-on-surface flex items-center justify-between gap-2">
                 <span>Basic Class</span>
                 <span class="px-2 py-0.5 rounded-full bg-accent text-on-accent font-label text-label-sm">Best Buy</span>
               </a>
-              <a href="#program"
-                onclick="filterPrograms('kids', document.getElementById('tab-kids')); toggleMobileDrawer(false);"
+              <a href="program/kids-play.html" onclick="toggleMobileDrawer(false);"
                 class="px-2 py-1.5 rounded-sm hover:bg-surface-container-low font-body text-body-sm text-on-surface">Kids
-                Play &amp; Kids Class</a>
+                Play</a>
+              <a href="program/kids-class.html" onclick="toggleMobileDrawer(false);"
+                class="px-2 py-1.5 rounded-sm hover:bg-surface-container-low font-body text-body-sm text-on-surface flex items-center justify-between gap-2">
+                <span>Kids Class</span>
+                <span class="px-2 py-0.5 rounded-full bg-accent text-on-accent font-label text-label-sm">Best Buy</span>
+              </a>
 
               <span
                 class="px-2 pt-2 pb-0.5 font-label text-label-sm uppercase tracking-wider text-secondary border-t border-outline-variant mt-1">Offline</span>
-              <a href="#program"
-                onclick="filterPrograms('offline', document.getElementById('tab-offline')); toggleMobileDrawer(false);"
+              <a href="program/first-class.html" onclick="toggleMobileDrawer(false);"
                 class="px-2 py-1.5 rounded-sm hover:bg-surface-container-low font-body text-body-sm text-on-surface flex items-center justify-between gap-2">
                 <span>First Class</span>
                 <span
                   class="px-2 py-0.5 rounded-full bg-primary-container text-primary font-label text-label-sm">Best
                   Buy</span>
               </a>
-              <a href="#program"
-                onclick="filterPrograms('offline', document.getElementById('tab-offline')); toggleMobileDrawer(false);"
+              <a href="program/first-lite.html" onclick="toggleMobileDrawer(false);"
                 class="px-2 py-1.5 rounded-sm hover:bg-surface-container-low font-body text-body-sm text-on-surface">First
-                Lite &amp; First Kids</a>
-              <a href="#program"
-                onclick="filterPrograms('offline', document.getElementById('tab-offline')); toggleMobileDrawer(false);"
+                Lite</a>
+              <a href="program/first-kids.html" onclick="toggleMobileDrawer(false);"
+                class="px-2 py-1.5 rounded-sm hover:bg-surface-container-low font-body text-body-sm text-on-surface">First
+                Kids</a>
+              <a href="program/first-private.html" onclick="toggleMobileDrawer(false);"
                 class="px-2 py-1.5 rounded-sm hover:bg-surface-container-low font-body text-body-sm text-on-surface">First
                 Private</a>
-              <span class="px-2 pt-1.5 font-body text-label-sm text-on-surface-variant border-t border-outline-variant mt-1">Area:
-                Yogyakarta, Bintaro, Solo, Pontianak, Surabaya</span>
+              <div class="px-2 pt-1.5 border-t border-outline-variant mt-1 flex flex-col gap-1">
+                <span class="font-label text-label-sm uppercase tracking-wider text-on-surface-variant">Area</span>
+                <div class="flex flex-wrap gap-1 font-body text-label-sm">
+                  <a href="program/index-jogja.html" onclick="toggleMobileDrawer(false);"
+                    class="px-2 py-0.5 rounded-full bg-surface-container-low text-on-surface-variant hover:text-secondary">Yogyakarta</a>
+                  <a href="program/index-tangsel.html" onclick="toggleMobileDrawer(false);"
+                    class="px-2 py-0.5 rounded-full bg-surface-container-low text-on-surface-variant hover:text-secondary">Bintaro</a>
+                  <a href="program/index-solo.html" onclick="toggleMobileDrawer(false);"
+                    class="px-2 py-0.5 rounded-full bg-surface-container-low text-on-surface-variant hover:text-secondary">Solo</a>
+                  <a href="program/index-banjarbaru.html" onclick="toggleMobileDrawer(false);"
+                    class="px-2 py-0.5 rounded-full bg-surface-container-low text-on-surface-variant hover:text-secondary">Pontianak</a>
+                  <a href="program/index-surabaya.html" onclick="toggleMobileDrawer(false);"
+                    class="px-2 py-0.5 rounded-full bg-surface-container-low text-on-surface-variant hover:text-secondary">Surabaya</a>
+                </div>
+              </div>
             </div>
           </details>
 
           <a href="https://www.dialogika.co/sertifikasi/" onclick="toggleMobileDrawer(false)"
             class="px-3 py-2 rounded-sm hover:bg-surface-container-low">Sertifikasi</a>
-          <a href="#program"
-            onclick="filterPrograms('corporate', document.getElementById('tab-corporate')); toggleMobileDrawer(false);"
+          <a href="https://www.dialogika.co/corporate/" onclick="toggleMobileDrawer(false)"
             class="px-3 py-2 rounded-sm hover:bg-surface-container-low">Corporate</a>
 
           <!-- More Accordion -->
