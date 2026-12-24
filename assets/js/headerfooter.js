@@ -6,215 +6,116 @@ class Header extends HTMLElement {
 
   connectedCallback() {
     this.innerHTML = `
-
-  <!-- ======= Top Bar ======= -->
-  <div id="topbar" class="d-flex align-items-center fixed-top">
-    <div class="container d-flex justify-content-between">
-      <div class="contact-info d-flex align-items-center">
-        <i class="bi bi-envelope"></i> <a href="mailto:admin@dialogika.co">admin@dialogika.co</a>
-        <i class="bi bi-phone"></i> +62 851 6299 2597
-      </div>
-      <div class="d-none d-lg-flex social-links align-items-center">
-        <a href="https://x.com/dialogika_co" class="twitter"><i class="bi bi-twitter"></i></a>
-        <a href="https://www.facebook.com/dialogika.co" class="facebook"><i class="bi bi-facebook"></i></a>
-        <a href="https://www.instagram.com/dialogika.co" class="instagram"><i class="bi bi-instagram"></i></a>
-        <a href="https://www.linkedin.com/company/dialogika" class="linkedin"><i class="bi bi-linkedin"></i></i></a>
-      </div>
-    </div>
-  </div>
-
-    <!-- ======= Header ======= -->
-    <header id="header" class="fixed-top">
-      <div class="container d-flex align-items-center">
-
-        <a href="../index.html" class="logo me-auto"><img src="https://www.dialogika.co/assets/img/logo.webp" alt="" class="img-fluid"></a>
-
-        <nav id="navbar" class="navbar order-last order-lg-0">
-          <ul class="navbar-desktop-list">
-            <li><a class="nav-link scrollto active" href="../index.html">Home</a></li>
-            <li class="dropdown"><a href="../program"><span>Program</span> <i class="bi bi-chevron-down"></i></a>
-              <ul>
-                <li class="dropdown"><a href="#"><span>Online</span> <i class="bi bi-chevron-right"></i></a>
-                  <ul>
-                    <li><a href="../program/basic-play.html">Basic Play </a></li>
-                    <li><a href="../program/basic-class.html">Basic Class <span class="badge rounded-pill text-bg-success">Best Buy</span></a></li>
-                    <!-- <li><a href="../program/basic-private.html">Basic Private</a></li> -->
-                    <li><hr/></li>
-                    <li><a href="../program/kids-play.html">Kids Play</a></li>
-                    <li><a href="../program/kids-class.html">Kids Class<span class="badge rounded-pill text-bg-success">Best Buy</span></a></li>
-                    <!-- <li><a href="../program/kids-private.html">Kids Private</a></li> -->
-                  </ul>
-                </li>
-                <li class="dropdown"><a href="#"><span>Offline</span> <i class="bi bi-chevron-right"></i></a>
-                  <ul>
-                    <li><a href="../program/first-class.html">First Class <span class="badge rounded-pill text-bg-success">Best Buy</span></a></li>
-                    <li><a href="../program/first-lite.html">First Lite</a></li>
-                    <li><a href="../program/first-kids.html">First Kids</a></li>
-                    <li><hr/></li>
-                    <li><a href="../program/first-private.html">First Private</a></li>
-                  </ul>
-                </li>
-                <li><hr/></li>
-                <li class="dropdown"><a disabled><span>Area</span> <i class="bi bi-chevron-right"></i></a>
-                  <ul>
-                    <li><a href="../program/index-jogja.html">Yogyakarta</a></li>
-                    <li><a href="../program/index-tangsel.html">Bintaro</a></li>
-                    <li><a href="../program/index-solo.html">Solo</a></li>
-                    <li><a href="../program/index-banjarbaru.html">Pontianak</a></li>
-                    <li><a href="../program/index-surabaya.html">
-                      <span>Surabaya</span></a>
-                    </li>
-                  </ul>
-                </li>
-              </ul>
-            </li>
-            <li><a class="nav-link scrollto" href="https://www.dialogika.co/sertifikasi/">Sertifikasi</a></li>
-            <li><a class="nav-link scrollto" href="../corporate/">Corporate</a></li>
-            <li class="dropdown" style="color: #0b2b6a"><a disabled><span>More</span> <i class="bi bi-chevron-down"></i></a>
-            <ul>
-              <li><a href="../about">About Us</a></li>
-              <li><a href="../event/">Event</a></li>
-                <li><a href="../intern">Internship</a></li>
-                <li><a href="javascript:void(0)" onclick="return false;">Shop</a></li> 
-                <li><a href="../blog">Blog</a></li>
-                <li><a href="javascript:void(0)" onclick="return false;">Service</a></li> 
-              </ul>
-            </li>
-            
-          </ul>
-          <i class="bi bi-list d-block d-md-none" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar"></i>
-        </nav><!-- .navbar -->
-
-        <a href="#contact" class="appointment-btn">Daftar <span class="d-md-inline">Sekarang</span></a>
-
-      </div>
-    </header><!-- End Header -->
-
-  <!-- ======= Mobile Nav ======= -->
-  <nav class="navbar-canvas fixed-top">
-  <div class="container-fluid">
-    <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
-      <div class="offcanvas-header">
-        <a href="../index.html">
-          <img src="../assets/img/logo.webp" class="offcanvas-title" id="offcanvasNavbarLabel"/>
-        </a>
-        <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
-      </div>
-      <div class="offcanvas-body">
-        <a href="#hero"><div class="card"><div class="card-body">Home</div></div></a>
-        <div class="card">
-          <a href="#program-collapse" data-bs-toggle="collapse">
-            <div class="card-body d-flex justify-content-between">
-              <span>Program</span>
-              <i class='bx bxs-chevron-down bx-tada'></i>
-            </div>
-          </a>
-          <div class="collapse" id="program-collapse">
-            <div class="card">
-              <a href="#program-online" data-bs-toggle="collapse">
-                <div class="card-body d-flex justify-content-between">
-                  <span>Online</span>
-                  <i class='bx bxs-chevron-down bx-tada'></i>
-                </div>
-              </a>
-              <div class="collapse" id="program-online">
-                <a href="../program/basic-play.html"><div class="card card-body">Basic Play</div></a>
-                <a href="../program/basic-class.html">
-                  <div class="card card-body">
-                    <div class="justify-content-between d-flex">
-                      <span>Basic Class</span>
-                      <span class="badge bg-warning rounded-pill text-dark">Best Buy</span>
-                    </div>
-                  </div>
-                </a>
-                <!-- <a href="../program/basic-private.html"><div class="card card-body">Basic Private</div></a> -->
-                <hr/>
-                <a href="../program/kids-play.html"><div class="card card-body">Kids Play</div></a>
-                <a href="../program/kids-class.html">
-                  <div class="card card-body">
-                    <div class="justify-content-between d-flex">
-                      <span>Kids Class</span>
-                      <span class="badge bg-info rounded-pill">Best Buy</span>
-                    </div>
-                  </div>
-                </a>
-                <!-- <a href="../program/kids-plus.html"><div class="card card-body">Kids Private</div></a> -->
+      <style>
+        main-header { display:block; --dlg-primary:#0B2B6A; --dlg-secondary:#0F61A8; --dlg-accent:#F9C62E; --dlg-text:#151E2F; }
+        .dlg-header-root { position:relative; z-index:1000; font-family:'Poppins','Open Sans',sans-serif; }
+        .dlg-topbar { height:40px; background:var(--dlg-primary); color:#fff; border-bottom:1px solid rgba(255,255,255,.10); }
+        .dlg-topbar-inner { max-width:1280px; height:40px; margin:auto; padding:0 24px; display:flex; align-items:center; justify-content:space-between; font-size:13px; }
+        .dlg-topbar a { color:#DAE2FF; text-decoration:none; }
+        .dlg-topbar a:hover { color:var(--dlg-accent); }
+        .dlg-topbar-contact,.dlg-topbar-social { display:flex; align-items:center; gap:24px; }
+        .dlg-topbar-social { gap:16px; font-size:12px; }
+        .dlg-nav { position:sticky; top:0; z-index:999; background:#fff; border-bottom:1px solid #DAE2FA; box-shadow:0 2px 15px rgba(25,119,204,.10); }
+        .dlg-nav-inner { max-width:1280px; min-height:76px; margin:auto; padding:10px 24px; display:flex; align-items:center; justify-content:space-between; gap:24px; }
+        .dlg-logo { display:inline-flex; align-items:center; flex-shrink:0; }
+        .dlg-logo img { width:158px; max-height:56px; object-fit:contain; }
+        .dlg-desktop { display:flex; align-items:center; gap:5px; }
+        .dlg-desktop > a,.dlg-drop-trigger { color:var(--dlg-text); text-decoration:none; font-size:14px; font-weight:600; padding:10px 12px; border-radius:8px; }
+        .dlg-desktop > a:hover,.dlg-drop-trigger:hover { color:var(--dlg-secondary); background:#EFF5FF; }
+        .dlg-drop { position:relative; }
+        .dlg-drop-menu { visibility:hidden; opacity:0; transform:translateY(6px); transition:.15s; position:absolute; top:100%; left:0; min-width:220px; padding:8px; background:#fff; border:1px solid #DAE2FA; border-radius:12px; box-shadow:0 12px 32px rgba(11,43,106,.14); }
+        .dlg-drop:hover .dlg-drop-menu { visibility:visible; opacity:1; transform:translateY(0); }
+        .dlg-drop-menu a { display:flex; align-items:center; justify-content:space-between; gap:12px; color:var(--dlg-text); text-decoration:none; font-size:13px; padding:9px 10px; border-radius:7px; }
+        .dlg-drop-menu a:hover { color:var(--dlg-primary); background:#F1F7FD; }
+        .dlg-sub-label { display:block; padding:7px 10px 4px; color:var(--dlg-secondary); font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.08em; }
+        .dlg-badge { padding:3px 8px; border-radius:999px; background:#F9C62E; color:#151E2F; font-size:11px; font-weight:700; white-space:nowrap; }
+        .dlg-actions { display:flex; align-items:center; gap:10px; flex-shrink:0; }
+        .dlg-register { padding:10px 18px; border-radius:999px; background:var(--dlg-primary); color:#fff; text-decoration:none; font-size:14px; font-weight:700; white-space:nowrap; }
+        .dlg-register:hover { background:var(--dlg-secondary); color:#fff; }
+        .dlg-menu-button { display:none; width:40px; height:40px; border:1px solid #DAE2FA; border-radius:999px; background:#F1F7FD; color:var(--dlg-primary); align-items:center; justify-content:center; font-size:22px; cursor:pointer; }
+        #dlgMobileDrawer { position:fixed; inset:0; z-index:1100; background:rgba(21,30,47,.70); display:flex; justify-content:flex-end; }
+        #dlgMobileDrawer.dlg-hidden { display:none; }
+        .dlg-drawer-panel { width:min(320px,88vw); height:100%; background:#fff; color:var(--dlg-text); padding:20px; box-shadow:-12px 0 32px rgba(11,43,106,.18); overflow-y:auto; }
+        .dlg-drawer-head { display:flex; align-items:center; justify-content:space-between; padding-bottom:14px; border-bottom:1px solid #DAE2FA; }
+        .dlg-drawer-head img { width:140px; }
+        .dlg-drawer-close { width:36px; height:36px; border:0; border-radius:999px; background:#F1F7FD; color:var(--dlg-primary); cursor:pointer; font-size:18px; }
+        .dlg-drawer-links { display:flex; flex-direction:column; gap:4px; padding-top:12px; }
+        .dlg-drawer-links a,.dlg-drawer-links summary { display:flex; align-items:center; justify-content:space-between; color:var(--dlg-text); text-decoration:none; padding:10px 12px; border-radius:8px; font-size:14px; cursor:pointer; }
+        .dlg-drawer-links a:hover,.dlg-drawer-links summary:hover { background:#F1F7FD; }
+        .dlg-drawer-details > div { margin:4px 0 4px 12px; padding:6px 0 6px 12px; border-left:2px solid #DAE2FA; display:flex; flex-direction:column; gap:2px; }
+        .dlg-drawer-details a { font-size:13px; }
+        @media (max-width:991px) { .dlg-desktop { display:none; } .dlg-menu-button { display:inline-flex; } }
+        @media (max-width:640px) { .dlg-topbar-inner { padding:0 16px; } .dlg-topbar-social { display:none; } .dlg-topbar-contact { width:100%; justify-content:space-between; } .dlg-nav-inner { padding:8px 16px; min-height:64px; } .dlg-logo img { width:126px; } .dlg-register { padding:8px 12px; font-size:13px; } }
+      </style>
+      <div class="dlg-header-root">
+        <div class="dlg-topbar"><div class="dlg-topbar-inner">
+          <div class="dlg-topbar-contact">
+            <a href="mailto:admin@dialogika.co">✉ admin@dialogika.co</a>
+            <a href="https://wa.me/6285162992597" target="_blank" rel="noopener noreferrer">☎ +62 851-6299-2597</a>
+          </div>
+          <div class="dlg-topbar-social">
+            <a href="https://instagram.com/dialogika.co" target="_blank" rel="noopener noreferrer">Instagram</a>
+            <a href="https://wa.me/6285162992597" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+            <a href="https://linkedin.com/company/dialogika" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          </div>
+        </div></div>
+        <header class="dlg-nav"><div class="dlg-nav-inner">
+          <a href="/index.html" class="dlg-logo" aria-label="Dialogika Home"><img src="/assets/img/logo.webp" alt="Dialogika"></a>
+          <nav class="dlg-desktop" aria-label="Navigasi Utama">
+            <a href="/index.html">Home</a>
+            <div class="dlg-drop">
+              <a href="/program/" class="dlg-drop-trigger">Program ⌄</a>
+              <div class="dlg-drop-menu">
+                <span class="dlg-sub-label">Online</span>
+                <a href="/program/basic-play.html">Basic Play</a>
+                <a href="/program/basic-class.html"><span>Basic Class</span><span class="dlg-badge">Best Buy</span></a>
+                <a href="/program/kids-play.html">Kids Play</a>
+                <a href="/program/kids-class.html"><span>Kids Class</span><span class="dlg-badge">Best Buy</span></a>
+                <span class="dlg-sub-label">Offline</span>
+                <a href="/program/first-class.html"><span>First Class</span><span class="dlg-badge">Best Buy</span></a>
+                <a href="/program/first-lite.html">First Lite</a>
+                <a href="/program/first-kids.html">First Kids</a>
+                <a href="/program/first-private.html">First Private</a>
+                <span class="dlg-sub-label">Area</span>
+                <a href="/program/index-jogja.html">Yogyakarta</a>
+                <a href="/program/index-tangsel.html">Bintaro</a>
+                <a href="/program/index-solo.html">Solo</a>
+                <a href="/program/index-banjarbaru.html">Pontianak</a>
+                <a href="/program/index-surabaya.html">Surabaya</a>
               </div>
             </div>
-            <div class="card">
-              <a href="#program-offline" data-bs-toggle="collapse">
-                <div class="card-body d-flex justify-content-between">
-                  <span>Offline</span>
-                  <i class='bx bxs-chevron-down bx-tada'></i>
-                </div>
-              </a>
-              <div class="collapse" id="program-offline">
-                <a href="../program/first-class.html">
-                  <div class="card card-body">
-                    <div class="justify-content-between d-flex">
-                      <span>First Class</span>
-                      <span class="badge bg-warning rounded-pill text-dark">Best Buy</span>
-                    </div>
-                  </div>
-                </a>
-                <a href="../program/first-kids.html">
-                  <div class="card card-body">
-                    <div class="justify-content-between d-flex">
-                      <span>First Kids</span>
-                      <span class="badge bg-info rounded-pill">New</span>
-                    </div>
-                  </div>
-                </a>
-                <hr/>
-                <a href="../program/first-private.html"><div class="card card-body">First Private</div></a>
+            <a href="https://www.dialogika.co/sertifikasi/">Sertifikasi</a>
+            <a href="/corporate/">Corporate</a>
+            <div class="dlg-drop">
+              <a href="javascript:void(0)" class="dlg-drop-trigger">More ⌄</a>
+              <div class="dlg-drop-menu">
+                <a href="/about/">About Us</a><a href="/event/">Event</a><a href="/intern/">Internship</a><a href="/blog/">Blog</a><a href="javascript:void(0)">Shop</a><a href="javascript:void(0)">Service</a>
               </div>
+            </div>
+          </nav>
+          <div class="dlg-actions">
+            <a href="/index.html#program" class="dlg-register">Daftar Sekarang</a>
+            <button type="button" class="dlg-menu-button" aria-label="Buka menu navigasi" onclick="toggleMobileDrawer(true)">☰</button>
+          </div>
+        </div></header>
+        <div id="dlgMobileDrawer" class="dlg-hidden" role="dialog" aria-modal="true" aria-label="Menu Navigasi">
+          <div class="dlg-drawer-panel">
+            <div class="dlg-drawer-head"><a href="/index.html"><img src="/assets/img/logo.webp" alt="Dialogika"></a><button type="button" class="dlg-drawer-close" aria-label="Tutup menu" onclick="toggleMobileDrawer(false)">×</button></div>
+            <div class="dlg-drawer-links">
+              <a href="/index.html">Home</a>
+              <details class="dlg-drawer-details"><summary>Program <span>⌄</span></summary><div>
+                <span class="dlg-sub-label">Online</span>
+                <a href="/program/basic-play.html">Basic Play</a><a href="/program/basic-class.html"><span>Basic Class</span><span class="dlg-badge">Best Buy</span></a><a href="/program/kids-play.html">Kids Play</a><a href="/program/kids-class.html"><span>Kids Class</span><span class="dlg-badge">Best Buy</span></a>
+                <span class="dlg-sub-label">Offline</span>
+                <a href="/program/first-class.html"><span>First Class</span><span class="dlg-badge">Best Buy</span></a><a href="/program/first-lite.html">First Lite</a><a href="/program/first-kids.html">First Kids</a><a href="/program/first-private.html">First Private</a>
+                <span class="dlg-sub-label">Area</span><a href="/program/index-jogja.html">Yogyakarta</a><a href="/program/index-tangsel.html">Bintaro</a><a href="/program/index-solo.html">Solo</a><a href="/program/index-banjarbaru.html">Pontianak</a><a href="/program/index-surabaya.html">Surabaya</a>
+              </div></details>
+              <a href="https://www.dialogika.co/sertifikasi/">Sertifikasi</a><a href="/corporate/">Corporate</a>
+              <details class="dlg-drawer-details"><summary>More <span>⌄</span></summary><div><a href="/about/">About Us</a><a href="/event/">Event</a><a href="/intern/">Internship</a><a href="/blog/">Blog</a><a href="javascript:void(0)">Shop</a><a href="javascript:void(0)">Service</a></div></details>
             </div>
           </div>
         </div>
-        <a href="https://www.dialogika.co/sertifikasi/"><div class="card card-body">Sertifikasi</div></a>
-        <a href="../corporate/"><div class="card card-body">Corporate</div></a>
-
-        <div class="card">
-          <a href="#header-more" data-bs-toggle="collapse">
-            <div class="card-body d-flex justify-content-between">
-              <span>More</span>
-              <i class='bx bxs-chevron-down bx-tada'></i>
-            </div>
-          </a>
-          <div class="collapse" id="header-more">
-            <a href="https://www.dialogika.co/about/"><div class="card card-body">About Us</div></a>
-            <a href="../intern/"><div class="card card-body">Internship</div></a>
-            <a href="../event/">
-              <div class="card card-body">
-                <div class="justify-content-between d-flex">
-                  <span>Event</span>
-                  <!-- <span class="badge bg-info rounded-pill">New</span> -->
-                </div>
-              </div>
-            </a>
-            <a href="javascript:void(0)" onclick="return false;">
-              <div class="card card-body">
-                <div class="justify-content-between d-flex">
-                  <span>Service</span>
-                </div>
-              </div>
-            </a>
-            <a href="../blog/"><div class="card card-body">Blog</div></a>
-            <a href="javascript:void(0)" onclick="return false;">
-              <div class="card card-body">
-                <div class="justify-content-between d-flex">
-                  <span>Shop</span>
-                </div>
-              </div>
-            </a>
-          </div>
-        </div>
       </div>
-    </div>
-  </div>
-</nav>
-<!-- End Mobile Nav -->
-
     `;
   }
 }
@@ -610,6 +511,37 @@ function formatTimestampGMT7(date) {
   var minutes = String(gmt7Date.getUTCMinutes()).padStart(2, "0");
   var seconds = String(gmt7Date.getUTCSeconds()).padStart(2, "0");
   return year + "-" + month + "-" + day + " " + hours + ":" + minutes + ":" + seconds + " GMT+7";
+}
+
+function toggleMobileDrawer(open) {
+  const drawer = document.getElementById("dlgMobileDrawer");
+  if (drawer) {
+    drawer.classList.toggle("dlg-hidden", !open);
+  }
+
+  if (typeof open === "boolean") {
+    document.body.style.overflow = open ? "hidden" : "";
+  }
+}
+
+function ensureUnifiedHeader() {
+  document.querySelectorAll("#topbar, #header, .navbar-canvas").forEach((element) => {
+    element.style.display = "none";
+  });
+
+  if (!document.querySelector("main-header")) {
+    const header = document.createElement("main-header");
+    const body = document.body;
+    if (body) {
+      body.insertBefore(header, body.firstChild);
+    }
+  }
+}
+
+if (document.readyState === "loading") {
+  document.addEventListener("DOMContentLoaded", ensureUnifiedHeader);
+} else {
+  ensureUnifiedHeader();
 }
 
 customElements.define("main-header", Header);
