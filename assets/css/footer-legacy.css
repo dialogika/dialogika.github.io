@@ -261,7 +261,6 @@ main-footer {
   /*  background: #0a0a0a;*/
   /*  background: #011548;*/
   background: #0b2b6a;
-  margin-bottom: -30px;
 }
 
 #footer .footer-top {
@@ -436,6 +435,14 @@ main-footer {
   padding: 4px 8px;
   width: 100%;
   background: transparent;
+}
+
+#footer #footerEmail {
+  color: #151E2F;
+}
+
+#footer #footerEmail::placeholder {
+  color: #8E909B;
 }
 
 #footer .footer-newsletter form input[type="submit"] {
