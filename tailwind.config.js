@@ -2,6 +2,17 @@
 module.exports = {
   darkMode: 'class',
   content: ['./index.html', './program/**/*.html', './assets/js/site-shell.js'],
+  safelist: [
+    'grid-cols-1',
+    'md:grid-cols-2',
+    'md:grid-cols-3',
+    'lg:grid-cols-2',
+    'lg:grid-cols-3',
+    'lg:grid-cols-4',
+    'max-w-lg',
+    'max-w-4xl',
+    'items-stretch',
+  ],
   theme: {
     extend: {
       colors: {

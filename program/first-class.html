@@ -562,7 +562,7 @@
       </div>
 
       <!-- Dynamic Pricing Grid (dirender dari PRICING_DATA) -->
-      <div id="pricingContainer" class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div id="pricingContainer" class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
         <noscript>
           <p class="col-span-full text-center font-body text-body-sm text-on-surface-variant rounded-xl bg-surface-container-low border border-outline-variant p-6">
             Aktifkan JavaScript untuk melihat pilihan paket harga First Class &amp; First Private di Yogyakarta, Surabaya, Jakarta, Tangsel, dan Pontianak, atau hubungi admin via WhatsApp di +62 851-6299-2597.
@@ -1199,15 +1199,17 @@
       if (!container) return;
       const plans = PRICING_DATA[activeMode][activeCity] || [];
       container.innerHTML = '';
-      if (plans.length === 1) {
-        container.className = 'grid grid-cols-1 max-w-lg mx-auto gap-6';
+      if (plans.length >= 3) {
+        container.className = 'grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch';
+      } else if (plans.length === 2) {
+        container.className = 'grid grid-cols-1 md:grid-cols-2 max-w-4xl mx-auto gap-6 items-stretch';
       } else {
-        container.className = 'grid grid-cols-1 md:grid-cols-3 gap-6';
+        container.className = 'grid grid-cols-1 max-w-lg mx-auto gap-6';
       }
 
       plans.forEach(plan => {
         const card = document.createElement('div');
-        card.className = 'pricing-card rounded-xl p-6 flex flex-col justify-between gap-5 ' +
+        card.className = 'pricing-card h-full rounded-xl p-6 flex flex-col justify-between gap-5 ' +
           (plan.featured
             ? 'bg-surface border-2 border-secondary shadow-xl'
             : 'bg-surface-container-low border border-outline-variant shadow-sm');
