@@ -2,6 +2,27 @@
 @tailwind components;
 @tailwind utilities;
 
+/* ===== Motion Design Tokens (Motion.md — Silky Public Speaking Rhythm) ===== */
+:root {
+  --ease-silky: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-confident: var(--ease-silky);
+  --ease-crisp: var(--ease-silky);
+  --ease-spring-soft: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-interactive: var(--ease-silky);
+
+  --dur-fast: 220ms;
+  --dur-micro: var(--dur-fast);
+  --dur-ui: 350ms;
+  --dur-base: 580ms;
+  --dur-reveal: var(--dur-base);
+  --dur-slow: 680ms;
+  --dur-count: 950ms;
+}
+
+body[data-motion-theme="kids"] {
+  --ease-interactive: var(--ease-spring-soft);
+}
+
 /* ===== Material Symbols (dari acuan Stitch) ===== */
 /* Catatan: jangan set `display` di sini — Google Fonts CSS sudah memberi
    display:inline-block, dan utility `.hidden` Tailwind harus tetap menang. */
@@ -47,15 +68,503 @@ details summary::-webkit-details-marker {
 .partner-marquee-track {
   display: flex;
   width: max-content;
-  animation: marquee-left 26s linear infinite;
+  animation: marquee-left 18s linear infinite;
 }
 @media (min-width: 1024px) {
   .partner-marquee-track {
-    animation-duration: 28s;
+    animation-duration: 20s;
   }
 }
 .partner-marquee-wrapper:hover .partner-marquee-track {
   animation-play-state: paused;
+}
+.partner-logo-pill {
+  transition: transform var(--dur-fast) var(--ease-interactive), border-color var(--dur-fast) ease, box-shadow var(--dur-fast) ease;
+}
+.partner-logo-pill img {
+  opacity: 1;
+  filter: none;
+}
+@media (hover: hover) and (pointer: fine) {
+  .partner-logo-pill:hover {
+    transform: scale(1.05);
+    border-color: rgba(11, 43, 106, 0.4);
+    box-shadow: 0 6px 16px -6px rgba(11, 43, 106, 0.18);
+  }
+}
+
+/* ===== Hero Entrance & Living Floating Metrics ===== */
+@keyframes hero-enter-up {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 10px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+@keyframes metric-float {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -6px, 0);
+  }
+}
+@keyframes progress-grow {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+.hero-enter {
+  animation: hero-enter-up 380ms var(--ease-confident) both;
+}
+.hero-enter-delay-1 {
+  animation-delay: 60ms;
+}
+.hero-enter-delay-2 {
+  animation-delay: 120ms;
+}
+
+[data-progress-fill] {
+  transform-origin: left center;
+  animation: progress-grow 680ms var(--ease-confident) 140ms both;
+}
+
+@media (min-width: 1024px) and (hover: hover) and (pointer: fine) {
+  [data-float] {
+    animation: metric-float 5s ease-in-out infinite;
+    transition: box-shadow var(--dur-ui) ease, border-color var(--dur-fast) ease;
+  }
+  [data-float="1"] { animation-delay: 0s; }
+  [data-float="2"] { animation-delay: 1.2s; }
+  [data-float="3"] { animation-delay: 2.4s; }
+  [data-float]:hover {
+    animation-play-state: paused;
+    border-color: rgba(15, 97, 168, 0.45);
+    box-shadow: 0 22px 34px -14px rgba(11, 43, 106, 0.28);
+  }
+}
+
+/* ===== Scroll Reveal & Stagger (Progressive Enhancement via .motion-ready) ===== */
+.motion-ready [data-reveal]:not(.is-revealed) {
+  opacity: 0;
+  transform: translate3d(0, 16px, 0);
+  filter: blur(2px);
+  will-change: transform, opacity, filter;
+}
+.motion-ready [data-reveal="fade"]:not(.is-revealed) {
+  transform: none;
+  filter: blur(2px);
+}
+.motion-ready [data-reveal="scale"]:not(.is-revealed) {
+  transform: translate3d(0, 14px, 0) scale(0.98);
+  filter: blur(2px);
+}
+.motion-ready [data-reveal]:not(.is-reveal-done) {
+  transition-property: opacity, transform, filter;
+  transition-duration: var(--dur-base);
+  transition-timing-function: var(--ease-silky);
+}
+.motion-ready [data-reveal-group] [data-reveal]:not(.is-reveal-done),
+.motion-ready [data-reveal-stagger] [data-reveal]:not(.is-reveal-done) {
+  transition-delay: min(calc(var(--stagger-i, 0) * 70ms), 280ms);
+}
+
+/* ===== Stats Banner Depth & Count-Up Polish ===== */
+.stats-dot-surface {
+  position: relative;
+  background-color: #DAE2FF;
+  background-image:
+    radial-gradient(ellipse 65% 90% at 50% 50%, rgba(255, 255, 255, 0.55), rgba(218, 226, 255, 0.15) 70%, transparent 100%),
+    radial-gradient(circle at 1px 1px, rgba(11, 43, 106, 0.1) 1.25px, transparent 0);
+  background-size: 100% 100%, 20px 20px;
+}
+
+[data-count-up] {
+  font-variant-numeric: tabular-nums;
+  display: inline-block;
+}
+
+@keyframes count-pop {
+  0% { transform: scale(1); }
+  45% { transform: scale(1.06); }
+  100% { transform: scale(1); }
+}
+@keyframes stat-icon-pulse {
+  0% { transform: scale(1); }
+  45% { transform: scale(1.1); }
+  100% { transform: scale(1); }
+}
+
+[data-count-up].is-counted {
+  animation: count-pop 380ms var(--ease-spring-soft);
+}
+
+.stat-pill {
+  transition: transform var(--dur-ui) var(--ease-interactive);
+}
+.stat-pill .stat-icon {
+  transition: transform var(--dur-ui) var(--ease-interactive), background-color var(--dur-fast) ease, color var(--dur-fast) ease, box-shadow var(--dur-ui) ease;
+}
+.stat-pill.is-counted .stat-icon {
+  animation: stat-icon-pulse 420ms var(--ease-spring-soft);
+}
+@media (hover: hover) and (pointer: fine) {
+  .stat-pill:hover {
+    transform: translate3d(0, -3px, 0);
+  }
+  .stat-pill:hover .stat-icon {
+    background-color: #0B2B6A;
+    color: #FFFFFF;
+    transform: scale(1.06);
+  }
+}
+
+/* ===== Hover Lift & Cursor Spotlight ([data-spotlight]) ===== */
+[data-spotlight] {
+  position: relative;
+  isolation: isolate;
+}
+@media (hover: hover) and (pointer: fine) {
+  [data-spotlight]::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    pointer-events: none;
+    z-index: 2;
+    opacity: 0;
+    transition: opacity 300ms ease;
+    background: radial-gradient(
+      380px circle at var(--spot-x, 50%) var(--spot-y, 50%),
+      rgba(11, 43, 106, 0.055),
+      transparent 65%
+    );
+  }
+  [data-spotlight]:hover::after {
+    opacity: 1;
+  }
+  .motion-card-lift {
+    transition: transform 350ms var(--ease-silky), box-shadow 350ms var(--ease-silky), border-color 300ms ease;
+  }
+  .motion-card-lift:hover {
+    transform: translate3d(0, -4px, 0);
+    border-color: rgba(15, 97, 168, 0.45);
+    box-shadow: 0 18px 34px -14px rgba(11, 43, 106, 0.14);
+  }
+}
+
+/* ===== Spotlight Detail Cross-Fade (Why Us / Silabus) ===== */
+@keyframes panel-swap-in {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 6px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+.spotlight-swap {
+  animation: panel-swap-in 260ms var(--ease-silky) both;
+}
+
+/* ===== Reusable Stationary Stage & Frosted Glass Spotlight Slider (.spotlight-slider) ===== */
+.spotlight-ambient-surface {
+  background-image: radial-gradient(ellipse at center, rgba(11, 43, 106, 0.05) 0%, transparent 68%);
+}
+
+.spotlight-slider {
+  position: relative;
+  outline: none;
+}
+.spotlight-slider:focus-visible {
+  box-shadow: 0 0 0 2px rgba(15, 97, 168, 0.3);
+  border-radius: 28px;
+}
+
+/* Stage Container Tengah (Max 840px, CLS = 0) */
+.spotlight-stage {
+  position: relative;
+  max-width: 840px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+/* Layer 1: Kartu Putih Tengah Diam (Stationary Stage — Tidak Pernah Bergerak) */
+.spotlight-stage-card {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-radius: 28px;
+  border: 1px solid rgba(255, 255, 255, 0.95);
+  box-shadow:
+    0 24px 64px -18px rgba(11, 43, 106, 0.1),
+    0 4px 16px -4px rgba(11, 43, 106, 0.04);
+}
+
+/* Layer 2: Track Slide (CSS Grid Stack — Semua Slide di Sel 1/1) */
+.spotlight-track {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  align-items: stretch;
+  overflow: hidden;
+  border-radius: 24px;
+}
+
+.spotlight-slide {
+  grid-area: 1 / 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 1.75rem;
+  opacity: 0;
+  pointer-events: none;
+  z-index: 1;
+  transform: translateX(100%);
+  transition:
+    transform 720ms cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 520ms ease;
+}
+
+.spotlight-slide.is-teleporting {
+  transition: none !important;
+}
+
+/* Mobile (< 768px): Geser standar di dalam kartu putih, tanpa kotak samping */
+.spotlight-slide[data-slot="active"] {
+  transform: translateX(0);
+  opacity: 1;
+  z-index: 3;
+  pointer-events: auto;
+}
+.spotlight-slide[data-slot="prev"],
+.spotlight-slide[data-slot="far-prev"] {
+  transform: translateX(-100%);
+  opacity: 0;
+  z-index: 1;
+  pointer-events: none;
+}
+.spotlight-slide[data-slot="next"],
+.spotlight-slide[data-slot="far-next"] {
+  transform: translateX(100%);
+  opacity: 0;
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* Bingkai Kotak Kaca Buram (Frosted Glass Photo Frame) */
+.spotlight-media-frame {
+  position: relative;
+  width: 100%;
+  max-width: 240px;
+  aspect-ratio: 1 / 1;
+  border-radius: 20px;
+  overflow: hidden;
+  flex-shrink: 0;
+  background: linear-gradient(135deg, rgba(203, 213, 225, 0.55) 0%, rgba(148, 163, 184, 0.28) 100%);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  box-shadow: 0 14px 32px -12px rgba(11, 43, 106, 0.12);
+  transition: opacity 300ms ease, box-shadow 300ms ease, border-color 300ms ease, transform 300ms var(--ease-silky);
+}
+
+.spotlight-media-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  opacity: 0;
+  transform: scale(1.04);
+  transition: opacity 240ms ease, transform 300ms ease;
+}
+
+.spotlight-slide[data-slot="active"] .spotlight-media-frame img {
+  opacity: 1;
+  transform: scale(1);
+  transition:
+    opacity 460ms cubic-bezier(0.16, 1, 0.3, 1) 280ms,
+    transform 620ms cubic-bezier(0.16, 1, 0.3, 1) 240ms;
+}
+
+/* Konten Teks + CTA: Tersembunyi Penuh di Non-Aktif, Staggered Cascade di Aktif */
+.spotlight-content {
+  flex: 1 1 0%;
+  min-width: 0;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.75rem;
+}
+
+.spotlight-slide:not([data-slot="active"]) .spotlight-content {
+  pointer-events: none;
+}
+
+.spotlight-slide:not([data-slot="active"]) .spotlight-role,
+.spotlight-slide:not([data-slot="active"]) .spotlight-name,
+.spotlight-slide:not([data-slot="active"]) .spotlight-bio,
+.spotlight-slide:not([data-slot="active"]) .spotlight-action {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transform: translateY(16px);
+  transition:
+    opacity 180ms ease,
+    transform 220ms ease,
+    visibility 0s linear 180ms;
+}
+
+.spotlight-slide[data-slot="active"] .spotlight-role,
+.spotlight-slide[data-slot="active"] .spotlight-name,
+.spotlight-slide[data-slot="active"] .spotlight-bio,
+.spotlight-slide[data-slot="active"] .spotlight-action {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transform: translateY(0);
+  transition:
+    opacity 520ms cubic-bezier(0.16, 1, 0.3, 1),
+    transform 520ms cubic-bezier(0.16, 1, 0.3, 1),
+    visibility 0s linear 0s;
+}
+
+.spotlight-slide[data-slot="active"] .spotlight-role { transition-delay: 260ms, 260ms, 0s; }
+.spotlight-slide[data-slot="active"] .spotlight-name { transition-delay: 340ms, 340ms, 0s; }
+.spotlight-slide[data-slot="active"] .spotlight-bio { transition-delay: 420ms, 420ms, 0s; }
+.spotlight-slide[data-slot="active"] .spotlight-action { transition-delay: 500ms, 500ms, 0s; }
+
+/* Desktop (>= 768px): Horizontal Lega + Kotak Kaca Simetris 44px di Kiri & Kanan */
+@media (min-width: 768px) {
+  .spotlight-track {
+    overflow: visible;
+    border-radius: 0;
+  }
+  .spotlight-slide {
+    flex-direction: row;
+    align-items: center;
+    gap: 2.5rem;
+    padding: 44px;
+  }
+  .spotlight-media-frame {
+    width: 240px;
+    height: 240px;
+    max-width: none;
+  }
+  .spotlight-slide[data-slot="active"] {
+    transform: translateX(0);
+    opacity: 1;
+    z-index: 3;
+    pointer-events: auto;
+  }
+  .spotlight-slide[data-slot="next"] {
+    transform: translateX(calc(100% + 0px));
+    opacity: 0.78;
+    z-index: 2;
+    pointer-events: none;
+  }
+  .spotlight-slide[data-slot="prev"] {
+    transform: translateX(-328px);
+    opacity: 0.78;
+    z-index: 2;
+    pointer-events: none;
+  }
+  .spotlight-slide[data-slot="far-next"] {
+    transform: translateX(calc(100% + 340px));
+    opacity: 0;
+    z-index: 1;
+    pointer-events: none;
+  }
+  .spotlight-slide[data-slot="far-prev"] {
+    transform: translateX(-660px);
+    opacity: 0;
+    z-index: 1;
+    pointer-events: none;
+  }
+  .spotlight-slide[data-slot="prev"] .spotlight-media-frame,
+  .spotlight-slide[data-slot="next"] .spotlight-media-frame {
+    pointer-events: auto;
+    cursor: pointer;
+  }
+  .spotlight-slide[data-slot="prev"]:has(.spotlight-media-frame:hover),
+  .spotlight-slide[data-slot="next"]:has(.spotlight-media-frame:hover) {
+    opacity: 0.95;
+  }
+  .spotlight-slide[data-slot="prev"] .spotlight-media-frame:hover,
+  .spotlight-slide[data-slot="next"] .spotlight-media-frame:hover {
+    border-color: rgba(15, 97, 168, 0.35);
+    box-shadow: 0 18px 36px -12px rgba(11, 43, 106, 0.18);
+  }
+}
+
+/* Navigasi Pill Dots & Tombol Panah Halus */
+.spotlight-dots {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.spotlight-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 9999px;
+  background-color: rgba(11, 43, 106, 0.2);
+  transition:
+    width 420ms cubic-bezier(0.16, 1, 0.3, 1),
+    background-color 300ms ease;
+  cursor: pointer;
+}
+.spotlight-dot:hover {
+  background-color: rgba(11, 43, 106, 0.45);
+}
+.spotlight-dot.is-active {
+  width: 32px;
+  background-color: #0B2B6A;
+}
+
+.spotlight-nav-btn {
+  width: 38px;
+  height: 38px;
+  border-radius: 9999px;
+  background: rgba(255, 255, 255, 0.72);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(218, 226, 250, 0.9);
+  color: rgba(11, 43, 106, 0.72);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 18px -8px rgba(11, 43, 106, 0.14);
+  transition:
+    background-color 260ms ease,
+    color 260ms ease,
+    border-color 260ms ease,
+    transform 260ms cubic-bezier(0.16, 1, 0.3, 1);
+  cursor: pointer;
+}
+.spotlight-nav-btn:hover {
+  background: #FFFFFF;
+  color: #0B2B6A;
+  border-color: rgba(15, 97, 168, 0.35);
+  transform: scale(1.05);
+}
+.spotlight-nav-btn:active {
+  transform: scale(0.96);
 }
 
 /* ===== Kartu program, why us, silabus & pricing ===== */
@@ -63,22 +572,70 @@ details summary::-webkit-details-marker {
 .why-card,
 .syllabus-item,
 .pricing-card {
-  transition: transform 240ms cubic-bezier(0.22, 1, 0.36, 1), opacity 220ms ease, box-shadow 220ms ease, border-color 200ms ease, background-color 200ms ease;
+  transition: transform 350ms var(--ease-silky), opacity 280ms ease, box-shadow 350ms var(--ease-silky), border-color 300ms ease, background-color 260ms ease;
 }
 @media (min-width: 1024px) and (hover: hover) {
   .program-card {
-    transition: transform 280ms cubic-bezier(0.22, 1, 0.36, 1), opacity 280ms ease, box-shadow 280ms ease, border-color 220ms ease;
+    transition: transform 350ms var(--ease-silky), opacity 280ms ease, box-shadow 350ms var(--ease-silky), border-color 300ms ease;
   }
   #programGrid:has(.program-card:hover) .program-card:not(:hover) {
     opacity: 0.72;
     transform: scale(0.985);
   }
   .why-card {
-    transition: transform 260ms cubic-bezier(0.22, 1, 0.36, 1), opacity 240ms ease, box-shadow 240ms ease, border-color 200ms ease, background-color 200ms ease;
+    transition: transform 350ms var(--ease-silky), opacity 260ms ease, box-shadow 350ms var(--ease-silky), border-color 300ms ease, background-color 260ms ease;
   }
   #whyUsGrid:has(.why-card:hover) .why-card:not(:hover) {
     opacity: 0.76;
     transform: scale(0.985);
+  }
+}
+
+/* ===== Reduced Motion Override (A11y Mutlak) ===== */
+@media (prefers-reduced-motion: reduce) {
+  .motion-ready [data-reveal]:not(.is-revealed),
+  .motion-ready [data-reveal="fade"]:not(.is-revealed),
+  .motion-ready [data-reveal="scale"]:not(.is-revealed) {
+    opacity: 1 !important;
+    transform: none !important;
+    filter: none !important;
+    will-change: auto !important;
+  }
+  .motion-ready [data-reveal],
+  .hero-enter,
+  [data-float],
+  [data-progress-fill],
+  [data-count-up].is-counted,
+  .stat-pill,
+  .stat-pill.is-counted .stat-icon,
+  .spotlight-swap,
+  .spotlight-slide,
+  .spotlight-slide .spotlight-role,
+  .spotlight-slide .spotlight-name,
+  .spotlight-slide .spotlight-bio,
+  .spotlight-slide .spotlight-action,
+  .spotlight-media-frame,
+  .spotlight-media-frame img,
+  .spotlight-dot,
+  .spotlight-nav-btn,
+  .motion-card-lift,
+  .partner-marquee-track,
+  .partner-logo-pill,
+  .partner-logo-pill img {
+    animation: none !important;
+    transition: none !important;
+    transition-delay: 0s !important;
+    filter: none !important;
+  }
+  .spotlight-slide .spotlight-role,
+  .spotlight-slide .spotlight-name,
+  .spotlight-slide .spotlight-bio,
+  .spotlight-slide .spotlight-action,
+  .spotlight-media-frame img {
+    transform: none !important;
+  }
+  [data-spotlight]::after {
+    display: none !important;
   }
 }
 
