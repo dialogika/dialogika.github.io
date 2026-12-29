@@ -68,11 +68,16 @@ details summary::-webkit-details-marker {
 .partner-marquee-track {
   display: flex;
   width: max-content;
-  animation: marquee-left 18s linear infinite;
+  animation: marquee-left 16s linear infinite;
 }
 @media (min-width: 1024px) {
   .partner-marquee-track {
-    animation-duration: 20s;
+    animation-duration: 18s;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .partner-marquee-track {
+    animation-duration: 48s;
   }
 }
 .partner-marquee-wrapper:hover .partner-marquee-track {
@@ -619,7 +624,6 @@ details summary::-webkit-details-marker {
   .spotlight-dot,
   .spotlight-nav-btn,
   .motion-card-lift,
-  .partner-marquee-track,
   .partner-logo-pill,
   .partner-logo-pill img {
     animation: none !important;
