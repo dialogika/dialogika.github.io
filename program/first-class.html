@@ -34,6 +34,29 @@
   <link href="../assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet" />
   <link href="../assets/css/footer-legacy.css" rel="stylesheet" />
 
+  <style>
+    /* Mobile: Preview Kelas tampil sebelum Target Peserta & 4 Pilar */
+    @media (max-width: 1023px) {
+      #fasilitas { order: -1; }
+      .office-map { display: none !important; }
+    }
+
+    /* Peta kantor: di mobile jadi blok kecil di dalam kartu info; di desktop tetap overlay penuh */
+    @media (min-width: 1024px) {
+      .office-map-link { display: none !important; }
+      .office-map {
+        position: absolute;
+        inset: 0;
+        z-index: 20;
+        width: 100%;
+        height: 100%;
+        margin: 0;
+        border: 0;
+        border-radius: 0.5rem;
+      }
+    }
+  </style>
+
   <!-- Meta Pixel Code -->
   <script>
     !(function (f, b, e, v, n, t, s) {
@@ -158,69 +181,15 @@
           </div>
         </div>
 
-        <!-- Right Visual Composition: Interactive Documentation Carousel + Floating Metric Cards -->
+        <!-- Right Visual Composition: Static Documentation Photo + Floating Metric Cards -->
         <div class="lg:col-span-6 relative">
           <div class="relative rounded-xl overflow-hidden shadow-2xl border border-on-primary/20 bg-surface-dark group">
-            <!-- Swipeable Track -->
-            <div id="heroDocTrack" class="no-scrollbar flex overflow-x-auto snap-x snap-mandatory select-none cursor-grab active:cursor-grabbing" aria-label="Galeri Dokumentasi First Class">
-              <div class="w-full shrink-0 snap-center relative">
-                <img src="../assets/img/program/first-class/class2.webp" alt="Suasana praktek langsung kelas offline First Class Dialogika di kafe" class="w-full h-56 sm:h-72 lg:h-96 object-cover opacity-90 pointer-events-none" />
-                <div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent"></div>
-                <span class="hidden sm:inline-flex items-center gap-1.5 absolute bottom-4 right-4 px-3 py-1 rounded-full bg-surface-dark/75 text-on-primary font-label text-label-sm border border-on-primary/15">
-                  <span class="material-symbols-outlined text-accent text-body-sm">photo_camera</span>
-                  <span>Praktek Langsung di Kafe</span>
-                </span>
-              </div>
-              <div class="w-full shrink-0 snap-center relative">
-                <img src="../assets/img/portfolio/2.jpg" alt="Kebersamaan peserta dan alumni First Class Dialogika" class="w-full h-56 sm:h-72 lg:h-96 object-cover opacity-90 pointer-events-none" />
-                <div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent"></div>
-                <span class="hidden sm:inline-flex items-center gap-1.5 absolute bottom-4 right-4 px-3 py-1 rounded-full bg-surface-dark/75 text-on-primary font-label text-label-sm border border-on-primary/15">
-                  <span class="material-symbols-outlined text-accent text-body-sm">photo_camera</span>
-                  <span>Kebersamaan Batch &amp; Alumni</span>
-                </span>
-              </div>
-              <div class="w-full shrink-0 snap-center relative">
-                <img src="../assets/img/portfolio/3.jpg" alt="Final Practice peserta First Class tampil di hadapan audiens" class="w-full h-56 sm:h-72 lg:h-96 object-cover object-top opacity-90 pointer-events-none" />
-                <div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent"></div>
-                <span class="hidden sm:inline-flex items-center gap-1.5 absolute bottom-4 right-4 px-3 py-1 rounded-full bg-surface-dark/75 text-on-primary font-label text-label-sm border border-on-primary/15">
-                  <span class="material-symbols-outlined text-accent text-body-sm">photo_camera</span>
-                  <span>Final Practice di Ruang Publik</span>
-                </span>
-              </div>
-              <div class="w-full shrink-0 snap-center relative">
-                <img src="../assets/img/portfolio/7.jpg" alt="Sesi bimbingan gestur dan vokal bersama mentor praktisi" class="w-full h-56 sm:h-72 lg:h-96 object-cover opacity-90 pointer-events-none" />
-                <div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent"></div>
-                <span class="hidden sm:inline-flex items-center gap-1.5 absolute bottom-4 right-4 px-3 py-1 rounded-full bg-surface-dark/75 text-on-primary font-label text-label-sm border border-on-primary/15">
-                  <span class="material-symbols-outlined text-accent text-body-sm">photo_camera</span>
-                  <span>Evaluasi Gestur &amp; Vokal Mentor</span>
-                </span>
-              </div>
-              <div class="w-full shrink-0 snap-center relative">
-                <img src="../assets/img/portfolio/5.jpg" alt="Simulasi diskusi dan presentasi kelompok First Class" class="w-full h-56 sm:h-72 lg:h-96 object-cover opacity-90 pointer-events-none" />
-                <div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent"></div>
-                <span class="hidden sm:inline-flex items-center gap-1.5 absolute bottom-4 right-4 px-3 py-1 rounded-full bg-surface-dark/75 text-on-primary font-label text-label-sm border border-on-primary/15">
-                  <span class="material-symbols-outlined text-accent text-body-sm">photo_camera</span>
-                  <span>Simulasi Presentasi &amp; QnA</span>
-                </span>
-              </div>
-            </div>
-
-            <!-- Left / Right Controls -->
-            <button type="button" onclick="stepHeroDoc(-1)" aria-label="Foto dokumentasi sebelumnya" class="absolute left-3 top-1/2 -translate-y-1/2 w-9 h-9 rounded-full bg-surface/90 text-primary shadow-md inline-flex items-center justify-center hover:bg-accent hover:text-on-accent transition-colors cursor-pointer z-20">
-              <span class="material-symbols-outlined text-body-lg">chevron_left</span>
-            </button>
-            <button type="button" onclick="stepHeroDoc(1)" aria-label="Foto dokumentasi berikutnya" class="absolute right-3 top-1/2 -translate-y-1/2 w-9 h-9 rounded-full bg-surface/90 text-primary shadow-md inline-flex items-center justify-center hover:bg-accent hover:text-on-accent transition-colors cursor-pointer z-20">
-              <span class="material-symbols-outlined text-body-lg">chevron_right</span>
-            </button>
-          </div>
-
-          <!-- Dot Navigation Below Gallery -->
-          <div class="flex items-center justify-center gap-2 mt-4" id="heroDocDots" aria-label="Navigasi Foto Dokumentasi">
-            <button type="button" onclick="goToHeroDoc(0)" aria-label="Foto 1" class="hero-doc-dot h-2 rounded-full transition-all duration-300 cursor-pointer w-6 bg-accent"></button>
-            <button type="button" onclick="goToHeroDoc(1)" aria-label="Foto 2" class="hero-doc-dot h-2 rounded-full hover:bg-on-primary/70 transition-all duration-300 cursor-pointer w-2 bg-on-primary/40"></button>
-            <button type="button" onclick="goToHeroDoc(2)" aria-label="Foto 3" class="hero-doc-dot h-2 rounded-full hover:bg-on-primary/70 transition-all duration-300 cursor-pointer w-2 bg-on-primary/40"></button>
-            <button type="button" onclick="goToHeroDoc(3)" aria-label="Foto 4" class="hero-doc-dot h-2 rounded-full hover:bg-on-primary/70 transition-all duration-300 cursor-pointer w-2 bg-on-primary/40"></button>
-            <button type="button" onclick="goToHeroDoc(4)" aria-label="Foto 5" class="hero-doc-dot h-2 rounded-full hover:bg-on-primary/70 transition-all duration-300 cursor-pointer w-2 bg-on-primary/40"></button>
+            <img src="../assets/img/program/first-class/class2.webp" alt="Suasana praktek langsung kelas offline First Class Dialogika di kafe" class="w-full h-56 sm:h-72 lg:h-96 object-cover opacity-90" />
+            <div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent"></div>
+            <span class="hidden sm:inline-flex items-center gap-1.5 absolute bottom-4 right-4 px-3 py-1 rounded-full bg-surface-dark/75 text-on-primary font-label text-label-sm border border-on-primary/15">
+              <span class="material-symbols-outlined text-accent text-body-sm">photo_camera</span>
+              <span>Praktek Langsung di Kafe</span>
+            </span>
           </div>
 
           <!-- Floating Card 1: Format Kelas (Bottom Left) -->
@@ -264,6 +233,9 @@
         </div>
       </div>
     </section>
+
+    <!-- Wrapper untuk swap urutan mobile: Preview Kelas sebelum Target Peserta -->
+    <div class="flex flex-col">
 
     <!-- [FC-target-concept | Abu-abu: Static] COCOK UNTUK & KONSEP KELAS -->
     <section data-cms-id="FC-target-concept" data-cms-type="static" class="bg-surface-container-low border-b border-outline-variant py-10 lg:py-14">
@@ -311,24 +283,6 @@
                 <p class="font-body text-body-sm text-on-surface-variant mt-0.5">Ingin didampingi mentor praktisi dengan evaluasi personal tiap sesi.</p>
               </div>
             </div>
-            <div data-reveal data-spotlight class="rounded-md bg-surface p-4 border border-outline-variant flex items-start gap-3">
-              <span class="w-9 h-9 rounded-full bg-primary-container text-primary inline-flex items-center justify-center shrink-0">
-                <span class="material-symbols-outlined text-body-lg">diversity_3</span>
-              </span>
-              <div>
-                <h3 class="font-headline text-label-lg text-primary">Mencari Relasi</h3>
-                <p class="font-body text-body-sm text-on-surface-variant mt-0.5">Terhubung dengan komunitas alumni lintas profesi yang suportif.</p>
-              </div>
-            </div>
-            <div data-reveal data-spotlight class="rounded-md bg-surface p-4 border border-outline-variant flex items-start gap-3">
-              <span class="w-9 h-9 rounded-full bg-primary-container text-primary inline-flex items-center justify-center shrink-0">
-                <span class="material-symbols-outlined text-body-lg">rocket_launch</span>
-              </span>
-              <div>
-                <h3 class="font-headline text-label-lg text-primary">Siap Berkembang</h3>
-                <p class="font-body text-body-sm text-on-surface-variant mt-0.5">Berkomitmen praktek langsung selama 2 bulan penuh.</p>
-              </div>
-            </div>
           </div>
         </div>
 
@@ -336,7 +290,7 @@
         <div class="lg:col-span-6 flex flex-col gap-5">
           <div data-reveal>
             <span class="font-label text-label-sm uppercase tracking-widest text-secondary block mb-1" data-design-text-token="label-sm">Metode Pembelajaran</span>
-            <h2 class="font-headline text-headline-md lg:text-headline-lg text-primary" data-design-text-token="headline-md">6 Pilar Konsep Kelas First Class</h2>
+            <h2 class="font-headline text-headline-md lg:text-headline-lg text-primary" data-design-text-token="headline-md">4 Pilar Konsep Kelas First Class</h2>
           </div>
           <div data-spotlight data-reveal-group class="rounded-xl bg-surface border border-outline-variant p-6 shadow-sm grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div data-reveal class="flex items-start gap-3">
@@ -361,23 +315,9 @@
               </div>
             </div>
             <div data-reveal class="flex items-start gap-3">
-              <span class="material-symbols-outlined text-secondary text-headline-sm shrink-0 mt-0.5">event_available</span>
-              <div>
-                <h3 class="font-headline text-label-lg text-primary">4. Jadwal Flexible</h3>
-                <p class="font-body text-body-sm text-on-surface-variant">Kelas akhir pekan (Sabtu &amp; Minggu) menyesuaikan kesibukan Anda.</p>
-              </div>
-            </div>
-            <div data-reveal class="flex items-start gap-3">
-              <span class="material-symbols-outlined text-secondary text-headline-sm shrink-0 mt-0.5">calendar_month</span>
-              <div>
-                <h3 class="font-headline text-label-lg text-primary">5. 10x Pertemuan</h3>
-                <p class="font-body text-body-sm text-on-surface-variant">Program intensif selama 2 bulan agar kebiasaan percaya diri permanen.</p>
-              </div>
-            </div>
-            <div data-reveal class="flex items-start gap-3">
               <span class="material-symbols-outlined text-success text-headline-sm shrink-0 mt-0.5">verified_user</span>
               <div>
-                <h3 class="font-headline text-label-lg text-primary">6. Garansi Mengulang</h3>
+                <h3 class="font-headline text-label-lg text-primary">4. Garansi Mengulang</h3>
                 <p class="font-body text-body-sm text-on-surface-variant">Bisa mengulang kelas apabila hasil dirasa belum maksimal.</p>
               </div>
             </div>
@@ -398,19 +338,12 @@
         </p>
       </div>
 
-      <div data-reveal-group class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3.5 lg:gap-5">
+      <div data-reveal-group class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5 lg:gap-5">
         <div data-reveal data-spotlight class="rounded-md bg-surface-container-low border border-outline-variant p-4 flex items-center gap-3">
           <span class="material-symbols-outlined text-secondary text-headline-sm shrink-0">verified</span>
           <div>
             <p class="font-label text-label-sm text-on-surface-variant">Garansi Mengulang</p>
             <p class="font-headline text-label-lg text-primary">Bisa (Gratis)</p>
-          </div>
-        </div>
-        <div data-reveal data-spotlight class="rounded-md bg-surface-container-low border border-outline-variant p-4 flex items-center gap-3">
-          <span class="material-symbols-outlined text-secondary text-headline-sm shrink-0">payments</span>
-          <div>
-            <p class="font-label text-label-sm text-on-surface-variant">Pembayaran</p>
-            <p class="font-headline text-label-lg text-primary">DP &amp; Cicilan</p>
           </div>
         </div>
         <div data-reveal data-spotlight class="rounded-md bg-surface-container-low border border-outline-variant p-4 flex items-center gap-3">
@@ -428,27 +361,6 @@
           </div>
         </div>
         <div data-reveal data-spotlight class="rounded-md bg-surface-container-low border border-outline-variant p-4 flex items-center gap-3">
-          <span class="material-symbols-outlined text-secondary text-headline-sm shrink-0">menu_book</span>
-          <div>
-            <p class="font-label text-label-sm text-on-surface-variant">Bahan Belajar</p>
-            <p class="font-headline text-label-lg text-primary">E-Book &amp; Modul</p>
-          </div>
-        </div>
-        <div data-reveal data-spotlight class="rounded-md bg-surface-container-low border border-outline-variant p-4 flex items-center gap-3">
-          <span class="material-symbols-outlined text-secondary text-headline-sm shrink-0">podcasts</span>
-          <div>
-            <p class="font-label text-label-sm text-on-surface-variant">Webinar Bulanan</p>
-            <p class="font-headline text-label-lg text-primary">Gratis Selamanya</p>
-          </div>
-        </div>
-        <div data-reveal data-spotlight class="rounded-md bg-surface-container-low border border-outline-variant p-4 flex items-center gap-3">
-          <span class="material-symbols-outlined text-secondary text-headline-sm shrink-0">rate_review</span>
-          <div>
-            <p class="font-label text-label-sm text-on-surface-variant">Evaluasi Mentor</p>
-            <p class="font-headline text-label-lg text-primary">Setiap Sesi</p>
-          </div>
-        </div>
-        <div data-reveal data-spotlight class="rounded-md bg-surface-container-low border border-outline-variant p-4 flex items-center gap-3">
           <span class="material-symbols-outlined text-secondary text-headline-sm shrink-0">forum</span>
           <div>
             <p class="font-label text-label-sm text-on-surface-variant">Komunitas</p>
@@ -457,6 +369,8 @@
         </div>
       </div>
     </section>
+
+    </div>
 
     <!-- [FC-syllabus | Hijau: Collection-OS] KURIKULUM 10 PERTEMUAN -->
     <section id="kurikulum" data-cms-id="FC-syllabus" data-cms-type="collection-os" class="bg-surface-container-low border-y border-outline-variant py-10 lg:py-14">
@@ -535,23 +449,12 @@
         <span class="font-label text-label-sm uppercase tracking-widest text-secondary block mb-1" data-design-text-token="label-sm">Investasi Program</span>
         <h2 class="font-headline text-headline-md lg:text-headline-lg text-primary" data-design-text-token="headline-lg">Pilih Lokasi &amp; Paket First Class</h2>
         <p class="font-body text-body-md text-on-surface-variant mt-2" data-design-text-token="body-md">
-          Sesuaikan lokasi kota dan tipe kelas yang paling cocok dengan target belajar Anda. Tersedia opsi cicilan &amp; DP.
+          Sesuaikan lokasi kota yang paling cocok dengan target belajar Anda. Tersedia opsi cicilan &amp; DP.
         </p>
       </div>
 
-      <!-- Mode Toggle (First Class vs First Private) + City Tabs -->
+      <!-- City Tabs -->
       <div data-reveal class="flex flex-col items-center gap-4 mb-10">
-        <!-- Mode Toggle -->
-        <div class="inline-flex items-center p-1 rounded-full bg-surface-container-low border border-outline-variant" role="tablist" aria-label="Pilih Tipe Kelas">
-          <button type="button" id="modeBtn-class" onclick="switchClassMode('class')" class="px-5 py-2 rounded-full bg-primary text-on-primary font-label text-label-md transition-colors cursor-pointer">
-            First Class (Grup Maks. 7 Orang)
-          </button>
-          <button type="button" id="modeBtn-private" onclick="switchClassMode('private')" class="px-5 py-2 rounded-full text-on-surface-variant font-label text-label-md hover:text-primary transition-colors cursor-pointer">
-            First Private (1–3 Orang)
-          </button>
-        </div>
-
-        <!-- City Tabs -->
         <div class="flex flex-wrap items-center justify-center gap-2" role="tablist" aria-label="Pilih Kota">
           <button type="button" data-city="yogyakarta" onclick="selectCity('yogyakarta')" class="city-tab px-4 py-2 rounded-full bg-primary text-on-primary font-label text-label-md transition-colors cursor-pointer">Yogyakarta</button>
           <button type="button" data-city="surabaya" onclick="selectCity('surabaya')" class="city-tab px-4 py-2 rounded-full bg-surface-container-low text-on-surface-variant border border-outline-variant font-label text-label-md hover:text-primary transition-colors cursor-pointer">Surabaya</button>
@@ -565,13 +468,13 @@
       <div id="pricingContainer" data-reveal data-reveal-group class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
         <noscript>
           <p class="col-span-full text-center font-body text-body-sm text-on-surface-variant rounded-xl bg-surface-container-low border border-outline-variant p-6">
-            Aktifkan JavaScript untuk melihat pilihan paket harga First Class &amp; First Private di Yogyakarta, Surabaya, Jakarta, Tangsel, dan Pontianak, atau hubungi admin via WhatsApp di +62 851-6299-2597.
+            Aktifkan JavaScript untuk melihat pilihan paket harga First Class di Yogyakarta, Surabaya, Jakarta, Tangsel, dan Pontianak, atau hubungi admin via WhatsApp di +62 851-6299-2597.
           </p>
         </noscript>
       </div>
     </section>
 
-    <!-- [FC-mentors | Hijau: Collection-OS] SPOTLIGHT TIM MENTOR -->
+    <!-- [FC-mentors | Hijau: Collection-OS] TIM MENTOR -->
     <section id="mentors" data-cms-id="FC-mentors" data-cms-type="collection-os" class="spotlight-ambient-surface overflow-x-hidden bg-surface-container-low/75 border-y border-outline-variant py-12 lg:py-20">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 flex flex-col gap-8 lg:gap-10">
         <div data-reveal class="text-center max-w-2xl mx-auto">
@@ -579,53 +482,26 @@
           <h2 class="font-headline text-headline-md lg:text-headline-lg text-primary" data-design-text-token="headline-md">Dibimbing Langsung Oleh Praktisi</h2>
         </div>
 
-        <!-- Stationary White Stage + Sliding Frosted-Glass Photo Frames -->
-        <div data-spotlight-slider tabindex="0" role="region" aria-roledescription="carousel" aria-label="Tim Mentor First Class" class="spotlight-slider flex flex-col gap-8">
-          <div class="spotlight-stage">
-            <div class="spotlight-stage-card" aria-hidden="true"></div>
-            <div class="spotlight-track">
-              <article data-spotlight-slide data-slot="active" class="spotlight-slide">
-                <div class="spotlight-media-frame">
-                  <img src="../assets/img/team/ron.jpg" alt="Ron Ashrovy" width="240" height="240" class="w-full h-full object-cover object-top" loading="lazy" decoding="async" />
-                </div>
-                <div class="spotlight-content">
-                  <span class="spotlight-role inline-flex self-start px-3.5 py-1 rounded-full bg-primary-container/90 text-primary font-label text-label-sm uppercase tracking-wider">Founder &amp; CEO</span>
-                  <h3 class="spotlight-name font-headline text-headline-md lg:text-headline-lg text-primary">Ron Ashrovy</h3>
-                  <p class="spotlight-bio font-body text-body-md lg:text-body-lg text-on-surface-variant leading-relaxed">Inisiator wadah pengembangan diri Dialogika.</p>
-                </div>
-              </article>
-              <article data-spotlight-slide data-slot="next" class="spotlight-slide">
-                <div class="spotlight-media-frame">
-                  <img src="../assets/img/mentor/fanny.jpg" alt="Fanny Carolina" width="240" height="240" class="w-full h-full object-cover object-top" loading="lazy" decoding="async" />
-                </div>
-                <div class="spotlight-content">
-                  <span class="spotlight-role inline-flex self-start px-3.5 py-1 rounded-full bg-primary-container/90 text-primary font-label text-label-sm uppercase tracking-wider">Mentor Yogyakarta</span>
-                  <h3 class="spotlight-name font-headline text-headline-md lg:text-headline-lg text-primary">Fanny Carolina</h3>
-                  <p class="spotlight-bio font-body text-body-md lg:text-body-lg text-on-surface-variant leading-relaxed">Public Speaker &amp; Coach First Class.</p>
-                </div>
-              </article>
-              <article data-spotlight-slide data-slot="prev" class="spotlight-slide">
-                <div class="spotlight-media-frame">
-                  <img src="../assets/img/mentor/rio.jpg" alt="Rio Fariza" width="240" height="240" class="w-full h-full object-cover object-top" loading="lazy" decoding="async" />
-                </div>
-                <div class="spotlight-content">
-                  <span class="spotlight-role inline-flex self-start px-3.5 py-1 rounded-full bg-primary-container/90 text-primary font-label text-label-sm uppercase tracking-wider">Mentor Solo &amp; Area</span>
-                  <h3 class="spotlight-name font-headline text-headline-md lg:text-headline-lg text-primary">Rio Fariza</h3>
-                  <p class="spotlight-bio font-body text-body-md lg:text-body-lg text-on-surface-variant leading-relaxed">Trainer Komunikasi &amp; Presentasi Bisnis.</p>
-                </div>
-              </article>
-            </div>
-          </div>
-
-          <div class="flex items-center justify-center gap-4">
-            <button type="button" data-spotlight-prev aria-label="Mentor sebelumnya" class="spotlight-nav-btn">
-              <span class="material-symbols-outlined text-body-lg">chevron_left</span>
-            </button>
-            <div data-spotlight-dots class="spotlight-dots" aria-label="Navigasi slide mentor"></div>
-            <button type="button" data-spotlight-next aria-label="Mentor berikutnya" class="spotlight-nav-btn">
-              <span class="material-symbols-outlined text-body-lg">chevron_right</span>
-            </button>
-          </div>
+        <!-- Static Mentor Grid (3 Profil) -->
+        <div data-reveal-group class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <article data-reveal data-spotlight class="rounded-xl bg-surface border border-outline-variant shadow-sm p-5 flex flex-col items-center text-center gap-3">
+            <img src="../assets/img/team/ron.jpg" alt="Ron Ashrovy" width="240" height="240" class="w-20 h-20 rounded-full object-cover object-top border border-outline-variant" loading="lazy" decoding="async" />
+            <span class="inline-flex px-3.5 py-1 rounded-full bg-primary-container text-primary font-label text-label-sm uppercase tracking-wider">Founder &amp; CEO</span>
+            <h3 class="font-headline text-headline-sm text-primary">Ron Ashrovy</h3>
+            <p class="font-body text-body-sm text-on-surface-variant">Inisiator wadah pengembangan diri Dialogika.</p>
+          </article>
+          <article data-reveal data-spotlight class="rounded-xl bg-surface border border-outline-variant shadow-sm p-5 flex flex-col items-center text-center gap-3">
+            <img src="../assets/img/mentor/fanny.jpg" alt="Fanny Carolina" width="240" height="240" class="w-20 h-20 rounded-full object-cover object-top border border-outline-variant" loading="lazy" decoding="async" />
+            <span class="inline-flex px-3.5 py-1 rounded-full bg-primary-container text-primary font-label text-label-sm uppercase tracking-wider">Mentor Yogyakarta</span>
+            <h3 class="font-headline text-headline-sm text-primary">Fanny Carolina</h3>
+            <p class="font-body text-body-sm text-on-surface-variant">Public Speaker &amp; Coach First Class.</p>
+          </article>
+          <article data-reveal data-spotlight class="rounded-xl bg-surface border border-outline-variant shadow-sm p-5 flex flex-col items-center text-center gap-3">
+            <img src="../assets/img/mentor/rio.jpg" alt="Rio Fariza" width="240" height="240" class="w-20 h-20 rounded-full object-cover object-top border border-outline-variant" loading="lazy" decoding="async" />
+            <span class="inline-flex px-3.5 py-1 rounded-full bg-primary-container text-primary font-label text-label-sm uppercase tracking-wider">Mentor Solo &amp; Area</span>
+            <h3 class="font-headline text-headline-sm text-primary">Rio Fariza</h3>
+            <p class="font-body text-body-sm text-on-surface-variant">Trainer Komunikasi &amp; Presentasi Bisnis.</p>
+          </article>
         </div>
       </div>
     </section>
@@ -760,7 +636,7 @@
         </div>
 
         <div class="lg:col-span-7 relative">
-          <div aria-hidden="true" class="relative rounded-lg overflow-hidden border border-outline-variant bg-surface-container-low min-h-80 p-6 flex flex-col justify-between shadow-inner" style="background-image: radial-gradient(circle at 1px 1px, rgba(15, 97, 168, 0.14) 1px, transparent 0); background-size: 22px 22px;">
+          <div class="relative rounded-lg overflow-hidden border border-outline-variant bg-surface-container-low min-h-80 p-6 flex flex-col justify-between shadow-inner" style="background-image: radial-gradient(circle at 1px 1px, rgba(15, 97, 168, 0.14) 1px, transparent 0); background-size: 22px 22px;">
             <div class="relative z-10 flex flex-wrap items-center justify-between gap-2">
               <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface border border-outline-variant font-label text-label-sm text-primary shadow-sm">
                 <span class="w-2 h-2 rounded-full bg-success"></span>
@@ -783,6 +659,10 @@
                 </div>
               </div>
             </div>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=Kelas+Public+Speaking+Dialogika+Jalan+Sumbawa+Purwosari+Sinduadi+Sleman+Yogyakarta" target="_blank" rel="noopener noreferrer" class="office-map-link relative z-10 block w-full mb-6 rounded-lg overflow-hidden border border-outline-variant" aria-label="Buka lokasi kantor Dialogika di Google Maps">
+              <img src="../assets/img/program/first-class/map-sleman.webp" alt="Peta lokasi kantor Dialogika di Sleman, Yogyakarta" class="w-full h-48 object-cover" loading="lazy" decoding="async" />
+            </a>
+            <iframe class="office-map relative z-10 block w-full h-48 mb-6 rounded-lg border border-outline-variant" src="https://maps.google.com/maps?q=-7.752615%2C110.382387&amp;z=16&amp;output=embed" title="Peta lokasi kantor Dialogika di Sleman, Yogyakarta" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
             <div class="relative z-10 flex flex-wrap items-center justify-between gap-3 pt-3 border-t border-outline-variant/80">
               <div class="flex flex-wrap items-center gap-2 font-label text-label-sm text-on-surface-variant">
                 <span class="px-2.5 py-1 rounded-full bg-surface border border-outline-variant">5 mnt dari UGM</span>
@@ -795,7 +675,6 @@
               </a>
             </div>
           </div>
-          <iframe class="absolute inset-0 z-20 h-full w-full rounded-lg border-0" src="https://maps.google.com/maps?q=-7.752615%2C110.382387&amp;z=16&amp;output=embed" title="Peta lokasi kantor Dialogika di Sleman, Yogyakarta" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
         </div>
       </div>
     </section>
@@ -1062,7 +941,6 @@
     }
 
     const PRICING_DATA = {
-      class: {
         yogyakarta: [
           {
             name: 'First Class Basic',
@@ -1129,81 +1007,9 @@
             features: ['Praktek Langsung di Kafe Pontianak', 'Durasi 90 Menit / Sesi', 'Garansi Mengulang Gratis', 'Video Progress & e-Certificate', 'DP & Cicilan Tersedia']
           }
         ]
-      },
-      private: {
-        yogyakarta: [
-          {
-            name: 'First Private Yogyakarta',
-            badge: '1–3 PESERTA',
-            price: 'IDR 5.000.000',
-            sub: 'Jadwal & Lokasi Fleksibel • 10x Pertemuan',
-            featured: true,
-            features: ['Bimbingan Eksklusif 1-on-1 atau Mini Group (1–3 org)', 'Kurikulum disesuaikan kebutuhan spesifik Anda', 'Jadwal & Kafe bisa ditentukan bersama mentor', 'Garansi Mengulang & Video Progress']
-          }
-        ],
-        surabaya: [
-          {
-            name: 'First Private Surabaya',
-            badge: '1–3 PESERTA',
-            price: 'IDR 5.500.000',
-            sub: 'Jadwal & Lokasi Fleksibel • 10x Pertemuan',
-            featured: true,
-            features: ['Bimbingan Eksklusif 1-on-1 atau Mini Group (1–3 org)', 'Kurikulum disesuaikan kebutuhan spesifik Anda', 'Jadwal fleksibel area Surabaya', 'Garansi Mengulang & Video Progress']
-          }
-        ],
-        jakarta: [
-          {
-            name: 'First Private Jakarta',
-            badge: '1–3 PESERTA',
-            price: 'IDR 6.500.000',
-            sub: 'Jadwal & Lokasi Fleksibel • 10x Pertemuan',
-            featured: true,
-            features: ['Bimbingan Eksklusif 1-on-1 atau Mini Group (1–3 org)', 'Kurikulum disesuaikan kebutuhan spesifik Anda', 'Jadwal fleksibel area Jakarta', 'Garansi Mengulang & Video Progress']
-          }
-        ],
-        tangsel: [
-          {
-            name: 'First Private Tangsel',
-            badge: '1–3 PESERTA',
-            price: 'IDR 5.500.000',
-            sub: 'Jadwal & Lokasi Fleksibel • 10x Pertemuan',
-            featured: true,
-            features: ['Bimbingan Eksklusif 1-on-1 atau Mini Group (1–3 org)', 'Kurikulum disesuaikan kebutuhan spesifik Anda', 'Jadwal fleksibel area Bintaro & Tangsel', 'Garansi Mengulang & Video Progress']
-          }
-        ],
-        pontianak: [
-          {
-            name: 'First Private Pontianak',
-            badge: '1–3 PESERTA',
-            price: 'IDR 5.000.000',
-            sub: 'Jadwal & Lokasi Fleksibel • 10x Pertemuan',
-            featured: true,
-            features: ['Bimbingan Eksklusif 1-on-1 atau Mini Group (1–3 org)', 'Kurikulum disesuaikan kebutuhan spesifik Anda', 'Jadwal fleksibel area Pontianak', 'Garansi Mengulang & Video Progress']
-          }
-        ]
-      }
     };
 
-    let activeMode = 'class';
     let activeCity = 'yogyakarta';
-
-    function switchClassMode(mode) {
-      activeMode = mode;
-      const classBtn = document.getElementById('modeBtn-class');
-      const privBtn = document.getElementById('modeBtn-private');
-      if (mode === 'class') {
-        classBtn.classList.add('bg-primary', 'text-on-primary');
-        classBtn.classList.remove('text-on-surface-variant');
-        privBtn.classList.remove('bg-primary', 'text-on-primary');
-        privBtn.classList.add('text-on-surface-variant');
-      } else {
-        privBtn.classList.add('bg-primary', 'text-on-primary');
-        privBtn.classList.remove('text-on-surface-variant');
-        classBtn.classList.remove('bg-primary', 'text-on-primary');
-        classBtn.classList.add('text-on-surface-variant');
-      }
-      renderPricing();
-    }
 
     function selectCity(city) {
       activeCity = city;
@@ -1223,7 +1029,7 @@
     function renderPricing() {
       const container = document.getElementById('pricingContainer');
       if (!container) return;
-      const plans = PRICING_DATA[activeMode][activeCity] || [];
+      const plans = PRICING_DATA[activeCity] || [];
       container.innerHTML = '';
       if (plans.length >= 3) {
         container.className = 'grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch';
@@ -1362,134 +1168,9 @@
       });
     }
 
-    let heroDocIndex = 0;
-    const HERO_DOC_TOTAL = 5;
-    let heroDocTimer = null;
-
-    function smoothScrollTrackTo(el, targetLeft, duration = 520) {
-      const startLeft = el.scrollLeft;
-      const diff = targetLeft - startLeft;
-      if (Math.abs(diff) < 1) {
-        el.style.scrollSnapType = '';
-        return;
-      }
-      const startTime = performance.now();
-      el.style.scrollSnapType = 'none';
-
-      function easeInOutQuart(t) {
-        return t < 0.5 ? 8 * t * t * t * t : 1 - Math.pow(-2 * t + 2, 4) / 2;
-      }
-
-      function step(now) {
-        const elapsed = now - startTime;
-        const progress = Math.min(elapsed / duration, 1);
-        el.scrollLeft = startLeft + diff * easeInOutQuart(progress);
-        if (progress < 1) {
-          requestAnimationFrame(step);
-        } else {
-          el.style.scrollSnapType = '';
-        }
-      }
-      requestAnimationFrame(step);
-    }
-
-    function updateHeroDocUI(idx) {
-      heroDocIndex = idx;
-      document.querySelectorAll('.hero-doc-dot').forEach((dot, i) => {
-        if (i === idx) {
-          dot.classList.add('w-6', 'bg-accent');
-          dot.classList.remove('w-2', 'bg-on-primary/40');
-        } else {
-          dot.classList.remove('w-6', 'bg-accent');
-          dot.classList.add('w-2', 'bg-on-primary/40');
-        }
-      });
-    }
-
-    function goToHeroDoc(idx) {
-      const track = document.getElementById('heroDocTrack');
-      if (!track) return;
-      const targetIdx = (idx + HERO_DOC_TOTAL) % HERO_DOC_TOTAL;
-      smoothScrollTrackTo(track, targetIdx * track.clientWidth);
-      updateHeroDocUI(targetIdx);
-      resetHeroDocAutoPlay();
-    }
-
-    function stepHeroDoc(delta) {
-      goToHeroDoc(heroDocIndex + delta);
-    }
-
-    function resetHeroDocAutoPlay() {
-      if (heroDocTimer) clearInterval(heroDocTimer);
-      heroDocTimer = setInterval(() => {
-        const track = document.getElementById('heroDocTrack');
-        if (!track) return;
-        const nextIdx = (heroDocIndex + 1) % HERO_DOC_TOTAL;
-        smoothScrollTrackTo(track, nextIdx * track.clientWidth);
-        updateHeroDocUI(nextIdx);
-      }, 4000);
-    }
-
-    function initHeroDocCarousel() {
-      const track = document.getElementById('heroDocTrack');
-      if (!track) return;
-
-      let isDown = false;
-      let startX = 0;
-      let scrollStart = 0;
-
-      track.addEventListener('pointerdown', (e) => {
-        isDown = true;
-        startX = e.clientX;
-        scrollStart = track.scrollLeft;
-        track.style.scrollSnapType = 'none';
-        track.setPointerCapture(e.pointerId);
-        if (heroDocTimer) clearInterval(heroDocTimer);
-      });
-
-      track.addEventListener('pointermove', (e) => {
-        if (!isDown) return;
-        const dx = e.clientX - startX;
-        track.scrollLeft = scrollStart - dx;
-      });
-
-      const endDrag = () => {
-        if (!isDown) return;
-        isDown = false;
-        const width = track.clientWidth || 1;
-        const snappedIdx = Math.max(0, Math.min(HERO_DOC_TOTAL - 1, Math.round(track.scrollLeft / width)));
-        smoothScrollTrackTo(track, snappedIdx * width, 360);
-        updateHeroDocUI(snappedIdx);
-        resetHeroDocAutoPlay();
-      };
-
-      track.addEventListener('pointerup', endDrag);
-      track.addEventListener('pointercancel', endDrag);
-
-      track.addEventListener('scroll', () => {
-        if (isDown) return;
-        const width = track.clientWidth || 1;
-        const idx = Math.round(track.scrollLeft / width);
-        if (idx !== heroDocIndex && idx >= 0 && idx < HERO_DOC_TOTAL) {
-          updateHeroDocUI(idx);
-        }
-      }, { passive: true });
-
-      track.addEventListener('mouseenter', () => {
-        if (heroDocTimer) clearInterval(heroDocTimer);
-      });
-      track.addEventListener('mouseleave', () => {
-        resetHeroDocAutoPlay();
-      });
-
-      updateHeroDocUI(0);
-      resetHeroDocAutoPlay();
-    }
-
     document.addEventListener('DOMContentLoaded', () => {
       renderSyllabus();
       renderPricing();
-      initHeroDocCarousel();
       initRegisterModalEvents();
     });
   </script>
