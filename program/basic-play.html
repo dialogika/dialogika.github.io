@@ -482,8 +482,8 @@
           </div>
 
           <!-- Right: Active Session Spotlight (5 cols) -->
-          <div data-reveal="scale" data-spotlight class="lg:col-span-5 rounded-xl bg-surface border-2 border-secondary p-6 shadow-md sticky top-24 flex flex-col gap-5">
-            <div class="flex items-center justify-between gap-3">
+          <div data-reveal="scale" data-spotlight class="lg:col-span-5 min-w-0 rounded-xl bg-surface border-2 border-secondary p-6 shadow-md flex flex-col gap-5">
+            <div class="flex flex-wrap items-center justify-between gap-2">
               <span id="sylBadge" class="px-3 py-1 rounded-full bg-primary-container text-primary font-label text-label-sm font-semibold">Sesi #1 • Keberanian</span>
               <span id="sylLevel" class="px-3 py-1 rounded-full bg-surface-container-low text-secondary font-label text-label-sm">Format: Full Practice</span>
             </div>
@@ -493,7 +493,7 @@
               <p id="sylDesc" class="font-body text-body-md text-on-surface-variant mt-2 leading-relaxed">Latihan dasar berbicara di hadapan peserta lain via Zoom untuk mengikis rasa gugup dan membangun keberanian tampil.</p>
             </div>
 
-            <div class="grid grid-cols-3 gap-3 pt-2 border-t border-outline-variant">
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2 border-t border-outline-variant">
               <div class="rounded-md bg-surface-container-low p-3">
                 <p class="font-label text-label-sm text-on-surface-variant">Durasi</p>
                 <p id="sylDuration" class="font-headline text-label-lg text-primary mt-0.5">90 Menit</p>
@@ -513,7 +513,7 @@
               <ul id="sylOutcomes" class="flex flex-col gap-2 font-body text-body-sm text-on-surface"></ul>
             </div>
 
-            <div class="flex items-center justify-between pt-3 border-t border-outline-variant">
+            <div class="flex flex-wrap items-center justify-between gap-2 pt-3 border-t border-outline-variant">
               <button type="button" onclick="stepSyllabus(-1)" class="inline-flex items-center gap-1 px-4 py-2 rounded-full bg-surface-container-low text-primary font-label text-label-md hover:bg-surface-container-high transition-colors cursor-pointer">
                 <span class="material-symbols-outlined text-body-md">chevron_left</span>
                 <span>Sebelumnya</span>
