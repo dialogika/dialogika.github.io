@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-30T10:52:00.841Z",
+  "generated_at": "2026-12-30T14:16:27.359Z",
   "site_settings": {
     "email": "admin@dialogika.co",
     "wa_number": "6285162992597",
@@ -255,14 +255,14 @@
   ],
   "mentors": [
     {
-      "id": "fanny-carolina",
-      "source_mentor_id": "",
+      "id": "os-mentor-Fanny Carolina",
+      "source_mentor_id": "Fanny Carolina",
       "name": "Fanny Carolina",
       "role_label": "Mentor Yogyakarta",
-      "short_bio": "Public Speaker & Coach First Class.",
-      "photo_url": "assets/img/mentor/fanny.jpg",
-      "cta_label": "Lihat First Class",
-      "cta_url": "program/first-class.html",
+      "short_bio": "Mentor praktisi Public Speaking & Komunikasi Dialogika.",
+      "photo_url": "https://tim.dialogika.co/api/storage/mentor-avatars/website/fanny.jpg?token=8a9fb5798750577cc61297fd0247231d",
+      "cta_label": "Konsultasi Kelas",
+      "cta_url": "",
       "location_badge": "Yogyakarta",
       "is_featured_home": true,
       "sort_order": 1,
@@ -274,26 +274,26 @@
       "name": "Naufal Dzaky",
       "role_label": "Mentor Dialogika",
       "short_bio": "Mentor praktisi Public Speaking & Komunikasi Dialogika.",
-      "photo_url": "https://www.dialogika.co/assets/img/mentor/muhammad-naufal-dzaky.webp",
+      "photo_url": "https://tim.dialogika.co/api/storage/mentor-avatars/website/muhammad-naufal-dzaky.webp?token=c2c5f021bdb615a89e761e0ea6545695",
+      "cta_label": "Konsultasi Kelas",
+      "cta_url": "",
+      "location_badge": "Dialogika",
+      "is_featured_home": true,
+      "sort_order": 2,
+      "is_active": true
+    },
+    {
+      "id": "os-mentor-Maria Saraswati Kinasih Hapsari",
+      "source_mentor_id": "Maria Saraswati Kinasih Hapsari",
+      "name": "Maria Saraswati Kinasih Hapsari",
+      "role_label": "Mentor Dialogika",
+      "short_bio": "Mentor praktisi Public Speaking & Komunikasi Dialogika.",
+      "photo_url": "https://tim.dialogika.co/api/storage/mentor-avatars/website/maria-saraswati.webp?token=594c749862c7dd045ae8f0e9cdab4a6f",
       "cta_label": "Konsultasi Kelas",
       "cta_url": "",
       "location_badge": "Dialogika",
       "is_featured_home": true,
       "sort_order": 3,
-      "is_active": true
-    },
-    {
-      "id": "os-mentor-Husnul Fatiya",
-      "source_mentor_id": "Husnul Fatiya",
-      "name": "Husnul Fatiya",
-      "role_label": "Mentor Dialogika",
-      "short_bio": "Mentor praktisi Public Speaking & Komunikasi Dialogika.",
-      "photo_url": "https://www.dialogika.co/assets/img/mentor/tiya.jpg",
-      "cta_label": "Konsultasi Kelas",
-      "cta_url": "",
-      "location_badge": "Dialogika",
-      "is_featured_home": true,
-      "sort_order": 6,
       "is_active": true
     }
   ]
