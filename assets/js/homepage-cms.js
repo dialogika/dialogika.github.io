@@ -358,26 +358,23 @@
     if (!Array.isArray(mentors) || !mentors.length) return;
     var section = document.querySelector('[data-cms-id="S10-mentors"]');
     if (!section) return;
-    var slides = section.querySelectorAll("[data-spotlight-slide]");
-    if (!slides.length) return;
+    var track = section.querySelector(".spotlight-track");
+    if (!track) return;
 
-    mentors.slice(0, slides.length).forEach(function (m, idx) {
-      var slide = slides[idx];
-      if (!slide) return;
-      var img = slide.querySelector(".spotlight-media-frame img");
-      if (img && m.photo_url) {
-        img.setAttribute("src", safeUrl(m.photo_url, img.getAttribute("src")));
-        img.setAttribute("alt", (m.name || "Mentor") + " — " + (m.role_label || "Dialogika"));
-      }
-      var roleEl = slide.querySelector(".spotlight-role");
-      if (roleEl && m.role_label) roleEl.textContent = m.role_label;
-      var nameEl = slide.querySelector(".spotlight-name");
-      if (nameEl && m.name) nameEl.textContent = m.name;
-      var bioEl = slide.querySelector(".spotlight-bio");
-      if (bioEl && m.short_bio) bioEl.textContent = m.short_bio;
-
-      var actionWrap = slide.querySelector(".spotlight-action");
-      if (actionWrap) {
+    track.innerHTML = mentors
+      .map(function (m, idx) {
+        var slot =
+          idx === 0
+            ? "active"
+            : idx === 1
+              ? "next"
+              : idx === mentors.length - 1
+                ? "prev"
+                : "far-next";
+        var photoSrc = safeUrl(m.photo_url, "assets/img/mentor/fanny.jpg");
+        var roleLabel = m.role_label || "Mentor Dialogika";
+        var name = m.name || "Mentor Dialogika";
+        var bio = m.short_bio || "Mentor praktisi Public Speaking & Komunikasi Dialogika.";
         var ctaLabel = m.cta_label || "Konsultasi Kelas";
         var ctaHtml = m.cta_url
           ? '<a href="' +
@@ -386,22 +383,52 @@
             escHtml(ctaLabel) +
             '</span><span class="material-symbols-outlined text-body-md group-hover:translate-x-1 transition-transform duration-200">arrow_forward</span></a>'
           : '<button type="button" onclick="openRegisterModal(\'Konsultasi Bersama ' +
-            escHtml(m.name) +
+            escHtml(name) +
             '\')" class="group inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-primary text-on-primary font-label text-label-md shadow-sm hover:bg-secondary transition-colors cursor-pointer"><span>' +
             escHtml(ctaLabel) +
             '</span><span class="material-symbols-outlined text-body-md group-hover:translate-x-1 transition-transform duration-200">arrow_forward</span></button>';
-
         var locBadge = m.location_badge || "Dialogika";
-        actionWrap.innerHTML =
+
+        return (
+          '<article data-spotlight-slide data-slot="' +
+          slot +
+          '" class="spotlight-slide">' +
+          '<div class="spotlight-media-frame">' +
+          '<img src="' +
+          escHtml(photoSrc) +
+          '" alt="' +
+          escHtml(name + " — " + roleLabel) +
+          '" class="w-full h-full object-cover object-top" loading="lazy">' +
+          "</div>" +
+          '<div class="spotlight-content">' +
+          '<span class="spotlight-role inline-flex self-start px-3.5 py-1 rounded-full bg-primary-container/90 text-primary font-label text-label-sm uppercase tracking-wider">' +
+          escHtml(roleLabel) +
+          "</span>" +
+          '<h3 class="spotlight-name font-headline text-headline-md lg:text-headline-lg text-primary">' +
+          escHtml(name) +
+          "</h3>" +
+          '<p class="spotlight-bio font-body text-body-md lg:text-body-lg text-on-surface-variant leading-relaxed">' +
+          escHtml(bio) +
+          "</p>" +
+          '<div class="spotlight-action pt-2 flex flex-wrap items-center gap-3">' +
           ctaHtml +
           '<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant font-label text-label-sm text-secondary">' +
           '<span class="material-symbols-outlined text-body-sm">location_on</span>' +
           "<span>" +
           escHtml(locBadge) +
           "</span>" +
-          "</span>";
-      }
-    });
+          "</span>" +
+          "</div>" +
+          "</div>" +
+          "</article>"
+        );
+      })
+      .join("");
+
+    var slider = section.querySelector("[data-spotlight-slider]");
+    if (slider && typeof slider.__spotlightRefresh === "function") {
+      slider.__spotlightRefresh();
+    }
   }
 
   function wireRegisterModalIntegration() {

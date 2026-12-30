@@ -776,20 +776,55 @@
       });
 
       // Klik langsung kotak kaca buram kiri (prev) atau kanan (next)
-      slides.forEach(function (slide) {
-        var frame = slide.querySelector(".spotlight-media-frame");
-        if (!frame) return;
-        frame.addEventListener("click", function (e) {
-          var slot = slide.getAttribute("data-slot");
-          if (slot === "prev") {
-            e.preventDefault();
-            goTo(activeIdx - 1, true);
-          } else if (slot === "next") {
-            e.preventDefault();
-            goTo(activeIdx + 1, true);
-          }
+      function bindSlideClicks() {
+        slides.forEach(function (slide) {
+          var frame = slide.querySelector(".spotlight-media-frame");
+          if (!frame || frame.dataset.clickBound === "1") return;
+          frame.dataset.clickBound = "1";
+          frame.addEventListener("click", function (e) {
+            var slot = slide.getAttribute("data-slot");
+            if (slot === "prev") {
+              e.preventDefault();
+              goTo(activeIdx - 1, true);
+            } else if (slot === "next") {
+              e.preventDefault();
+              goTo(activeIdx + 1, true);
+            }
+          });
         });
-      });
+      }
+      bindSlideClicks();
+
+      slider.__spotlightRefresh = function () {
+        slides = Array.prototype.slice.call(
+          slider.querySelectorAll("[data-spotlight-slide]")
+        );
+        total = slides.length;
+        activeIdx = 0;
+        if (!total) return;
+        dots = [];
+        if (dotsWrap) {
+          dotsWrap.innerHTML = "";
+          slides.forEach(function (slide, idx) {
+            var dot = document.createElement("button");
+            dot.type = "button";
+            dot.className = "spotlight-dot";
+            var nameEl = slide.querySelector(".spotlight-name");
+            var labelText = nameEl ? nameEl.textContent.trim() : "Slide " + (idx + 1);
+            dot.setAttribute("aria-label", "Tampilkan " + labelText);
+            dot.addEventListener("click", function () {
+              goTo(idx, true);
+            });
+            dotsWrap.appendChild(dot);
+            dots.push(dot);
+          });
+          dotsWrap.classList.toggle("hidden", total <= 1);
+        }
+        prevBtns.forEach(function (btn) { btn.classList.toggle("hidden", total <= 1); });
+        nextBtns.forEach(function (btn) { btn.classList.toggle("hidden", total <= 1); });
+        bindSlideClicks();
+        render(true);
+      };
 
       slider.addEventListener("keydown", function (e) {
         if (e.key === "ArrowLeft") {
