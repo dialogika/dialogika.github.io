@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "alumni": [
+    {
+      "slug": "aditya-eka-prasetya",
+      "id": "qthBhlBEPFWrAmt3Bs3h15eD64C3",
+      "name": "Aditya Eka Prasetya",
+      "position": "Website Development",
+      "division": "Branding Division",
+      "category": "tech",
+      "university": "Pendidikan Teknik Informatika — UNY",
+      "badges": ["Completed Intern", "Excellent Talent"],
+      "featured": true,
+      "photo": "../assets/img/intern/dwiki.jpg",
+      "wa": "https://wa.me/6283114143114",
+      "linkedin": "https://www.linkedin.com/in/aditya-eka-prasetya",
+      "instagram": "https://www.instagram.com/aditty.aa",
+      "summary": "Saya adalah seorang Backend-focused Software Engineer sekaligus mahasiswa Pendidikan Teknik Informatika di UNY yang berpengalaman merancang sistem SaaS dan arsitektur backend scalable.",
+      "about": "Saya adalah seorang Backend-focused Software Engineer sekaligus mahasiswa jurusan Pendidikan Teknik Informatika di Universitas Negeri Yogyakarta. Saya memiliki ketertarikan yang kuat pada pengembangan arsitektur backend yang scalable serta penerapan sistem machine learning. Saya berpengalaman dalam merancang dan membangun platform eksperimental untuk kebutuhan riset, sistem SaaS, dan aplikasi mobile yang ditenagai oleh machine learning.",
+      "scores": {
+        "ach": { "value": "24.5", "label": "Outstanding", "pct": 98 },
+        "int": { "value": "23.8", "label": "Outstanding", "pct": 95 },
+        "tw": { "value": "22.4", "label": "Very Good", "pct": 90 },
+        "oc": { "value": "24.1", "label": "Outstanding", "pct": 96 },
+        "tl": { "value": "21.6", "label": "Very Good", "pct": 86 },
+        "sct": { "value": "23.2", "label": "Outstanding", "pct": 93 }
+      },
+      "achievements": [
+        "Mengembangkan Antarmuka Pengguna Baru: Berhasil membangun dan merilis interface halaman publik 'First Kids' untuk mendukung perluasan segmen program perusahaan.",
+        "Mengoptimalkan Sistem Pembayaran & Retensi: Peningkatan sistem payment dan fitur kode referal untuk kelancaran transaksi dan strategi marketing.",
+        "Meningkatkan Efisiensi Manajemen Kelas: Fitur real-time pada menu Class Management dan sorting ketersediaan kelas.",
+        "Optimalisasi Perencanaan Kelas: Antarmuka Class Planning dengan filter card 'Kelas belum dijadwalkan'.",
+        "Otomatisasi Dokumen Akademik: Fitur Generate Certificate untuk mengotomatisasi pembuatan sertifikat tim Client & Product.",
+        "Mendigitalisasi Proses Rekrutmen: Formulir rekrutmen end-to-end mentor & tim inti serta menu Candidate Team untuk HR.",
+        "Sistem Kerja WFH & Keuangan Internal: Modul presensi khusus WFH, Operational Expenses, dan formulir Reimbursement intern."
+      ],
+      "supervisor_note": "Aditya menunjukkan inisiatif luar biasa, rapi dalam arsitektur kode, dan konsisten menuntaskan setiap fitur strategis tepat waktu."
+    },
+    {
+      "slug": "marheni-berna-rahmawati",
+      "id": "INT-HR-2025-02",
+      "name": "Marheni Berna Rahmawati",
+      "position": "Recruiters Specialist",
+      "division": "Human Resources Division",
+      "category": "hr",
+      "university": "Psikologi — Universitas 'Aisyiyah Yogyakarta",
+      "badges": ["Completed Intern"],
+      "featured": false,
+      "photo": "../assets/img/intern/anisa.jpg",
+      "wa": "https://wa.me/6285780007799",
+      "linkedin": "https://www.linkedin.com/company/dialogika",
+      "instagram": "https://instagram.com/dialogika.co",
+      "summary": "Lulusan Psikologi dari Universitas 'Aisyiyah Yogyakarta dengan ketertarikan kuat di bidang Human Resources, khususnya recruitment serta compensation & benefit.",
+      "about": "Lulusan Psikologi dari Universitas 'Aisyiyah Yogyakarta dengan ketertarikan kuat di bidang Human Resources, khususnya end-to-end recruitment, screening kandidat, wawancara berbasis kompetensi, serta administrasi compensation & benefit.",
+      "scores": {
+        "ach": { "value": "23.2", "label": "Outstanding", "pct": 93 },
+        "int": { "value": "22.5", "label": "Very Good", "pct": 90 },
+        "tw": { "value": "23.6", "label": "Outstanding", "pct": 94 },
+        "oc": { "value": "23.0", "label": "Outstanding", "pct": 92 },
+        "tl": { "value": "21.8", "label": "Very Good", "pct": 87 },
+        "sct": { "value": "22.9", "label": "Outstanding", "pct": 92 }
+      },
+      "achievements": [
+        "Mengelola pipeline screening & wawancara lebih dari 80 kandidat intern dan mentor lintas divisi.",
+        "Menyusun standar rubrik wawancara behavioral untuk mempercepat keputusan rekrutmen.",
+        "Mengkoordinasikan proses onboarding batch intern baru dengan tingkat kepuasan tinggi."
+      ],
+      "supervisor_note": "Marheni teliti dalam asesmen kandidat dan komunikatif saat menjembatani kebutuhan user dan pelamar."
+    },
+    {
+      "slug": "fitriani",
+      "id": "INT-CR-2025-03",
+      "name": "Fitriani",
+      "position": "AI Content / Copy Writer",
+      "division": "Branding Division",
+      "category": "creative",
+      "university": "Ilmu Komunikasi — Universitas Amikom Yogyakarta",
+      "badges": ["Completed Intern", "Extended Intern"],
+      "featured": false,
+      "photo": "../assets/img/intern/bella.jpg",
+      "wa": "https://wa.me/6285780007799",
+      "linkedin": "https://www.linkedin.com/company/dialogika",
+      "instagram": "https://instagram.com/dialogika.co",
+      "summary": "Mahasiswi Ilmu Komunikasi Universitas Amikom Yogyakarta dengan pengalaman script writer untuk project film, iklan, dan konten media sosial digital.",
+      "about": "Mahasiswi Ilmu Komunikasi Universitas Amikom Yogyakarta yang berfokus pada copywriting persuasif, scriptwriting untuk video pendek & iklan, serta produksi konten edukasi public speaking yang terukur.",
+      "scores": {
+        "ach": { "value": "23.9", "label": "Outstanding", "pct": 96 },
+        "int": { "value": "23.4", "label": "Outstanding", "pct": 94 },
+        "tw": { "value": "22.8", "label": "Very Good", "pct": 91 },
+        "oc": { "value": "24.0", "label": "Outstanding", "pct": 96 },
+        "tl": { "value": "21.5", "label": "Very Good", "pct": 86 },
+        "sct": { "value": "22.6", "label": "Very Good", "pct": 90 }
+      },
+      "achievements": [
+        "Menulis lebih dari 45 naskah Reels, carousel edukasi, dan copywriting campaign pendaftaran kelas.",
+        "Dipercaya memperpanjang masa magang (Extended Intern) untuk memimpin riset konten mingguan.",
+        "Meningkatkan save rate konten edukasi @dialogika.co melalui pendekatan storytelling."
+      ],
+      "supervisor_note": "Fitriani memiliki kepekaan narasi yang kuat dan mampu menerjemahkan brief rumit menjadi copy yang ringan."
+    },
+    {
+      "slug": "deinar-aghazi-saragih",
+      "id": "INT-VE-2025-04",
+      "name": "Deinar Aghazi Saragih",
+      "position": "Video Editor",
+      "division": "Branding Division",
+      "category": "creative",
+      "university": "Matematika — Universitas Gadjah Mada",
+      "badges": ["Completed Intern"],
+      "featured": false,
+      "photo": "../assets/img/intern/firas.jpg",
+      "wa": "https://wa.me/6285780007799",
+      "linkedin": "https://www.linkedin.com/company/dialogika",
+      "instagram": "https://instagram.com/dialogika.co",
+      "summary": "Mahasiswa Tahun ke-3 dari Universitas Gadjah Mada jurusan Matematika yang memiliki minat dan bakat di bidang Media, Video Editing, dan Informasi.",
+      "about": "Mahasiswa Universitas Gadjah Mada jurusan Matematika yang memadukan ketelitian analitis dengan kreativitas visual dalam produksi video pendek, motion graphics, dan dokumentasi kelas Dialogika.",
+      "scores": {
+        "ach": { "value": "23.1", "label": "Outstanding", "pct": 92 },
+        "int": { "value": "22.9", "label": "Outstanding", "pct": 92 },
+        "tw": { "value": "22.2", "label": "Very Good", "pct": 89 },
+        "oc": { "value": "22.7", "label": "Very Good", "pct": 91 },
+        "tl": { "value": "21.0", "label": "Very Good", "pct": 84 },
+        "sct": { "value": "22.5", "label": "Very Good", "pct": 90 }
+      },
+      "achievements": [
+        "Memproduksi puluhan video Reels edukasi & testimoni alumni dengan ritme pacing tinggi.",
+        "Membangun template motion graphics & subtitle standar brand Dialogika.",
+        "Mendokumentasikan kelas offline dan event corporate di Yogyakarta."
+      ],
+      "supervisor_note": "Deinar cepat menangkap arahan visual dan sangat rapi dalam manajemen aset footage."
+    },
+    {
+      "slug": "hafizah-az-zahra",
+      "id": "INT-TM-2025-05",
+      "name": "Hafizah Az-Zahra",
+      "position": "Telemarketing",
+      "division": "Closing Division",
+      "category": "business",
+      "university": "Ilmu Komunikasi — Universitas Amikom Yogyakarta",
+      "badges": ["Completed Intern"],
+      "featured": false,
+      "photo": "../assets/img/intern/elfa.jpg",
+      "wa": "https://wa.me/6285780007799",
+      "linkedin": "https://www.linkedin.com/company/dialogika",
+      "instagram": "https://instagram.com/dialogika.co",
+      "summary": "Mahasiswi Ilmu Komunikasi Universitas Amikom Yogyakarta dengan ketertarikan pada Digital Marketing dan komunikasi persuasif kepada konsumen.",
+      "about": "Mahasiswi Ilmu Komunikasi Universitas Amikom Yogyakarta yang berfokus pada komunikasi konsultatif, follow-up prospek kelas, dan edukasi calon member untuk menemukan program public speaking yang tepat.",
+      "scores": {
+        "ach": { "value": "23.4", "label": "Outstanding", "pct": 94 },
+        "int": { "value": "22.8", "label": "Very Good", "pct": 91 },
+        "tw": { "value": "23.1", "label": "Outstanding", "pct": 92 },
+        "oc": { "value": "22.9", "label": "Outstanding", "pct": 92 },
+        "tl": { "value": "21.4", "label": "Very Good", "pct": 86 },
+        "sct": { "value": "23.0", "label": "Outstanding", "pct": 92 }
+      },
+      "achievements": [
+        "Menangani konsultasi ratusan leads program First Class, Basic Class, dan Kids secara responsif.",
+        "Menyusun script follow-up ramah yang membantu meningkatkan rasio konversi pendaftaran.",
+        "Menjaga akurasi pencatatan CRM harian di divisi Closing."
+      ],
+      "supervisor_note": "Hafizah sangat ramah, sabar menggali kebutuhan calon member, dan konsisten mencapai target follow-up."
+    },
+    {
+      "slug": "hazel-haikal",
+      "id": "INT-PD-2025-06",
+      "name": "Hazel Haikal",
+      "position": "People Development",
+      "division": "Human Resources Division",
+      "category": "hr",
+      "university": "Ilmu Komunikasi — Universitas Gadjah Mada",
+      "badges": ["Completed Intern"],
+      "featured": false,
+      "photo": "../assets/img/intern/ihsan.jpg",
+      "wa": "https://wa.me/6285780007799",
+      "linkedin": "https://www.linkedin.com/company/dialogika",
+      "instagram": "https://instagram.com/dialogika.co",
+      "summary": "Mahasiswa Ilmu Komunikasi Universitas Gadjah Mada dengan minat pada organisasi serta manajemen, memiliki skill komunikasi dan adaptabilitas tinggi.",
+      "about": "Mahasiswa Ilmu Komunikasi Universitas Gadjah Mada yang aktif mengembangkan program bonding, evaluasi kinerja intern, serta budaya belajar kolaboratif di lingkungan kerja Dialogika.",
+      "scores": {
+        "ach": { "value": "22.9", "label": "Outstanding", "pct": 92 },
+        "int": { "value": "23.2", "label": "Outstanding", "pct": 93 },
+        "tw": { "value": "23.8", "label": "Outstanding", "pct": 95 },
+        "oc": { "value": "23.0", "label": "Outstanding", "pct": 92 },
+        "tl": { "value": "22.5", "label": "Very Good", "pct": 90 },
+        "sct": { "value": "22.4", "label": "Very Good", "pct": 90 }
+      },
+      "achievements": [
+        "Merancang sesi evaluasi bulanan & 1-on-1 check-in bagi seluruh peserta magang aktif.",
+        "Memfasilitasi acara team building dan sharing session internal antar divisi.",
+        "Menyusun dokumentasi KPI & panduan budaya kerja untuk batch intern berikutnya."
+      ],
+      "supervisor_note": "Hazel punya empati tinggi dan kemampuan fasilitasi kelompok yang sangat matang."
+    },
+    {
+      "slug": "ulfiatun-wahidah",
+      "id": "INT-AK-2025-07",
+      "name": "Ulfiatun Wahidah",
+      "position": "Admin Kelas",
+      "division": "Happy Division",
+      "category": "business",
+      "university": "Bimbingan & Konseling Islam — UIN Saefuddin Zuhri",
+      "badges": ["Completed Intern"],
+      "featured": false,
+      "photo": "../assets/img/intern/nadifa.jpg",
+      "wa": "https://wa.me/6285780007799",
+      "linkedin": "https://www.linkedin.com/company/dialogika",
+      "instagram": "https://instagram.com/dialogika.co",
+      "summary": "Lulusan Bimbingan dan Konseling Islam UIN Saefuddin Zuhri Purwokerto dengan minat tinggi di bidang komunikasi, pendidikan, dan pemecahan masalah sistematis.",
+      "about": "Lulusan Bimbingan dan Konseling Islam UIN Saefuddin Zuhri yang berdedikasi memastikan setiap sesi kelas online maupun offline berjalan lancar, hangat, dan terkoordinasi rapi antara mentor dan member.",
+      "scores": {
+        "ach": { "value": "23.0", "label": "Outstanding", "pct": 92 },
+        "int": { "value": "22.4", "label": "Very Good", "pct": 90 },
+        "tw": { "value": "23.5", "label": "Outstanding", "pct": 94 },
+        "oc": { "value": "23.3", "label": "Outstanding", "pct": 93 },
+        "tl": { "value": "21.7", "label": "Very Good", "pct": 87 },
+        "sct": { "value": "23.1", "label": "Outstanding", "pct": 92 }
+      },
+      "achievements": [
+        "Mengelola koordinasi jadwal, presensi, dan grup belajar lebih dari 25 batch kelas aktif.",
+        "Menjaga tingkat kepuasan peserta kelas di atas 97% selama periode magang.",
+        "Membantu penyusunan SOP pengingat kelas otomatis bagi mentor dan member."
+      ],
+      "supervisor_note": "Ulfiatun sangat terorganisir, tenang menghadapi situasi mendadak, dan dipercaya oleh para mentor."
+    },
+    {
+      "slug": "m-rachmeza-ibrahim",
+      "id": "INT-HR-2025-08",
+      "name": "M. Rachmeza Ibrahim",
+      "position": "HR Generalist",
+      "division": "Human Resources Division",
+      "category": "hr",
+      "university": "Psikologi — Universitas Islam Indonesia",
+      "badges": ["Completed Intern"],
+      "featured": false,
+      "photo": "../assets/img/intern/rizky.jpg",
+      "wa": "https://wa.me/6285780007799",
+      "linkedin": "https://www.linkedin.com/company/dialogika",
+      "instagram": "https://instagram.com/dialogika.co",
+      "summary": "Mahasiswa S1 Psikologi Universitas Islam Indonesia dengan sertifikasi CHRNLP serta pengalaman asesmen psikologi dan behavioral interview.",
+      "about": "Mahasiswa S1 Psikologi Universitas Islam Indonesia bersertifikasi CHRNLP yang berpengalaman dalam asesmen psikologi, behavioral interview, serta pengelolaan administrasi SDM harian.",
+      "scores": {
+        "ach": { "value": "23.3", "label": "Outstanding", "pct": 93 },
+        "int": { "value": "22.7", "label": "Very Good", "pct": 91 },
+        "tw": { "value": "22.9", "label": "Outstanding", "pct": 92 },
+        "oc": { "value": "23.4", "label": "Outstanding", "pct": 94 },
+        "tl": { "value": "22.1", "label": "Very Good", "pct": 88 },
+        "sct": { "value": "22.8", "label": "Very Good", "pct": 91 }
+      },
+      "achievements": [
+        "Melaksanakan behavioral event interview & menyusun laporan psikogram kandidat.",
+        "Merapikan database kontrak, surat keterangan magang, dan evaluasi kinerja tim.",
+        "Berkontribusi dalam penyusunan alur manpower planning triwulanan."
+      ],
+      "supervisor_note": "Rachmeza membawa pendekatan psikologi yang terstruktur dan profesional dalam setiap proses HR."
+    },
+    {
+      "slug": "erena-valentina",
+      "id": "INT-CC-2025-09",
+      "name": "Erena Valentina",
+      "position": "Content Creator",
+      "division": "Branding Division",
+      "category": "creative",
+      "university": "Ilmu Komunikasi — Yogyakarta",
+      "badges": ["Completed Intern"],
+      "featured": false,
+      "photo": "../assets/img/intern/tiara.jpg",
+      "wa": "https://wa.me/6285780007799",
+      "linkedin": "https://www.linkedin.com/company/dialogika",
+      "instagram": "https://instagram.com/dialogika.co",
+      "summary": "Adaptable, fast-learning individual with experience in event coordination, public speaking, and community-driven digital projects.",
+      "about": "Kreator konten komunikatif dengan pengalaman tampil di depan kamera, koordinasi event komunitas, serta membangun kampanye digital yang dekat dengan audiens anak muda.",
+      "scores": {
+        "ach": { "value": "23.5", "label": "Outstanding", "pct": 94 },
+        "int": { "value": "23.6", "label": "Outstanding", "pct": 94 },
+        "tw": { "value": "23.2", "label": "Outstanding", "pct": 93 },
+        "oc": { "value": "22.8", "label": "Very Good", "pct": 91 },
+        "tl": { "value": "22.0", "label": "Very Good", "pct": 88 },
+        "sct": { "value": "22.9", "label": "Outstanding", "pct": 92 }
+      },
+      "achievements": [
+        "Menjadi talent utama di lebih dari 30 konten video pendek edukasi public speaking.",
+        "Mengoordinasikan produksi konten kolaborasi bersama mentor & alumni kelas.",
+        "Menjaga konsistensi jadwal publikasi harian Instagram & TikTok Dialogika."
+      ],
+      "supervisor_note": "Erena sangat ekspresif, cepat beradaptasi dengan tren konten, dan penuh energi positif di tim."
+    }
+  ]
+}

@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Program Magang Yogyakarta | Internship Dialogika</title>
+  <meta name="description" content="Program Magang 3 Bulan di Yogyakarta bersama Dialogika — bangun skill teknis, mental kerja, portofolio nyata, dan gratis kelas public speaking.">
+  <link rel="icon" href="../assets/img/favicon.webp">
+
+  <!-- Shared dialogika.co Header & Footer CSS -->
+  <link href="../assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="../assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
+  <link href="../assets/css/homepage.css" rel="stylesheet">
+  <link href="../assets/css/footer-legacy.css" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'primary': '#0b2b6a', 'on-primary': '#FFFFFF', 'primary-container': '#EEF0FF', 'on-primary-container': '#001848',
+            'secondary': '#0057CF', 'on-secondary': '#FFFFFF', 'secondary-container': '#DAE2FF', 'on-secondary-container': '#001946',
+            'accent': '#f9c72e', 'on-accent': '#151e2f', 'accent-hover': '#f7b12c',
+            'surface': '#FFFFFF', 'on-surface': '#151e2f', 'surface-container-low': '#F4F7FC',
+            'surface-container': '#EEF4FF', 'surface-container-high': '#E1E2EE',
+            'on-surface-variant': '#444650', 'outline': '#757781', 'outline-variant': '#E1E2EE',
+            'navy-deep': '#000E32', 'on-navy-deep': '#FFFFFF', 'royal-blue': '#0163ea', 'on-royal-blue': '#FFFFFF'
+          },
+          borderRadius: { 'sm': '8px', 'DEFAULT': '12px', 'md': '16px', 'lg': '24px', 'full': '9999px' },
+          spacing: {
+            'gutter-xs': '4px', 'gutter-sm': '8px', 'gutter-md': '16px', 'gutter-lg': '24px',
+            'gutter-xl': '32px', 'section-sm': '48px', 'section-md': '64px', 'section-lg': '80px'
+          },
+          fontFamily: {
+            'display': ['"Poppins"', 'sans-serif'], 'headline': ['"Poppins"', 'sans-serif'],
+            'title': ['"Poppins"', 'sans-serif'], 'body': ['"Open Sans"', 'sans-serif'], 'label': ['"Open Sans"', 'sans-serif']
+          },
+          fontSize: {
+            'display-lg': ['48px', { lineHeight: '58px', letterSpacing: '-0.5px', fontWeight: '700' }],
+            'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+            'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+            'headline-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '-0.15px', fontWeight: '700' }],
+            'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+            'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+            'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+            'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+            'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+            'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+            'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }]
+          }
+        }
+      }
+    };
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,500;0,600;0,700;1,600;1,700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    @keyframes intern-marquee { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+    .intern-marquee-track { display: flex; width: max-content; animation: intern-marquee 18s linear infinite; }
+    .intern-marquee-wrap:hover .intern-marquee-track { animation-play-state: paused; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Shared dialogika.co Header -->
+    <dialogika-header base=".." class="contents"></dialogika-header>
+
+    <main class="flex-1">
+
+      <!-- Hero Section -->
+      <section id="hero" class="bg-gradient-to-br from-navy-deep via-primary to-royal-blue text-on-primary py-section-sm lg:py-section-lg">
+        <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+            <div class="flex items-center">
+              <span role="status" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-surface-container text-on-primary-container font-label text-label-sm">
+                <span class="material-symbols-outlined text-title-md text-secondary" aria-hidden="true">rocket_launch</span>
+                <span>DIALOGIKA INTERNSHIP PROGRAM</span>
+              </span>
+            </div>
+
+            <h1 class="font-display text-display-lg-mobile lg:text-display-lg text-on-primary text-balance">
+              Building Career... <span class="text-accent italic">Isn&#39;t Simple.</span>
+            </h1>
+
+            <p class="font-body text-body-lg text-primary-container max-w-prose text-pretty">
+              Kami tidak hanya membentuk keterampilan teknis melalui proyek nyata, tetapi juga pola pikir, ketahanan mental, serta kemampuan public speaking untuk karier masa depanmu di Yogyakarta.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+              <a href="#positions" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded-full bg-accent text-on-accent font-headline text-label-lg shadow-md hover:bg-accent-hover transition-transform hover:-translate-y-0.5">
+                <span>Pilih Posisi Intern</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+
+              <a href="resume.html" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded-full bg-surface text-primary font-headline text-label-lg shadow-sm hover:bg-surface-container-low transition-colors">
+                <span class="material-symbols-outlined text-title-md text-secondary" aria-hidden="true">verified</span>
+                <span>Lihat Resume Alumni</span>
+              </a>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-gutter-lg pt-gutter-sm text-label-sm text-primary-container">
+              <div class="inline-flex items-center gap-1.5">
+                <span class="material-symbols-outlined text-title-md text-accent" aria-hidden="true">check_circle</span>
+                <span>Durasi 3 Bulan</span>
+              </div>
+              <div class="inline-flex items-center gap-1.5">
+                <span class="material-symbols-outlined text-title-md text-accent" aria-hidden="true">check_circle</span>
+                <span>Gratis Kelas Public Speaking</span>
+              </div>
+              <div class="inline-flex items-center gap-1.5">
+                <span class="material-symbols-outlined text-title-md text-accent" aria-hidden="true">check_circle</span>
+                <span>Sleman, Yogyakarta</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hero Right Visual -->
+          <div class="lg:col-span-5 relative">
+            <div class="bg-surface rounded-lg p-3 shadow-xl">
+              <div class="relative rounded-md overflow-hidden bg-surface-container-low">
+                <img src="../assets/img/portfolio/1.webp" alt="Tim Internship Dialogika Yogyakarta" class="w-full h-72 sm:h-80 object-cover">
+              </div>
+              <div class="grid grid-cols-2 gap-gutter-md pt-3 px-1 pb-1">
+                <div class="bg-surface-container-low rounded-sm p-3 border border-outline-variant">
+                  <p class="font-label text-label-sm text-on-surface-variant">Posisi Terbuka</p>
+                  <p class="font-headline text-headline-md text-primary tabular-nums">13 Divisi</p>
+                </div>
+                <div class="bg-surface-container-low rounded-sm p-3 border border-outline-variant">
+                  <p class="font-label text-label-sm text-on-surface-variant">Lokasi Magang</p>
+                  <p class="font-headline text-headline-md text-secondary">Yogyakarta</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Shared Partner Strip -->
+      <section aria-label="Mitra Resmi Dialogika" class="bg-surface border-b border-outline-variant py-6">
+        <div class="max-w-7xl mx-auto px-0 lg:px-gutter-xl flex flex-col items-center gap-4">
+          <p class="px-4 font-label text-label-sm text-on-surface-variant uppercase tracking-wider text-center">
+            Jejaring Alumni &amp; Mitra Kampus Dialogika
+          </p>
+          <div class="w-full relative overflow-hidden intern-marquee-wrap py-1">
+            <div class="pointer-events-none absolute inset-y-0 left-0 w-10 bg-gradient-to-r from-surface to-transparent z-10"></div>
+            <div class="pointer-events-none absolute inset-y-0 right-0 w-10 bg-gradient-to-l from-surface to-transparent z-10"></div>
+            <div id="intern-partner-track" class="intern-marquee-track items-center">
+              <div class="flex items-center gap-4 lg:gap-5 shrink-0 pr-4 lg:pr-5">
+                <span class="inline-flex items-center px-5 py-2.5 rounded-full bg-white border border-outline-variant shadow-sm shrink-0"><img src="../assets/img/corporate/ugm.png" alt="Universitas Gadjah Mada" class="h-7 w-auto object-contain" loading="lazy"></span>
+                <span class="inline-flex items-center px-5 py-2.5 rounded-full bg-white border border-outline-variant shadow-sm shrink-0"><img src="../assets/img/corporate/ui.png" alt="Universitas Indonesia" class="h-7 w-auto object-contain" loading="lazy"></span>
+                <span class="inline-flex items-center px-5 py-2.5 rounded-full bg-white border border-outline-variant shadow-sm shrink-0"><img src="../assets/img/corporate/PertaminaDrilling.png" alt="Pertamina Drilling" class="h-7 w-auto object-contain" loading="lazy"></span>
+                <span class="inline-flex items-center px-5 py-2.5 rounded-full bg-white border border-outline-variant shadow-sm shrink-0"><img src="../assets/img/corporate/uad.png" alt="Universitas Ahmad Dahlan" class="h-7 w-auto object-contain" loading="lazy"></span>
+                <span class="inline-flex items-center px-5 py-2.5 rounded-full bg-white border border-outline-variant shadow-sm shrink-0"><img src="../assets/img/corporate/amikom.png" alt="Amikom Yogyakarta" class="h-7 w-auto object-contain" loading="lazy"></span>
+                <span class="inline-flex items-center px-5 py-2.5 rounded-full bg-white border border-outline-variant shadow-sm shrink-0"><img src="../assets/img/corporate/mnc.webp" alt="MNCTV" class="h-7 w-auto object-contain" loading="lazy"></span>
+                <span class="inline-flex items-center px-5 py-2.5 rounded-full bg-white border border-outline-variant shadow-sm shrink-0"><img src="../assets/img/corporate/avo.webp" alt="AVO Innovation" class="h-7 w-auto object-contain" loading="lazy"></span>
+              </div>
+              <div class="flex items-center gap-4 lg:gap-5 shrink-0 pr-4 lg:pr-5" aria-hidden="true">
+                <span class="inline-flex items-center px-5 py-2.5 rounded-full bg-white border border-outline-variant shadow-sm shrink-0"><img src="../assets/img/corporate/ugm.png" alt="" class="h-7 w-auto object-contain" loading="lazy"></span>
+                <span class="inline-flex items-center px-5 py-2.5 rounded-full bg-white border border-outline-variant shadow-sm shrink-0"><img src="../assets/img/corporate/ui.png" alt="" class="h-7 w-auto object-contain" loading="lazy"></span>
+                <span class="inline-flex items-center px-5 py-2.5 rounded-full bg-white border border-outline-variant shadow-sm shrink-0"><img src="../assets/img/corporate/PertaminaDrilling.png" alt="" class="h-7 w-auto object-contain" loading="lazy"></span>
+                <span class="inline-flex items-center px-5 py-2.5 rounded-full bg-white border border-outline-variant shadow-sm shrink-0"><img src="../assets/img/corporate/uad.png" alt="" class="h-7 w-auto object-contain" loading="lazy"></span>
+                <span class="inline-flex items-center px-5 py-2.5 rounded-full bg-white border border-outline-variant shadow-sm shrink-0"><img src="../assets/img/corporate/amikom.png" alt="" class="h-7 w-auto object-contain" loading="lazy"></span>
+                <span class="inline-flex items-center px-5 py-2.5 rounded-full bg-white border border-outline-variant shadow-sm shrink-0"><img src="../assets/img/corporate/mnc.webp" alt="" class="h-7 w-auto object-contain" loading="lazy"></span>
+                <span class="inline-flex items-center px-5 py-2.5 rounded-full bg-white border border-outline-variant shadow-sm shrink-0"><img src="../assets/img/corporate/avo.webp" alt="" class="h-7 w-auto object-contain" loading="lazy"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Requirement & Benefit -->
+      <section id="requirements" class="bg-surface py-section-md">
+        <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl flex flex-col gap-gutter-xl">
+          <div class="max-w-2xl flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-secondary uppercase tracking-wider">Requirement &amp; Benefit</span>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-primary">Siap Bertumbuh Bersama Tim?</h2>
+            <p class="font-body text-body-md text-on-surface-variant">Pastikan kamu memenuhi kualifikasi dasar ini sebelum mendaftar di program magang 3 bulan Dialogika.</p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg">
+            <article class="bg-surface-container-low rounded-md border border-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+              <div class="w-11 h-11 rounded-full bg-primary-container flex items-center justify-center text-primary"><span class="material-symbols-outlined text-headline-md" aria-hidden="true">location_on</span></div>
+              <h3 class="font-headline text-title-md text-on-surface">Tinggal di Yogyakarta</h3>
+              <p class="font-body text-body-md text-on-surface-variant">Bersedia mengikuti program magang secara aktif di Yogyakarta selama tiga bulan penuh.</p>
+            </article>
+            <article class="bg-surface-container-low rounded-md border border-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+              <div class="w-11 h-11 rounded-full bg-primary-container flex items-center justify-center text-primary"><span class="material-symbols-outlined text-headline-md" aria-hidden="true">bolt</span></div>
+              <h3 class="font-headline text-title-md text-on-surface">Respons Cepat</h3>
+              <p class="font-body text-body-md text-on-surface-variant">Mampu berkomunikasi cepat dan memiliki laptop pribadi serta alat transportasi.</p>
+            </article>
+            <article class="bg-surface-container-low rounded-md border border-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+              <div class="w-11 h-11 rounded-full bg-primary-container flex items-center justify-center text-primary"><span class="material-symbols-outlined text-headline-md" aria-hidden="true">center_focus_strong</span></div>
+              <h3 class="font-headline text-title-md text-on-surface">Memiliki Fokus</h3>
+              <p class="font-body text-body-md text-on-surface-variant">Tidak sedang terlibat aktif di banyak organisasi agar mampu mengelola waktu dengan efektif.</p>
+            </article>
+            <article class="bg-surface-container-low rounded-md border border-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+              <div class="w-11 h-11 rounded-full bg-primary-container flex items-center justify-center text-primary"><span class="material-symbols-outlined text-headline-md" aria-hidden="true">verified_user</span></div>
+              <h3 class="font-headline text-title-md text-on-surface">Aturan Dasar</h3>
+              <p class="font-body text-body-md text-on-surface-variant">Mematuhi budaya kerja terbuka, disiplin laporan, dan menerima suasana kerja kolaboratif Dialogika.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Intern Positions -->
+      <section id="positions" class="bg-surface-container-low py-section-md border-y border-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl flex flex-col gap-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-xs max-w-2xl">
+              <span class="font-label text-label-sm text-secondary uppercase tracking-wider">Intern Position</span>
+              <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-primary">Pilih Peran Terbaikmu</h2>
+              <p class="font-body text-body-md text-on-surface-variant">Semua posisi intern di Dialogika berperan penting dalam membangun produk, brand, dan pengalaman member.</p>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-gutter-sm" role="tablist" aria-label="Filter Posisi Magang">
+              <button type="button" data-filter="all" class="intern-tab px-4 py-2 rounded-full bg-primary text-on-primary font-headline text-label-lg transition-colors">Semua Posisi</button>
+              <button type="button" data-filter="creative" class="intern-tab px-4 py-2 rounded-full bg-surface text-on-surface-variant border border-outline-variant font-headline text-label-lg hover:border-secondary transition-colors">Creative &amp; Media</button>
+              <button type="button" data-filter="marketing" class="intern-tab px-4 py-2 rounded-full bg-surface text-on-surface-variant border border-outline-variant font-headline text-label-lg hover:border-secondary transition-colors">Marketing &amp; Client</button>
+              <button type="button" data-filter="tech-hr" class="intern-tab px-4 py-2 rounded-full bg-surface text-on-surface-variant border border-outline-variant font-headline text-label-lg hover:border-secondary transition-colors">HR &amp; Tech</button>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+            <article data-category="creative" class="intern-card bg-surface rounded-md border border-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md shadow-sm hover:shadow-md transition-shadow">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <div class="w-12 h-12 rounded-md bg-primary-container text-primary flex items-center justify-center"><span class="material-symbols-outlined text-headline-md" aria-hidden="true">videocam</span></div>
+                  <span class="px-3 py-1 rounded-full bg-accent text-on-accent font-label text-label-sm">Top Role</span>
+                </div>
+                <h3 class="font-headline text-title-lg text-on-surface">Content Creator</h3>
+                <p class="font-body text-body-md text-on-surface-variant">Merancang ide konten kreatif, tampil di depan kamera, dan membangun engagement media sosial Dialogika.</p>
+              </div>
+              <footer><a href="https://wa.me/6285780007799?text=Halo%20HR%20Dialogika%2C%20saya%20tertarik%20mendaftar%20magang%20posisi%20Content%20Creator." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full bg-gradient-to-b from-royal-blue to-primary text-on-primary font-headline text-label-lg shadow-sm hover:from-primary hover:to-royal-blue"><span>Daftar Posisi</span><span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span></a></footer>
+            </article>
+
+            <article data-category="marketing" class="intern-card bg-surface rounded-md border border-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md shadow-sm hover:shadow-md transition-shadow">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="w-12 h-12 rounded-md bg-primary-container text-primary flex items-center justify-center"><span class="material-symbols-outlined text-headline-md" aria-hidden="true">support_agent</span></div>
+                <h3 class="font-headline text-title-lg text-on-surface">Admin Kelas (Client Manager)</h3>
+                <p class="font-body text-body-md text-on-surface-variant">Mengelola komunikasi dengan member dan mentor, serta memastikan pengalaman kelas public speaking berjalan lancar.</p>
+              </div>
+              <footer><a href="https://wa.me/6285780007799?text=Halo%20HR%20Dialogika%2C%20saya%20tertarik%20mendaftar%20magang%20posisi%20Admin%20Kelas." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full bg-gradient-to-b from-royal-blue to-primary text-on-primary font-headline text-label-lg shadow-sm hover:from-primary hover:to-royal-blue"><span>Daftar Posisi</span><span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span></a></footer>
+            </article>
+
+            <article data-category="tech-hr" class="intern-card bg-surface rounded-md border border-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md shadow-sm hover:shadow-md transition-shadow">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <div class="w-12 h-12 rounded-md bg-primary-container text-primary flex items-center justify-center"><span class="material-symbols-outlined text-headline-md" aria-hidden="true">code</span></div>
+                  <span class="px-3 py-1 rounded-full bg-accent text-on-accent font-label text-label-sm">Tech</span>
+                </div>
+                <h3 class="font-headline text-title-lg text-on-surface">UI / Website Developer</h3>
+                <p class="font-body text-body-md text-on-surface-variant">Membangun halaman website yang cepat, responsif, dan terstruktur dengan standar SEO serta UI modern.</p>
+              </div>
+              <footer><a href="https://wa.me/6285780007799?text=Halo%20HR%20Dialogika%2C%20saya%20tertarik%20mendaftar%20magang%20posisi%20UI%20Website%20Developer." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full bg-gradient-to-b from-royal-blue to-primary text-on-primary font-headline text-label-lg shadow-sm hover:from-primary hover:to-royal-blue"><span>Daftar Posisi</span><span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span></a></footer>
+            </article>
+
+            <article data-category="creative" class="intern-card bg-surface rounded-md border border-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md shadow-sm hover:shadow-md transition-shadow">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="w-12 h-12 rounded-md bg-primary-container text-primary flex items-center justify-center"><span class="material-symbols-outlined text-headline-md" aria-hidden="true">palette</span></div>
+                <h3 class="font-headline text-title-lg text-on-surface">Design Specialist</h3>
+                <p class="font-body text-body-md text-on-surface-variant">Merancang materi visual yang elegan, persuasif, dan konsisten dengan identitas brand Dialogika.</p>
+              </div>
+              <footer><a href="https://wa.me/6285780007799?text=Halo%20HR%20Dialogika%2C%20saya%20tertarik%20mendaftar%20magang%20posisi%20Design%20Specialist." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full bg-gradient-to-b from-royal-blue to-primary text-on-primary font-headline text-label-lg shadow-sm hover:from-primary hover:to-royal-blue"><span>Daftar Posisi</span><span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span></a></footer>
+            </article>
+
+            <article data-category="creative" class="intern-card bg-surface rounded-md border border-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md shadow-sm hover:shadow-md transition-shadow">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="w-12 h-12 rounded-md bg-primary-container text-primary flex items-center justify-center"><span class="material-symbols-outlined text-headline-md" aria-hidden="true">movie_edit</span></div>
+                <h3 class="font-headline text-title-lg text-on-surface">Video Editor</h3>
+                <p class="font-body text-body-md text-on-surface-variant">Mengolah footage kelas dan konten edukasi menjadi video pendek sinematis untuk branding perusahaan.</p>
+              </div>
+              <footer><a href="https://wa.me/6285780007799?text=Halo%20HR%20Dialogika%2C%20saya%20tertarik%20mendaftar%20magang%20posisi%20Video%20Editor." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full bg-gradient-to-b from-royal-blue to-primary text-on-primary font-headline text-label-lg shadow-sm hover:from-primary hover:to-royal-blue"><span>Daftar Posisi</span><span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span></a></footer>
+            </article>
+
+            <article data-category="marketing" class="intern-card bg-surface rounded-md border border-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md shadow-sm hover:shadow-md transition-shadow">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="w-12 h-12 rounded-md bg-primary-container text-primary flex items-center justify-center"><span class="material-symbols-outlined text-headline-md" aria-hidden="true">campaign</span></div>
+                <h3 class="font-headline text-title-lg text-on-surface">Digital Marketing &amp; SEO Writer</h3>
+                <p class="font-body text-body-md text-on-surface-variant">Menganalisis Google Ads, riset kata kunci, serta menyusun artikel dan copywriting yang konversif.</p>
+              </div>
+              <footer><a href="https://wa.me/6285780007799?text=Halo%20HR%20Dialogika%2C%20saya%20tertarik%20mendaftar%20magang%20posisi%20Digital%20Marketing." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full bg-gradient-to-b from-royal-blue to-primary text-on-primary font-headline text-label-lg shadow-sm hover:from-primary hover:to-royal-blue"><span>Daftar Posisi</span><span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span></a></footer>
+            </article>
+
+            <article data-category="tech-hr" class="intern-card bg-surface rounded-md border border-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md shadow-sm hover:shadow-md transition-shadow">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="w-12 h-12 rounded-md bg-primary-container text-primary flex items-center justify-center"><span class="material-symbols-outlined text-headline-md" aria-hidden="true">groups</span></div>
+                <h3 class="font-headline text-title-lg text-on-surface">HR Generalist &amp; Recruiter</h3>
+                <p class="font-body text-body-md text-on-surface-variant">Berkoordinasi antar tim, mengelola administrasi SDM, serta melakukan wawancara rekrutmen intern dan mentor.</p>
+              </div>
+              <footer><a href="https://wa.me/6285780007799?text=Halo%20HR%20Dialogika%2C%20saya%20tertarik%20mendaftar%20magang%20posisi%20HR%20Generalist." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full bg-gradient-to-b from-royal-blue to-primary text-on-primary font-headline text-label-lg shadow-sm hover:from-primary hover:to-royal-blue"><span>Daftar Posisi</span><span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span></a></footer>
+            </article>
+
+            <article data-category="marketing" class="intern-card bg-surface rounded-md border border-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md shadow-sm hover:shadow-md transition-shadow">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="w-12 h-12 rounded-md bg-primary-container text-primary flex items-center justify-center"><span class="material-symbols-outlined text-headline-md" aria-hidden="true">insights</span></div>
+                <h3 class="font-headline text-title-lg text-on-surface">Social Media Analyst</h3>
+                <p class="font-body text-body-md text-on-surface-variant">Menganalisis performa media sosial perusahaan dan menyusun insight strategis berbasis data.</p>
+              </div>
+              <footer><a href="https://wa.me/6285780007799?text=Halo%20HR%20Dialogika%2C%20saya%20tertarik%20mendaftar%20magang%20posisi%20Social%20Media%20Analyst." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full bg-gradient-to-b from-royal-blue to-primary text-on-primary font-headline text-label-lg shadow-sm hover:from-primary hover:to-royal-blue"><span>Daftar Posisi</span><span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span></a></footer>
+            </article>
+
+            <article data-category="creative" class="intern-card bg-surface rounded-md border border-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md shadow-sm hover:shadow-md transition-shadow">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="w-12 h-12 rounded-md bg-primary-container text-primary flex items-center justify-center"><span class="material-symbols-outlined text-headline-md" aria-hidden="true">event</span></div>
+                <h3 class="font-headline text-title-lg text-on-surface">Event Organizer</h3>
+                <p class="font-body text-body-md text-on-surface-variant">Merencanakan dan mengeksekusi event komunitas, seminar, serta melatih komunikasi kolaboratif.</p>
+              </div>
+              <footer><a href="https://wa.me/6285780007799?text=Halo%20HR%20Dialogika%2C%20saya%20tertarik%20mendaftar%20magang%20posisi%20Event%20Organizer." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full bg-gradient-to-b from-royal-blue to-primary text-on-primary font-headline text-label-lg shadow-sm hover:from-primary hover:to-royal-blue"><span>Daftar Posisi</span><span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span></a></footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Join Our Vibes + Alumni Testimonials -->
+      <section id="vibes" class="bg-surface py-section-md">
+        <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl flex flex-col gap-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-secondary uppercase tracking-wider">Join Our Vibes</span>
+              <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-primary">Suasana Magang &amp; Kata Alumni</h2>
+            </div>
+            <a href="resume.html" class="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full bg-surface-container-low text-primary border border-outline-variant font-headline text-label-lg hover:border-secondary transition-colors">
+              <span>Lihat Resume Alumni</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+
+          <div class="grid grid-cols-2 lg:grid-cols-4 gap-gutter-md">
+            <img src="../assets/img/portfolio/2.webp" alt="Suasana Kerja Tim Intern Dialogika" class="w-full h-44 object-cover rounded-md border border-outline-variant" loading="lazy">
+            <img src="../assets/img/portfolio/3.webp" alt="Kolaborasi Proyek Intern" class="w-full h-44 object-cover rounded-md border border-outline-variant" loading="lazy">
+            <img src="../assets/img/portfolio/4.webp" alt="Diskusi Santai di Yogyakarta" class="w-full h-44 object-cover rounded-md border border-outline-variant" loading="lazy">
+            <img src="../assets/img/portfolio/5.webp" alt="Kebersamaan Tim Dialogika" class="w-full h-44 object-cover rounded-md border border-outline-variant" loading="lazy">
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+            <article class="bg-surface rounded-md border border-outline-variant p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md">
+              <p class="font-body text-body-md text-on-surface-variant text-pretty">“Pengalaman magang di Dialogika melatih saya berkomunikasi dengan percaya diri, berpikir cepat, dan membangun portofolio nyata bersama tim yang suportif.”</p>
+              <div class="flex items-center gap-gutter-md pt-gutter-xs border-t border-outline-variant">
+                <img src="../assets/img/intern/nadifa.jpg" alt="Naela Rosya N" class="w-11 h-11 rounded-full object-cover shrink-0" loading="lazy">
+                <div>
+                  <p class="font-headline text-title-md text-on-surface">Naela Rosya N</p>
+                  <p class="font-label text-label-sm text-secondary">Telemarketing Intern</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="bg-surface rounded-md border border-outline-variant p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md">
+              <p class="font-body text-body-md text-on-surface-variant text-pretty">“Suasana kerja yang santai namun tetap target-oriented membuat saya bebas bereksplorasi dalam merancang desain visual dan campaign Dialogika.”</p>
+              <div class="flex items-center gap-gutter-md pt-gutter-xs border-t border-outline-variant">
+                <img src="../assets/img/intern/dwiki.jpg" alt="M. Faris Naufal R" class="w-11 h-11 rounded-full object-cover shrink-0" loading="lazy">
+                <div>
+                  <p class="font-headline text-title-md text-on-surface">M. Faris Naufal R</p>
+                  <p class="font-label text-label-sm text-secondary">Design Specialist Intern</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="bg-surface rounded-md border border-outline-variant p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md">
+              <p class="font-body text-body-md text-on-surface-variant text-pretty">“Selain mengasah skill analisis konten dan media sosial, kesempatan mengikuti kelas public speaking menjadi nilai tambah terbesar selama magang.”</p>
+              <div class="flex items-center gap-gutter-md pt-gutter-xs border-t border-outline-variant">
+                <img src="../assets/img/intern/tiara.jpg" alt="Artika Dian Kumarajati" class="w-11 h-11 rounded-full object-cover shrink-0" loading="lazy">
+                <div>
+                  <p class="font-headline text-title-md text-on-surface">Artika Dian Kumarajati</p>
+                  <p class="font-label text-label-sm text-secondary">Social Media Analyst Intern</p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Basic Rules Internship -->
+      <section id="rules" class="bg-surface-container-low py-section-md border-t border-outline-variant">
+        <div class="max-w-4xl mx-auto px-gutter-md lg:px-gutter-xl flex flex-col gap-gutter-lg">
+          <div class="text-center flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-secondary uppercase tracking-wider">Dear Candidate</span>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-primary">Basic Rules Internship</h2>
+            <p class="font-body text-body-md text-on-surface-variant">Pahami budaya kerja dan aturan dasar Dialogika sebelum kamu bergabung.</p>
+          </div>
+
+          <div class="flex flex-col gap-gutter-md">
+            <details name="intern-rules" class="group bg-surface rounded-md border border-outline-variant p-gutter-md shadow-sm" open>
+              <summary class="flex items-center justify-between gap-gutter-md cursor-pointer list-none font-headline text-title-md text-on-surface">
+                <span>Mengerti Bahwa Internship Adalah Latihan Kerja (3 Bulan)</span>
+                <span class="material-symbols-outlined text-primary transition-transform group-open:rotate-180" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="pt-gutter-md mt-gutter-md border-t border-outline-variant">
+                <p class="font-body text-body-md text-on-surface-variant">Program berlangsung selama 3 bulan penuh di Yogyakarta dengan izin orang tua, fokus membentuk kesiapan kerja profesional dan ketahanan mental.</p>
+              </div>
+            </details>
+
+            <details name="intern-rules" class="group bg-surface rounded-md border border-outline-variant p-gutter-md shadow-sm">
+              <summary class="flex items-center justify-between gap-gutter-md cursor-pointer list-none font-headline text-title-md text-on-surface">
+                <span>No Excuse, No Blaming &amp; Budayakan Evaluasi Diri</span>
+                <span class="material-symbols-outlined text-primary transition-transform group-open:rotate-180" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="pt-gutter-md mt-gutter-md border-t border-outline-variant">
+                <p class="font-body text-body-md text-on-surface-variant">Tidak menjadi silent reader, selalu eksplorasi sebelum bertanya, berani mengakui kekeliruan untuk perbaikan, dan menjaga nama baik tim.</p>
+              </div>
+            </details>
+
+            <details name="intern-rules" class="group bg-surface rounded-md border border-outline-variant p-gutter-md shadow-sm">
+              <summary class="flex items-center justify-between gap-gutter-md cursor-pointer list-none font-headline text-title-md text-on-surface">
+                <span>Fast Response, Always On Cam &amp; Deal Done</span>
+                <span class="material-symbols-outlined text-primary transition-transform group-open:rotate-180" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="pt-gutter-md mt-gutter-md border-t border-outline-variant">
+                <p class="font-body text-body-md text-on-surface-variant">Komunikasi dilakukan secara responsif, menjaga koneksi internet stabil, on-cam saat meeting, menyusun laporan rutin, dan memastikan tugas tuntas hingga Deal Done.</p>
+              </div>
+            </details>
+
+            <details name="intern-rules" class="group bg-surface rounded-md border border-outline-variant p-gutter-md shadow-sm">
+              <summary class="flex items-center justify-between gap-gutter-md cursor-pointer list-none font-headline text-title-md text-on-surface">
+                <span>Ketentuan Izin &amp; Surat Peringatan</span>
+                <span class="material-symbols-outlined text-primary transition-transform group-open:rotate-180" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="pt-gutter-md mt-gutter-md border-t border-outline-variant">
+                <p class="font-body text-body-md text-on-surface-variant">Pengajuan izin wajib dikomunikasikan jauh-jauh hari melalui kanal resmi HR agar koordinasi tugas tim tetap berjalan mulus.</p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Shared dialogika.co Footer -->
+    <main-footer data-cms-id="S12-footer" data-cms-type="static"></main-footer>
+
+  </div>
+
+  <script src="../assets/js/site-shell.js" defer></script>
+  <script src="../assets/js/headerfooter.js" defer></script>
+  <script>
+    (function () {
+      var tabs = document.querySelectorAll('.intern-tab');
+      var cards = document.querySelectorAll('.intern-card');
+      tabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          var filter = tab.getAttribute('data-filter');
+          tabs.forEach(function (t) {
+            t.classList.remove('bg-primary', 'text-on-primary');
+            t.classList.add('bg-surface', 'text-on-surface-variant', 'border', 'border-outline-variant');
+          });
+          tab.classList.remove('bg-surface', 'text-on-surface-variant', 'border', 'border-outline-variant');
+          tab.classList.add('bg-primary', 'text-on-primary');
+          cards.forEach(function (card) {
+            if (filter === 'all' || card.getAttribute('data-category') === filter) card.removeAttribute('hidden');
+            else card.setAttribute('hidden', '');
+          });
+        });
+      });
+
+      // Sync shared partner logo marquee from homepage-cms.json
+      fetch('../assets/data/homepage-cms.json', { cache: 'no-store' })
+        .then(function (r) { return r.ok ? r.json() : null; })
+        .then(function (data) {
+          if (!data || !Array.isArray(data.partners)) return;
+          var track = document.getElementById('intern-partner-track');
+          if (!track) return;
+          var active = data.partners.filter(function (p) { return p && p.is_active !== false && p.logo_url; });
+          if (!active.length) return;
+          function buildSet(dup) {
+            return '<div class="flex items-center gap-4 lg:gap-5 shrink-0 pr-4 lg:pr-5"' + (dup ? ' aria-hidden="true"' : '') + '>' +
+              active.map(function (p) {
+                var src = /^(https?:\/\/|\/|\.\.\/)/.test(p.logo_url) ? p.logo_url : '../' + p.logo_url;
+                return '<span class="inline-flex items-center px-5 py-2.5 rounded-full bg-white border border-outline-variant shadow-sm shrink-0"><img src="' + src + '" alt="' + (dup ? '' : (p.name || '')) + '" class="h-7 w-auto object-contain" loading="lazy"></span>';
+              }).join('') + '</div>';
+          }
+          track.innerHTML = buildSet(false) + buildSet(true);
+        }).catch(function () {});
+    })();
+  </script>
+</body>
+</html>
