@@ -251,7 +251,7 @@
           "<div>" +
           '<div class="relative h-28 lg:h-44 overflow-hidden bg-surface-container shrink-0">' +
           '<img src="' +
-          escHtml(safeUrl(prog.thumbnail_url, "assets/img/homepage/image_2.webp")) +
+          escHtml(safeUrl(prog.thumbnail_url, "assets/img/homepage/program-first-class.webp")) +
           '" alt="' +
           escHtml(prog.title) +
           '" class="w-full h-full object-cover lg:group-hover:scale-110 transition-transform duration-500" loading="lazy" decoding="async">' +

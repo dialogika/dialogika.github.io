@@ -633,6 +633,40 @@ const mentorData = [
       .replace(/"/g, "&quot;");
   }
 
+  function formatExperienceShort(raw) {
+    const text = String(raw || "").trim();
+    const match = text.match(/(\d+(?:\s*-\s*\d+)?\+?)/);
+    if (match) {
+      const val = match[1].replace(/\s+/g, "");
+      const hasPlus = /\+|over|lebih/i.test(text) && !val.endsWith("+") && !val.includes("-");
+      return val + (hasPlus ? "+" : "") + " Thn";
+    }
+    return "5+ Thn";
+  }
+
+  function formatCityShort(city) {
+    const c = String(city || "Online").trim();
+    if (/yogyakarta/i.test(c)) return "Jogja";
+    if (/tangerang\s*selatan/i.test(c)) return "Tangsel";
+    return c;
+  }
+
+  function buildWaConsultUrl(name) {
+    const msg = "Halo Admin Dialogika, saya tertarik belajar bersama Mentor " + String(name || "Dialogika") + ".";
+    return "https://wa.me/6285162992597?text=" + encodeURIComponent(msg);
+  }
+
+  const VERIFIED_BADGE_SVG =
+    '<svg class="mr-card-verified" viewBox="0 0 24 24" aria-label="Mentor Terverifikasi" role="img">' +
+    '<path fill="#3B82F6" d="M22.25 12c0-1.43-.88-2.67-2.19-3.34.46-1.39.2-2.9-.81-3.91s-2.52-1.27-3.91-.81c-.66-1.31-1.91-2.19-3.34-2.19s-2.67.88-3.33 2.19c-1.4-.46-2.91-.2-3.92.81s-1.26 2.52-.8 3.91c-1.31.67-2.2 1.91-2.2 3.34s.89 2.67 2.2 3.34c-.46 1.39-.21 2.9.8 3.91s2.52 1.26 3.91.81c.67 1.31 1.91 2.19 3.34 2.19s2.68-.88 3.34-2.19c1.39.45 2.9.2 3.91-.81s1.27-2.52.81-3.91c1.31-.67 2.19-1.91 2.19-3.34z"/>' +
+    '<path fill="#FFFFFF" d="M10.54 15.66a.9.9 0 0 1-.64-.26l-2.68-2.68a.9.9 0 1 1 1.27-1.27l2.05 2.05 4.96-4.96a.9.9 0 1 1 1.27 1.27l-5.6 5.6a.9.9 0 0 1-.63.25z"/>' +
+    "</svg>";
+
+  const STAR_ICON_SVG =
+    '<svg class="mr-card-stat-star" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">' +
+    '<path d="M12 2.5l2.92 5.92 6.53.95-4.73 4.61 1.12 6.5L12 17.4l-5.84 3.08 1.12-6.5-4.73-4.61 6.53-.95L12 2.5z"/>' +
+    "</svg>";
+
   function render() {
     const query = (searchInput ? searchInput.value : "").toLowerCase().trim();
     const filtered = activeMentors.filter((m) => {
@@ -659,22 +693,49 @@ const mentorData = [
 
     gridEl.innerHTML = visibleList
       .map((m) => {
-        const meta = escapeHtml(m.skill) + " &bull; " + escapeHtml(m.city);
         const imgSrc = escapeHtml(m.image || "assets/img/mentor/placeholder.webp");
         const profileHref = escapeHtml(m.url || "#contact");
+        const waHref = escapeHtml(buildWaConsultUrl(m.name));
+        const expShort = escapeHtml(formatExperienceShort(m.experience));
+        const cityShort = escapeHtml(formatCityShort(m.city));
+        const ratingText = escapeHtml(m.rating || "4.9");
         return `
           <article class="mr-mentor-card">
             <div class="mr-card-media">
               <img src="${imgSrc}" alt="${escapeHtml(m.alt || m.name)}" loading="lazy" onerror="this.onerror=null;this.src='assets/img/mentor/placeholder.webp';" />
-              <span class="mr-card-badge ${badgeClass(m.mode)}">${escapeHtml(m.badge)}</span>
             </div>
+            <div class="mr-card-blur" aria-hidden="true"></div>
+            <div class="mr-card-scrim" aria-hidden="true"></div>
+            <span class="mr-card-badge ${badgeClass(m.mode)}">${escapeHtml(m.badge)}</span>
             <div class="mr-card-body">
-              <span class="mr-card-meta">${meta}</span>
-              <h3 class="mr-card-name">${escapeHtml(m.name)}</h3>
-              <p class="mr-card-bio">${escapeHtml(m.summary)}</p>
+              <div class="mr-card-head">
+                <div class="mr-card-name-row">
+                  <h3 class="mr-card-name" title="${escapeHtml(m.name)}">${escapeHtml(m.name)}</h3>
+                  ${VERIFIED_BADGE_SVG}
+                </div>
+                <p class="mr-card-bio">${escapeHtml(m.summary)}</p>
+              </div>
+              <div class="mr-card-stats">
+                <div class="mr-card-stat">
+                  <span class="mr-card-stat-val">${STAR_ICON_SVG}<span>${ratingText}</span></span>
+                  <span class="mr-card-stat-lbl">Rating</span>
+                </div>
+                <div class="mr-card-stat">
+                  <span class="mr-card-stat-val">${expShort}</span>
+                  <span class="mr-card-stat-lbl">Pengalaman</span>
+                </div>
+                <div class="mr-card-stat">
+                  <span class="mr-card-stat-val">${cityShort}</span>
+                  <span class="mr-card-stat-lbl">Lokasi</span>
+                </div>
+              </div>
               <div class="mr-card-footer">
-                <a href="${profileHref}" class="mr-btn mr-btn-royal mr-btn-full">
-                  Lihat Profil
+                <a href="${profileHref}" class="mr-card-cta-primary">
+                  <span class="material-symbols-outlined" aria-hidden="true">person</span>
+                  <span>Lihat Profil</span>
+                </a>
+                <a href="${waHref}" target="_blank" rel="noopener noreferrer" class="mr-card-cta-icon" aria-label="Konsultasi kelas bersama ${escapeHtml(m.name)}" title="Konsultasi via WhatsApp">
+                  <span class="material-symbols-outlined" aria-hidden="true">chat_bubble_outline</span>
                 </a>
               </div>
             </div>
