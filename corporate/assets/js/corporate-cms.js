@@ -138,14 +138,14 @@
             esc(prog.short_desc) +
             "</p>" +
             "</div>" +
-            '<footer class="flex items-center gap-2">' +
+            '<div class="flex items-center gap-2 pt-1">' +
             '<a href="' +
             esc(detailHref) +
             '" class="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full bg-gradient-to-b from-royal-blue to-primary text-on-primary font-headline text-label-lg shadow-sm hover:from-primary hover:to-royal-blue transition-transform duration-state-change hover:-translate-y-0.5">' +
             "<span>Lihat Detail</span>" +
             '<span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>' +
             "</a>" +
-            "</footer>" +
+            "</div>" +
             "</article>"
           );
         })

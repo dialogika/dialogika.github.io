@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pendaftaran Program Magang | Internship Dialogika</title>
+  <meta name="description" content="Formulir pendaftaran resmi Program Internship Dialogika di Yogyakarta. Kirim lamaranmu langsung ke tim recruitment Dialogika.">
+  <link rel="icon" href="../../assets/img/favicon.webp">
+
+  <!-- Shared dialogika.co Footer CSS (scoped to #footer, zero conflict with Tailwind) -->
+  <link href="../../assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="../../assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
+  <link href="../../assets/css/footer-legacy.css" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'primary': '#0b2b6a', 'on-primary': '#FFFFFF', 'primary-container': '#EEF0FF', 'on-primary-container': '#001848',
+            'secondary': '#0057CF', 'on-secondary': '#FFFFFF', 'secondary-container': '#DAE2FF', 'on-secondary-container': '#001946',
+            'accent': '#f9c72e', 'on-accent': '#151e2f', 'accent-hover': '#f7b12c',
+            'surface': '#FFFFFF', 'on-surface': '#151e2f', 'surface-container-low': '#F4F7FC',
+            'surface-container': '#EEF4FF', 'surface-container-high': '#E1E2EE',
+            'on-surface-variant': '#444650', 'outline': '#757781', 'outline-variant': '#E1E2EE',
+            'navy-deep': '#000E32', 'on-navy-deep': '#FFFFFF', 'royal-blue': '#0163ea', 'on-royal-blue': '#FFFFFF'
+          },
+          fontFamily: {
+            'display': ['"Poppins"', 'sans-serif'], 'headline': ['"Poppins"', 'sans-serif'],
+            'title': ['"Poppins"', 'sans-serif'], 'body': ['"Open Sans"', 'sans-serif'], 'label': ['"Open Sans"', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,500;0,600;0,700;1,600;1,700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface-container-low text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Exact dialogika.co Topbar + Header -->
+    <dialogika-header base="../.." class="contents"></dialogika-header>
+
+    <main class="flex-1">
+      <!-- Compact Header Strip -->
+      <section class="bg-gradient-to-br from-navy-deep via-primary to-royal-blue text-on-primary py-10 lg:py-12">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col gap-3">
+          <nav aria-label="Breadcrumb" class="flex items-center gap-2 text-xs text-primary-container/80">
+            <a href="../../" class="hover:text-white transition-colors">Home</a>
+            <span aria-hidden="true">/</span>
+            <a href="../" class="hover:text-white transition-colors">Internship</a>
+            <span aria-hidden="true">/</span>
+            <span class="text-white font-semibold">Daftar Magang</span>
+          </nav>
+          <div class="flex flex-wrap items-center justify-between gap-4">
+            <div>
+              <h1 class="font-display text-2xl sm:text-3xl lg:text-4xl font-bold text-white">
+                Pendaftaran Program <span class="text-accent">Internship Dialogika</span>
+              </h1>
+              <p class="mt-2 text-sm sm:text-base text-primary-container max-w-2xl">
+                Lengkapi formulir di bawah ini. Data pendaftaranmu akan langsung masuk ke sistem recruitment resmi Dialogika.
+              </p>
+            </div>
+            <a id="open-form-newtab" href="https://tim.dialogika.co/form/recruitment?track=internship" target="_blank" rel="noopener noreferrer"
+              class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/10 hover:bg-white/20 border border-white/20 text-xs sm:text-sm font-semibold text-white transition-colors shrink-0">
+              <span class="material-symbols-outlined text-base" aria-hidden="true">open_in_new</span>
+              <span>Buka Form di Tab Baru</span>
+            </a>
+          </div>
+          <div id="selected-position-badge" class="hidden pt-1">
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-accent text-on-accent text-xs font-semibold">
+              <span class="material-symbols-outlined text-sm" aria-hidden="true">work</span>
+              <span>Posisi dipilih: <strong id="selected-position-text"></strong></span>
+            </span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Live Recruitment Form Embed (tim.dialogika.co/form/recruitment?track=internship) -->
+      <section class="py-8 lg:py-12">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="bg-white rounded-2xl border border-outline-variant shadow-sm overflow-hidden">
+            <iframe
+              id="recruitment-iframe"
+              title="Formulir Pendaftaran Internship Dialogika"
+              src="https://tim.dialogika.co/form/recruitment?track=internship"
+              class="w-full min-h-[1200px] lg:min-h-[1150px] border-0 block"
+              loading="eager"
+              allow="clipboard-write"
+            ></iframe>
+          </div>
+          <p class="mt-4 text-center text-xs text-on-surface-variant">
+            Jika formulir tidak tampil dengan baik di perangkatmu, silakan buka langsung melalui
+            <a id="fallback-form-link" href="https://tim.dialogika.co/form/recruitment?track=internship" target="_blank" rel="noopener noreferrer" class="text-secondary font-semibold underline hover:text-primary">
+              halaman formulir resmi Dialogika
+            </a>.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <!-- Exact dialogika.co Footer -->
+    <main-footer data-cms-id="S12-footer" data-cms-type="static"></main-footer>
+  </div>
+
+  <script>
+    (function () {
+      var params = new URLSearchParams(window.location.search);
+      var position = params.get('position');
+      var targetUrl = new URL('https://tim.dialogika.co/form/recruitment');
+      targetUrl.searchParams.set('track', 'internship');
+      if (position && position.trim()) {
+        targetUrl.searchParams.set('position', position.trim());
+        var badge = document.getElementById('selected-position-badge');
+        var text = document.getElementById('selected-position-text');
+        if (badge && text) {
+          text.textContent = position.trim();
+          badge.classList.remove('hidden');
+        }
+      }
+      var finalHref = targetUrl.toString();
+      var iframe = document.getElementById('recruitment-iframe');
+      if (iframe && iframe.src !== finalHref) {
+        iframe.src = finalHref;
+      }
+      var newTab = document.getElementById('open-form-newtab');
+      var fallback = document.getElementById('fallback-form-link');
+      if (newTab) newTab.href = finalHref;
+      if (fallback) fallback.href = finalHref;
+    })();
+  </script>
+  <script src="../../assets/js/site-shell.js" defer></script>
+  <script src="../../assets/js/headerfooter.js" defer></script>
+</body>
+</html>

@@ -62,33 +62,8 @@
 <body class="bg-surface text-on-surface font-body antialiased">
   <div class="min-h-screen flex flex-col">
 
-    <!-- Top Utility Bar -->
-    <div class="bg-surface border-b border-outline-variant">
-      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl py-2 flex flex-wrap items-center justify-between gap-gutter-sm">
-        <div class="flex flex-wrap items-center gap-gutter-lg text-label-sm text-on-surface-variant">
-          <a href="mailto:admin@dialogika.co" class="inline-flex items-center gap-1.5 hover:text-primary transition-colors"><span class="material-symbols-outlined text-title-md text-secondary" aria-hidden="true">mail</span><span>admin@dialogika.co</span></a>
-          <a href="https://wa.me/6285162992597" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 hover:text-primary transition-colors"><span class="material-symbols-outlined text-title-md text-secondary" aria-hidden="true">smartphone</span><span class="tabular-nums">+62 851 6299 2597</span></a>
-        </div>
-      </div>
-    </div>
-
-    <!-- Sticky Main Header -->
-    <header class="sticky top-0 z-40 bg-surface border-b border-outline-variant shadow-sm">
-      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl h-20 flex items-center justify-between gap-gutter-lg">
-        <a href="../index.html" class="flex items-center gap-gutter-sm shrink-0"><img src="../assets/img/logo.webp" alt="Dialogika Logo" class="h-7 sm:h-9 w-auto object-contain"></a>
-        <nav aria-label="Navigasi Utama" class="hidden lg:flex items-center gap-gutter-xl font-headline text-label-lg text-on-surface">
-          <a href="../index.html" class="hover:text-secondary transition-colors">Home</a>
-          <a href="../index.html#program" class="hover:text-secondary transition-colors">Program</a>
-          <a href="../mentor/" class="hover:text-secondary transition-colors">Mentor</a>
-          <a href="../corporate/" class="hover:text-secondary transition-colors">Corporate</a>
-          <a href="./" class="hover:text-secondary transition-colors">Internship</a>
-          <a href="resume.html" class="text-secondary font-semibold border-b-2 border-secondary pb-1">Resume</a>
-        </nav>
-        <div class="flex items-center gap-gutter-sm shrink-0">
-          <a href="./#positions" class="inline-flex items-center justify-center gap-gutter-sm px-3.5 sm:px-gutter-lg py-2 sm:py-2.5 rounded-full bg-gradient-to-b from-royal-blue to-primary text-on-primary font-headline text-label-lg shadow-md hover:from-primary hover:to-royal-blue transition-transform hover:-translate-y-0.5 shrink-0 whitespace-nowrap"><span>Daftar Magang</span></a>
-        </div>
-      </div>
-    </header>
+    <!-- Exact dialogika.co Topbar + Header -->
+    <dialogika-header base=".." class="contents"></dialogika-header>
 
     <main class="flex-1">
 
@@ -173,6 +148,7 @@
 
   </div>
 
+  <script src="../assets/js/site-shell.js" defer></script>
   <script src="../assets/js/headerfooter.js" defer></script>
   <script>
     (function () {
