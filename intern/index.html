@@ -7,10 +7,9 @@
   <meta name="description" content="Program Magang 3 Bulan di Yogyakarta bersama Dialogika — bangun skill teknis, mental kerja, portofolio nyata, dan gratis kelas public speaking.">
   <link rel="icon" href="../assets/img/favicon.webp">
 
-  <!-- Shared dialogika.co Header & Footer CSS -->
+  <!-- Shared dialogika.co Footer CSS (scoped to #footer, zero conflict with Tailwind) -->
   <link href="../assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
   <link href="../assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
-  <link href="../assets/css/homepage.css" rel="stylesheet">
   <link href="../assets/css/footer-legacy.css" rel="stylesheet">
 
   <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
@@ -67,8 +66,47 @@
 <body class="bg-surface text-on-surface font-body antialiased">
   <div class="min-h-screen flex flex-col">
 
-    <!-- Shared dialogika.co Header -->
-    <dialogika-header base=".." class="contents"></dialogika-header>
+    <!-- Top Utility Bar (dialogika.co Shell) -->
+    <div class="bg-surface border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl py-2 flex flex-wrap items-center justify-between gap-gutter-sm">
+        <div class="flex flex-wrap items-center gap-gutter-lg text-label-sm text-on-surface-variant">
+          <a href="mailto:admin@dialogika.co" class="inline-flex items-center gap-1.5 hover:text-primary transition-colors">
+            <span class="material-symbols-outlined text-title-md text-secondary" aria-hidden="true">mail</span>
+            <span>admin@dialogika.co</span>
+          </a>
+          <a href="https://wa.me/6285162992597" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 hover:text-primary transition-colors">
+            <span class="material-symbols-outlined text-title-md text-secondary" aria-hidden="true">smartphone</span>
+            <span class="tabular-nums">+62 851 6299 2597</span>
+          </a>
+        </div>
+        <div class="hidden sm:flex items-center gap-gutter-md text-on-surface-variant">
+          <a href="https://instagram.com/dialogika.co" target="_blank" rel="noopener noreferrer" aria-label="Instagram Dialogika" class="hover:text-primary transition-colors"><span class="material-symbols-outlined text-title-md" aria-hidden="true">photo_camera</span></a>
+          <a href="https://linkedin.com/company/dialogika" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Dialogika" class="hover:text-primary transition-colors"><span class="material-symbols-outlined text-title-md" aria-hidden="true">work</span></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sticky Main Header (dialogika.co Shell) -->
+    <header class="sticky top-0 z-40 bg-surface border-b border-outline-variant shadow-sm">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl h-20 flex items-center justify-between gap-gutter-lg">
+        <a href="../index.html" class="flex items-center gap-gutter-sm shrink-0">
+          <img src="../assets/img/logo.webp" alt="Dialogika Logo" class="h-7 sm:h-9 w-auto object-contain">
+        </a>
+        <nav aria-label="Navigasi Utama" class="hidden lg:flex items-center gap-gutter-xl font-headline text-label-lg text-on-surface">
+          <a href="../index.html" class="hover:text-secondary transition-colors">Home</a>
+          <a href="../index.html#program" class="hover:text-secondary transition-colors">Program</a>
+          <a href="../mentor/" class="hover:text-secondary transition-colors">Mentor</a>
+          <a href="../corporate/" class="hover:text-secondary transition-colors">Corporate</a>
+          <a href="./" class="text-secondary font-semibold border-b-2 border-secondary pb-1">Internship</a>
+          <a href="resume.html" class="hover:text-secondary transition-colors">Resume</a>
+        </nav>
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <a href="#positions" class="inline-flex items-center justify-center gap-gutter-sm px-3.5 sm:px-gutter-lg py-2 sm:py-2.5 rounded-full bg-gradient-to-b from-royal-blue to-primary text-on-primary font-headline text-label-lg shadow-md hover:from-primary hover:to-royal-blue transition-transform hover:-translate-y-0.5 shrink-0 whitespace-nowrap">
+            <span>Daftar Magang</span>
+          </a>
+        </div>
+      </div>
+    </header>
 
     <main class="flex-1">
 
@@ -123,7 +161,7 @@
           <div class="lg:col-span-5 relative">
             <div class="bg-surface rounded-lg p-3 shadow-xl">
               <div class="relative rounded-md overflow-hidden bg-surface-container-low">
-                <img src="../assets/img/portfolio/1.webp" alt="Tim Internship Dialogika Yogyakarta" class="w-full h-72 sm:h-80 object-cover">
+                <img src="assets/img/gambar-hero.webp" alt="Tim Internship Dialogika Yogyakarta" class="w-full h-72 sm:h-80 object-cover">
               </div>
               <div class="grid grid-cols-2 gap-gutter-md pt-3 px-1 pb-1">
                 <div class="bg-surface-container-low rounded-sm p-3 border border-outline-variant">
@@ -229,7 +267,7 @@
             <article data-category="creative" class="intern-card bg-surface rounded-md border border-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md shadow-sm hover:shadow-md transition-shadow">
               <div class="flex flex-col gap-gutter-sm">
                 <div class="flex items-center justify-between gap-gutter-sm">
-                  <div class="w-12 h-12 rounded-md bg-primary-container text-primary flex items-center justify-center"><span class="material-symbols-outlined text-headline-md" aria-hidden="true">videocam</span></div>
+                  <img src="assets/img/position/Content-Creator.webp" alt="Content Creator" class="h-12 w-12 object-contain rounded-sm" loading="lazy">
                   <span class="px-3 py-1 rounded-full bg-accent text-on-accent font-label text-label-sm">Top Role</span>
                 </div>
                 <h3 class="font-headline text-title-lg text-on-surface">Content Creator</h3>
@@ -240,7 +278,7 @@
 
             <article data-category="marketing" class="intern-card bg-surface rounded-md border border-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md shadow-sm hover:shadow-md transition-shadow">
               <div class="flex flex-col gap-gutter-sm">
-                <div class="w-12 h-12 rounded-md bg-primary-container text-primary flex items-center justify-center"><span class="material-symbols-outlined text-headline-md" aria-hidden="true">support_agent</span></div>
+                <img src="assets/img/position/Client-Manager.webp" alt="Admin Kelas" class="h-12 w-12 object-contain rounded-sm" loading="lazy">
                 <h3 class="font-headline text-title-lg text-on-surface">Admin Kelas (Client Manager)</h3>
                 <p class="font-body text-body-md text-on-surface-variant">Mengelola komunikasi dengan member dan mentor, serta memastikan pengalaman kelas public speaking berjalan lancar.</p>
               </div>
@@ -250,7 +288,7 @@
             <article data-category="tech-hr" class="intern-card bg-surface rounded-md border border-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md shadow-sm hover:shadow-md transition-shadow">
               <div class="flex flex-col gap-gutter-sm">
                 <div class="flex items-center justify-between gap-gutter-sm">
-                  <div class="w-12 h-12 rounded-md bg-primary-container text-primary flex items-center justify-center"><span class="material-symbols-outlined text-headline-md" aria-hidden="true">code</span></div>
+                  <img src="assets/img/position/UI-Developer.webp" alt="UI Developer" class="h-12 w-12 object-contain rounded-sm" loading="lazy">
                   <span class="px-3 py-1 rounded-full bg-accent text-on-accent font-label text-label-sm">Tech</span>
                 </div>
                 <h3 class="font-headline text-title-lg text-on-surface">UI / Website Developer</h3>
@@ -261,7 +299,7 @@
 
             <article data-category="creative" class="intern-card bg-surface rounded-md border border-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md shadow-sm hover:shadow-md transition-shadow">
               <div class="flex flex-col gap-gutter-sm">
-                <div class="w-12 h-12 rounded-md bg-primary-container text-primary flex items-center justify-center"><span class="material-symbols-outlined text-headline-md" aria-hidden="true">palette</span></div>
+                <img src="assets/img/position/Design-Specialist.webp" alt="Design Specialist" class="h-12 w-12 object-contain rounded-sm" loading="lazy">
                 <h3 class="font-headline text-title-lg text-on-surface">Design Specialist</h3>
                 <p class="font-body text-body-md text-on-surface-variant">Merancang materi visual yang elegan, persuasif, dan konsisten dengan identitas brand Dialogika.</p>
               </div>
@@ -270,7 +308,7 @@
 
             <article data-category="creative" class="intern-card bg-surface rounded-md border border-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md shadow-sm hover:shadow-md transition-shadow">
               <div class="flex flex-col gap-gutter-sm">
-                <div class="w-12 h-12 rounded-md bg-primary-container text-primary flex items-center justify-center"><span class="material-symbols-outlined text-headline-md" aria-hidden="true">movie_edit</span></div>
+                <img src="assets/img/position/Video-Editor.webp" alt="Video Editor" class="h-12 w-12 object-contain rounded-sm" loading="lazy">
                 <h3 class="font-headline text-title-lg text-on-surface">Video Editor</h3>
                 <p class="font-body text-body-md text-on-surface-variant">Mengolah footage kelas dan konten edukasi menjadi video pendek sinematis untuk branding perusahaan.</p>
               </div>
@@ -279,7 +317,7 @@
 
             <article data-category="marketing" class="intern-card bg-surface rounded-md border border-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md shadow-sm hover:shadow-md transition-shadow">
               <div class="flex flex-col gap-gutter-sm">
-                <div class="w-12 h-12 rounded-md bg-primary-container text-primary flex items-center justify-center"><span class="material-symbols-outlined text-headline-md" aria-hidden="true">campaign</span></div>
+                <img src="assets/img/position/Digital-Marketing.webp" alt="Digital Marketing" class="h-12 w-12 object-contain rounded-sm" loading="lazy">
                 <h3 class="font-headline text-title-lg text-on-surface">Digital Marketing &amp; SEO Writer</h3>
                 <p class="font-body text-body-md text-on-surface-variant">Menganalisis Google Ads, riset kata kunci, serta menyusun artikel dan copywriting yang konversif.</p>
               </div>
@@ -288,7 +326,7 @@
 
             <article data-category="tech-hr" class="intern-card bg-surface rounded-md border border-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md shadow-sm hover:shadow-md transition-shadow">
               <div class="flex flex-col gap-gutter-sm">
-                <div class="w-12 h-12 rounded-md bg-primary-container text-primary flex items-center justify-center"><span class="material-symbols-outlined text-headline-md" aria-hidden="true">groups</span></div>
+                <img src="assets/img/position/hr-generalist.webp" alt="HR Generalist" class="h-12 w-12 object-contain rounded-sm" loading="lazy">
                 <h3 class="font-headline text-title-lg text-on-surface">HR Generalist &amp; Recruiter</h3>
                 <p class="font-body text-body-md text-on-surface-variant">Berkoordinasi antar tim, mengelola administrasi SDM, serta melakukan wawancara rekrutmen intern dan mentor.</p>
               </div>
@@ -297,7 +335,7 @@
 
             <article data-category="marketing" class="intern-card bg-surface rounded-md border border-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md shadow-sm hover:shadow-md transition-shadow">
               <div class="flex flex-col gap-gutter-sm">
-                <div class="w-12 h-12 rounded-md bg-primary-container text-primary flex items-center justify-center"><span class="material-symbols-outlined text-headline-md" aria-hidden="true">insights</span></div>
+                <img src="assets/img/position/Socmed-Specialist.webp" alt="Social Media Analyst" class="h-12 w-12 object-contain rounded-sm" loading="lazy">
                 <h3 class="font-headline text-title-lg text-on-surface">Social Media Analyst</h3>
                 <p class="font-body text-body-md text-on-surface-variant">Menganalisis performa media sosial perusahaan dan menyusun insight strategis berbasis data.</p>
               </div>
@@ -306,7 +344,7 @@
 
             <article data-category="creative" class="intern-card bg-surface rounded-md border border-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md shadow-sm hover:shadow-md transition-shadow">
               <div class="flex flex-col gap-gutter-sm">
-                <div class="w-12 h-12 rounded-md bg-primary-container text-primary flex items-center justify-center"><span class="material-symbols-outlined text-headline-md" aria-hidden="true">event</span></div>
+                <img src="assets/img/position/Event-Organizer.webp" alt="Event Organizer" class="h-12 w-12 object-contain rounded-sm" loading="lazy">
                 <h3 class="font-headline text-title-lg text-on-surface">Event Organizer</h3>
                 <p class="font-body text-body-md text-on-surface-variant">Merencanakan dan mengeksekusi event komunitas, seminar, serta melatih komunikasi kolaboratif.</p>
               </div>
@@ -331,17 +369,17 @@
           </div>
 
           <div class="grid grid-cols-2 lg:grid-cols-4 gap-gutter-md">
-            <img src="../assets/img/portfolio/2.webp" alt="Suasana Kerja Tim Intern Dialogika" class="w-full h-44 object-cover rounded-md border border-outline-variant" loading="lazy">
-            <img src="../assets/img/portfolio/3.webp" alt="Kolaborasi Proyek Intern" class="w-full h-44 object-cover rounded-md border border-outline-variant" loading="lazy">
-            <img src="../assets/img/portfolio/4.webp" alt="Diskusi Santai di Yogyakarta" class="w-full h-44 object-cover rounded-md border border-outline-variant" loading="lazy">
-            <img src="../assets/img/portfolio/5.webp" alt="Kebersamaan Tim Dialogika" class="w-full h-44 object-cover rounded-md border border-outline-variant" loading="lazy">
+            <img src="assets/img/photo/1.webp" alt="Suasana Kerja Tim Intern Dialogika" class="w-full h-44 object-cover rounded-md border border-outline-variant" loading="lazy">
+            <img src="assets/img/photo/2.webp" alt="Kolaborasi Proyek Intern" class="w-full h-44 object-cover rounded-md border border-outline-variant" loading="lazy">
+            <img src="assets/img/photo/3.webp" alt="Diskusi Santai di Yogyakarta" class="w-full h-44 object-cover rounded-md border border-outline-variant" loading="lazy">
+            <img src="assets/img/photo/4.webp" alt="Kebersamaan Tim Dialogika" class="w-full h-44 object-cover rounded-md border border-outline-variant" loading="lazy">
           </div>
 
           <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
             <article class="bg-surface rounded-md border border-outline-variant p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md">
               <p class="font-body text-body-md text-on-surface-variant text-pretty">“Pengalaman magang di Dialogika melatih saya berkomunikasi dengan percaya diri, berpikir cepat, dan membangun portofolio nyata bersama tim yang suportif.”</p>
               <div class="flex items-center gap-gutter-md pt-gutter-xs border-t border-outline-variant">
-                <img src="../assets/img/intern/nadifa.jpg" alt="Naela Rosya N" class="w-11 h-11 rounded-full object-cover shrink-0" loading="lazy">
+                <img src="assets/img/intern/naela.webp" alt="Naela Rosya N" class="w-11 h-11 rounded-full object-cover shrink-0" loading="lazy">
                 <div>
                   <p class="font-headline text-title-md text-on-surface">Naela Rosya N</p>
                   <p class="font-label text-label-sm text-secondary">Telemarketing Intern</p>
@@ -352,7 +390,7 @@
             <article class="bg-surface rounded-md border border-outline-variant p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md">
               <p class="font-body text-body-md text-on-surface-variant text-pretty">“Suasana kerja yang santai namun tetap target-oriented membuat saya bebas bereksplorasi dalam merancang desain visual dan campaign Dialogika.”</p>
               <div class="flex items-center gap-gutter-md pt-gutter-xs border-t border-outline-variant">
-                <img src="../assets/img/intern/dwiki.jpg" alt="M. Faris Naufal R" class="w-11 h-11 rounded-full object-cover shrink-0" loading="lazy">
+                <img src="assets/img/intern/m-faris.jpg" alt="M. Faris Naufal R" class="w-11 h-11 rounded-full object-cover shrink-0" loading="lazy">
                 <div>
                   <p class="font-headline text-title-md text-on-surface">M. Faris Naufal R</p>
                   <p class="font-label text-label-sm text-secondary">Design Specialist Intern</p>
@@ -363,7 +401,7 @@
             <article class="bg-surface rounded-md border border-outline-variant p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md">
               <p class="font-body text-body-md text-on-surface-variant text-pretty">“Selain mengasah skill analisis konten dan media sosial, kesempatan mengikuti kelas public speaking menjadi nilai tambah terbesar selama magang.”</p>
               <div class="flex items-center gap-gutter-md pt-gutter-xs border-t border-outline-variant">
-                <img src="../assets/img/intern/tiara.jpg" alt="Artika Dian Kumarajati" class="w-11 h-11 rounded-full object-cover shrink-0" loading="lazy">
+                <img src="assets/img/intern/Artika.jpg" alt="Artika Dian Kumarajati" class="w-11 h-11 rounded-full object-cover shrink-0" loading="lazy">
                 <div>
                   <p class="font-headline text-title-md text-on-surface">Artika Dian Kumarajati</p>
                   <p class="font-label text-label-sm text-secondary">Social Media Analyst Intern</p>
@@ -434,7 +472,6 @@
 
   </div>
 
-  <script src="../assets/js/site-shell.js" defer></script>
   <script src="../assets/js/headerfooter.js" defer></script>
   <script>
     (function () {

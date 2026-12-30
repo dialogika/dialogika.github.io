@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-30T16:28:00.000Z",
+  "hero": {
+    "badge": "DIALOGIKA INTERNSHIP PROGRAM",
+    "title_prefix": "Building Career...",
+    "title_accent": "Isn't Simple.",
+    "subtitle": "Kami tidak hanya membentuk keterampilan teknis melalui proyek nyata, tetapi juga pola pikir, ketahanan mental, serta kemampuan public speaking untuk karier masa depanmu di Yogyakarta.",
+    "divisions_count": "13 Divisi",
+    "location_label": "Yogyakarta",
+    "wa_number": "6285780007799"
+  },
+  "positions": [
+    {
+      "id": "content-creator",
+      "category": "creative",
+      "badge": "Top Role",
+      "title": "Content Creator",
+      "description": "Merancang ide konten kreatif, tampil di depan kamera, dan membangun engagement media sosial Dialogika.",
+      "icon_url": "assets/img/position/Content-Creator.webp",
+      "wa_text": "Halo HR Dialogika, saya tertarik mendaftar magang posisi Content Creator.",
+      "is_active": true,
+      "sort_order": 1
+    },
+    {
+      "id": "client-manager",
+      "category": "marketing",
+      "badge": "",
+      "title": "Admin Kelas (Client Manager)",
+      "description": "Mengelola komunikasi dengan member dan mentor, serta memastikan pengalaman kelas public speaking berjalan lancar.",
+      "icon_url": "assets/img/position/Client-Manager.webp",
+      "wa_text": "Halo HR Dialogika, saya tertarik mendaftar magang posisi Admin Kelas (Client Manager).",
+      "is_active": true,
+      "sort_order": 2
+    },
+    {
+      "id": "ui-developer",
+      "category": "tech-hr",
+      "badge": "Tech",
+      "title": "UI / Website Developer",
+      "description": "Membangun halaman website yang cepat, responsif, dan terstruktur dengan standar SEO serta UI modern.",
+      "icon_url": "assets/img/position/UI-Developer.webp",
+      "wa_text": "Halo HR Dialogika, saya tertarik mendaftar magang posisi UI / Website Developer.",
+      "is_active": true,
+      "sort_order": 3
+    },
+    {
+      "id": "design-specialist",
+      "category": "creative",
+      "badge": "",
+      "title": "Design Specialist",
+      "description": "Merancang materi visual yang elegan, persuasif, dan konsisten dengan identitas brand Dialogika.",
+      "icon_url": "assets/img/position/Design-Specialist.webp",
+      "wa_text": "Halo HR Dialogika, saya tertarik mendaftar magang posisi Design Specialist.",
+      "is_active": true,
+      "sort_order": 4
+    },
+    {
+      "id": "video-editor",
+      "category": "creative",
+      "badge": "",
+      "title": "Video Editor",
+      "description": "Mengolah footage kelas dan konten edukasi menjadi video pendek sinematis untuk branding perusahaan.",
+      "icon_url": "assets/img/position/Video-Editor.webp",
+      "wa_text": "Halo HR Dialogika, saya tertarik mendaftar magang posisi Video Editor.",
+      "is_active": true,
+      "sort_order": 5
+    },
+    {
+      "id": "digital-marketing",
+      "category": "marketing",
+      "badge": "",
+      "title": "Digital Marketing & SEO Writer",
+      "description": "Menganalisis Google Ads, riset kata kunci, serta menyusun artikel dan copywriting yang konversif.",
+      "icon_url": "assets/img/position/Digital-Marketing.webp",
+      "wa_text": "Halo HR Dialogika, saya tertarik mendaftar magang posisi Digital Marketing & SEO Writer.",
+      "is_active": true,
+      "sort_order": 6
+    },
+    {
+      "id": "hr-generalist",
+      "category": "tech-hr",
+      "badge": "",
+      "title": "HR Generalist & Recruiter",
+      "description": "Berkoordinasi antar tim, mengelola administrasi SDM, serta melakukan wawancara rekrutmen intern dan mentor.",
+      "icon_url": "assets/img/position/hr-generalist.webp",
+      "wa_text": "Halo HR Dialogika, saya tertarik mendaftar magang posisi HR Generalist & Recruiter.",
+      "is_active": true,
+      "sort_order": 7
+    },
+    {
+      "id": "social-media-analyst",
+      "category": "marketing",
+      "badge": "",
+      "title": "Social Media Analyst",
+      "description": "Menganalisis performa media sosial perusahaan dan menyusun insight strategis berbasis data.",
+      "icon_url": "assets/img/position/Socmed-Specialist.webp",
+      "wa_text": "Halo HR Dialogika, saya tertarik mendaftar magang posisi Social Media Analyst.",
+      "is_active": true,
+      "sort_order": 8
+    },
+    {
+      "id": "event-organizer",
+      "category": "creative",
+      "badge": "",
+      "title": "Event Organizer",
+      "description": "Merencanakan dan mengeksekusi event komunitas, seminar, serta melatih komunikasi kolaboratif.",
+      "icon_url": "assets/img/position/Event-Organizer.webp",
+      "wa_text": "Halo HR Dialogika, saya tertarik mendaftar magang posisi Event Organizer.",
+      "is_active": true,
+      "sort_order": 9
+    }
+  ],
+  "rules": [
+    {
+      "id": "rule-1",
+      "title": "Mengerti Bahwa Internship Adalah Latihan Kerja (3 Bulan)",
+      "body": "Program berlangsung selama 3 bulan penuh di Yogyakarta dengan izin orang tua, fokus membentuk kesiapan kerja profesional dan ketahanan mental.",
+      "sort_order": 1
+    },
+    {
+      "id": "rule-2",
+      "title": "No Excuse, No Blaming & Budayakan Evaluasi Diri",
+      "body": "Tidak menjadi silent reader, selalu eksplorasi sebelum bertanya, berani mengakui kekeliruan untuk perbaikan, dan menjaga nama baik tim.",
+      "sort_order": 2
+    },
+    {
+      "id": "rule-3",
+      "title": "Fast Response, Always On Cam & Deal Done",
+      "body": "Komunikasi dilakukan secara responsif, menjaga koneksi internet stabil, on-cam saat meeting, menyusun laporan rutin, dan memastikan tugas tuntas hingga Deal Done.",
+      "sort_order": 3
+    },
+    {
+      "id": "rule-4",
+      "title": "Ketentuan Izin & Surat Peringatan",
+      "body": "Pengajuan izin wajib dikomunikasikan jauh-jauh hari melalui kanal resmi HR agar koordinasi tugas tim tetap berjalan mulus.",
+      "sort_order": 4
+    }
+  ]
+}
