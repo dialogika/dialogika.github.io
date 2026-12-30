@@ -1,11 +1,10 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-30T10:25:00.000Z",
+  "generated_at": "2026-12-30T10:39:25.553Z",
   "site_settings": {
     "email": "admin@dialogika.co",
     "wa_number": "6285162992597",
     "wa_display": "+62 851-6299-2597",
-    "wa_url": "https://wa.me/6285162992597",
     "alumni_count": "1,000+",
     "city_count": "6+ Kota",
     "rating_score": "4.9/5",
@@ -52,7 +51,8 @@
         "show_in_topbar": false,
         "show_in_floating": true
       }
-    ]
+    ],
+    "wa_url": "https://wa.me/6285162992597"
   },
   "partners": [
     {
@@ -110,7 +110,9 @@
       "id": "first-class-offline",
       "source_product_id": "",
       "title": "First Class — Offline",
-      "categories": ["offline"],
+      "categories": [
+        "offline"
+      ],
       "is_featured_home": true,
       "badge_text": "Best Selling",
       "meta_line": "Yogyakarta • Tangerang • Surabaya",
@@ -127,7 +129,9 @@
       "id": "basic-class-online",
       "source_product_id": "",
       "title": "Basic Class — Online",
-      "categories": ["online"],
+      "categories": [
+        "online"
+      ],
       "is_featured_home": true,
       "badge_text": "Best Choice",
       "meta_line": "Online • Diskon • Garansi",
@@ -144,7 +148,9 @@
       "id": "first-kids",
       "source_product_id": "",
       "title": "First Kids & Kids Plus",
-      "categories": ["kids"],
+      "categories": [
+        "kids"
+      ],
       "is_featured_home": true,
       "badge_text": "Kids Program",
       "meta_line": "Online & Offline • Garansi",
@@ -161,7 +167,9 @@
       "id": "first-private",
       "source_product_id": "",
       "title": "First Private 1-on-1",
-      "categories": ["offline"],
+      "categories": [
+        "offline"
+      ],
       "is_featured_home": false,
       "badge_text": "Private 1-on-1",
       "meta_line": "Yogyakarta • Tangsel • Surabaya",
@@ -178,7 +186,9 @@
       "id": "corporate-inhouse",
       "source_product_id": "",
       "title": "Corporate In-House",
-      "categories": ["corporate"],
+      "categories": [
+        "corporate"
+      ],
       "is_featured_home": false,
       "badge_text": "Corporate",
       "meta_line": "In-House • Certified • Guarantee",
@@ -195,7 +205,9 @@
       "id": "basic-play",
       "source_product_id": "",
       "title": "Basic Play & Kids Play",
-      "categories": ["online"],
+      "categories": [
+        "online"
+      ],
       "is_featured_home": false,
       "badge_text": "Komunitas",
       "meta_line": "Online • Subscribe • Praktik Rutin",
@@ -228,7 +240,7 @@
       "is_featured_home": true,
       "sort_order": 2,
       "is_active": true,
-      "initials": "NN"
+      "initials": "NP"
     },
     {
       "id": "m-fadhil-rahman",
@@ -238,7 +250,7 @@
       "is_featured_home": true,
       "sort_order": 3,
       "is_active": true,
-      "initials": "MF"
+      "initials": "MR"
     }
   ],
   "mentors": [
