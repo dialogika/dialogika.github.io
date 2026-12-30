@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "alumni": [
     {
       "slug": "aditya-eka-prasetya",
@@ -67,20 +67,22 @@
       "slug": "marheni-berna-rahmawati",
       "id": "INT-HR-2025-02",
       "name": "Marheni Berna Rahmawati",
-      "position": "Recruiters Specialist",
+      "position": "Recruiters Spesialist",
       "division": "Human Resources Division",
-      "category": "hr",
+      "category": "tech",
       "university": "Psikologi — Universitas 'Aisyiyah Yogyakarta",
       "badges": [
         "Completed Intern"
       ],
+      "rating": 3,
       "featured": false,
       "photo": "assets/img/alumni/marheni-berna-rahmawati.webp",
-      "wa": "https://wa.me/6285780007799",
-      "linkedin": "https://www.linkedin.com/company/dialogika",
-      "instagram": "https://instagram.com/dialogika.co",
-      "summary": "Lulusan Psikologi dari Universitas 'Aisyiyah Yogyakarta dengan ketertarikan kuat di bidang Human Resources, khususnya recruitment serta compensation & benefit.",
-      "about": "Lulusan Psikologi dari Universitas 'Aisyiyah Yogyakarta dengan ketertarikan kuat di bidang Human Resources, khususnya end-to-end recruitment, screening kandidat, wawancara berbasis kompetensi, serta administrasi compensation & benefit.",
+      "wa": "https://wa.me/6281227446851",
+      "linkedin": "https://www.linkedin.com/in/marheni-berna/",
+      "instagram": "http://instagram.com/marheniberna",
+      "resumePdf": "",
+      "summary": "Lulusan Psikologi dari Universitas 'Aisyiyah Yogyakarta dengan ketertarikan kuat di bidang Human Resources, khususnya recruitment serta compensation & benefit. Berpengalaman dalam administrasi alat tes psikologi untuk pr…",
+      "about": "Lulusan Psikologi dari Universitas 'Aisyiyah Yogyakarta dengan ketertarikan kuat di bidang Human Resources, khususnya recruitment serta compensation & benefit. Berpengalaman dalam administrasi alat tes psikologi untuk profiling intelegensi, pemetaan minat dan bakat, serta proses seleksi karyawan. Teliti, adaptif, dan memiliki semangat belajar tinggi untuk mengembangkan karier di bidang HR.",
       "scores": {
         "ach": {
           "value": "23.2",
@@ -124,21 +126,23 @@
       "slug": "fitriani",
       "id": "INT-CR-2025-03",
       "name": "Fitriani",
-      "position": "AI Content / Copy Writer",
+      "position": "AI Content/Copy Writer",
       "division": "Branding Division",
-      "category": "creative",
+      "category": "tech",
       "university": "Ilmu Komunikasi — Universitas Amikom Yogyakarta",
       "badges": [
         "Completed Intern",
         "Extended Intern"
       ],
+      "rating": 5,
       "featured": false,
       "photo": "assets/img/alumni/fitriani.webp",
-      "wa": "https://wa.me/6285780007799",
-      "linkedin": "https://www.linkedin.com/company/dialogika",
-      "instagram": "https://instagram.com/dialogika.co",
-      "summary": "Mahasiswi Ilmu Komunikasi Universitas Amikom Yogyakarta dengan pengalaman script writer untuk project film, iklan, dan konten media sosial digital.",
-      "about": "Mahasiswi Ilmu Komunikasi Universitas Amikom Yogyakarta yang berfokus pada copywriting persuasif, scriptwriting untuk video pendek & iklan, serta produksi konten edukasi public speaking yang terukur.",
+      "wa": "https://wa.me/6283120777837",
+      "linkedin": "https://www.linkedin.com/in/fitriani-%E2%80%8E-79b668356?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
+      "instagram": "https://www.instagram.com/_ipiitt/profilecard/?igsh=cWVrY2p6YzFieHMy",
+      "resumePdf": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/pdf/resume/Fitriani.pdf",
+      "summary": "Mahasiswi Ilmu Komunikasi Universitas Amikom Yogyakarta yang memiliki minat dan keahlian dalam menulis. Memiliki kemampuan untuk merangkai kata menjadi konten yang informatif dan menarik. Berbekal pengalaman sebagai scri…",
+      "about": "Mahasiswi Ilmu Komunikasi Universitas Amikom Yogyakarta yang memiliki minat dan keahlian dalam menulis. Memiliki kemampuan untuk merangkai kata menjadi konten yang informatif dan menarik. Berbekal pengalaman sebagai script writer mengerjakan project-project besar kuliah seperti film, iklan, dokumenter dan mv, saya termotivasi tinggi untuk terus belajar hal baru dan beradaptasi dengan tren digital, khususnya dalam platform media sosial.",
       "scores": {
         "ach": {
           "value": "23.9",
@@ -184,18 +188,20 @@
       "name": "Deinar Aghazi Saragih",
       "position": "Video Editor",
       "division": "Branding Division",
-      "category": "creative",
+      "category": "tech",
       "university": "Matematika — Universitas Gadjah Mada",
       "badges": [
         "Completed Intern"
       ],
+      "rating": 3,
       "featured": false,
       "photo": "assets/img/alumni/deinar-aghazi-saragih.webp",
-      "wa": "https://wa.me/6285780007799",
-      "linkedin": "https://www.linkedin.com/company/dialogika",
-      "instagram": "https://instagram.com/dialogika.co",
-      "summary": "Mahasiswa Tahun ke-3 dari Universitas Gadjah Mada jurusan Matematika yang memiliki minat dan bakat di bidang Media, Video Editing, dan Informasi.",
-      "about": "Mahasiswa Universitas Gadjah Mada jurusan Matematika yang memadukan ketelitian analitis dengan kreativitas visual dalam produksi video pendek, motion graphics, dan dokumentasi kelas Dialogika.",
+      "wa": "https://wa.me/6281210098006",
+      "linkedin": "https://www.linked.com/in/deinar-aghazi-saragih",
+      "instagram": "https://www.instagram.com/deinaraghazi",
+      "resumePdf": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/pdf/resume/Deinar-Aghazi-Saragih.pdf",
+      "summary": "Mahasiswa Tahun ke-3 dari Universitas Gadjah Mada jurusan Matematika yang memiliki minat dan bakat di bidang Media dan Informasi. Memiliki keinginan untuk belajar hal yang baru untuk mengembangkan bakat dan dapat beradap…",
+      "about": "Mahasiswa Tahun ke-3 dari Universitas Gadjah Mada jurusan Matematika yang memiliki minat dan bakat di bidang Media dan Informasi. Memiliki keinginan untuk belajar hal yang baru untuk mengembangkan bakat dan dapat beradaptasi dengan lingkungan baru.",
       "scores": {
         "ach": {
           "value": "23.1",
@@ -246,13 +252,15 @@
       "badges": [
         "Completed Intern"
       ],
+      "rating": 3,
       "featured": false,
       "photo": "assets/img/alumni/hafizah-az-zahra.webp",
-      "wa": "https://wa.me/6285780007799",
-      "linkedin": "https://www.linkedin.com/company/dialogika",
-      "instagram": "https://instagram.com/dialogika.co",
-      "summary": "Mahasiswi Ilmu Komunikasi Universitas Amikom Yogyakarta dengan ketertarikan pada Digital Marketing dan komunikasi persuasif kepada konsumen.",
-      "about": "Mahasiswi Ilmu Komunikasi Universitas Amikom Yogyakarta yang berfokus pada komunikasi konsultatif, follow-up prospek kelas, dan edukasi calon member untuk menemukan program public speaking yang tepat.",
+      "wa": "https://wa.me/628225069705",
+      "linkedin": "https://www.linkedin.com/in/hafizah-az-zahra-a70b162b3/",
+      "instagram": "https://www.instagram.com/hafzhra",
+      "resumePdf": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/pdf/resume/zahra.pdf",
+      "summary": "Mahasiswi Ilmu Komunikasi Universitas Amikom Yogyakarta dengan ketertarikan pada Digital Marketing. Melalui project kuliah di iklan dan media digital, saya terbiasa menyusun pesan yang menarik. Pengalaman saya sebelumnya…",
+      "about": "Mahasiswi Ilmu Komunikasi Universitas Amikom Yogyakarta dengan ketertarikan pada Digital Marketing. Melalui project kuliah di iklan dan media digital, saya terbiasa menyusun pesan yang menarik. Pengalaman saya sebelumnya di bidang pelayanan pelanggan juga memperkuat pemahaman tentang pentingnya interaksi yang baik, sekaligus melatih kemampuan komunikasi yang ramah, persuasif, dan solutif. Bagi saya, telemarketing adalah ruang belajar untuk mengembangkan kemampuan tersebut sekaligus membangun relasi positif dengan konsumen.",
       "scores": {
         "ach": {
           "value": "23.4",
@@ -298,18 +306,20 @@
       "name": "Hazel Haikal",
       "position": "People Development",
       "division": "Human Resources Division",
-      "category": "hr",
+      "category": "tech",
       "university": "Ilmu Komunikasi — Universitas Gadjah Mada",
       "badges": [
         "Completed Intern"
       ],
+      "rating": 3,
       "featured": false,
       "photo": "assets/img/alumni/hazel-haikal.webp",
-      "wa": "https://wa.me/6285780007799",
-      "linkedin": "https://www.linkedin.com/company/dialogika",
-      "instagram": "https://instagram.com/dialogika.co",
-      "summary": "Mahasiswa Ilmu Komunikasi Universitas Gadjah Mada dengan minat pada organisasi serta manajemen, memiliki skill komunikasi dan adaptabilitas tinggi.",
-      "about": "Mahasiswa Ilmu Komunikasi Universitas Gadjah Mada yang aktif mengembangkan program bonding, evaluasi kinerja intern, serta budaya belajar kolaboratif di lingkungan kerja Dialogika.",
+      "wa": "https://wa.me/6285162900340",
+      "linkedin": "http://linkedin.com/in/hazelhaikal",
+      "instagram": "http://instagram.com/hazelhaikal",
+      "resumePdf": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/pdf/resume/hazel-haikal.pdf",
+      "summary": "Mahasiswa tahun ke-3 dari Universitas Gadjah Mada jurusan Ilmu Komunikasi yang memiliki minat dan bakat di organisasi serta manajemen. Bermotivasi tinggi dan selalu ingin belajar hal baru serta memperluas zona nyaman, me…",
+      "about": "Mahasiswa tahun ke-3 dari Universitas Gadjah Mada jurusan Ilmu Komunikasi yang memiliki minat dan bakat di organisasi serta manajemen. Bermotivasi tinggi dan selalu ingin belajar hal baru serta memperluas zona nyaman, memiliki skill komunikasi dan adaptabilitas yang baik dan berkomitmen tinggi untuk kerja dan belajar.",
       "scores": {
         "ach": {
           "value": "22.9",
@@ -360,13 +370,15 @@
       "badges": [
         "Completed Intern"
       ],
+      "rating": 3,
       "featured": false,
       "photo": "assets/img/alumni/ulfiatun-wahidah.webp",
-      "wa": "https://wa.me/6285780007799",
-      "linkedin": "https://www.linkedin.com/company/dialogika",
-      "instagram": "https://instagram.com/dialogika.co",
-      "summary": "Lulusan Bimbingan dan Konseling Islam UIN Saefuddin Zuhri Purwokerto dengan minat tinggi di bidang komunikasi, pendidikan, dan pemecahan masalah sistematis.",
-      "about": "Lulusan Bimbingan dan Konseling Islam UIN Saefuddin Zuhri yang berdedikasi memastikan setiap sesi kelas online maupun offline berjalan lancar, hangat, dan terkoordinasi rapi antara mentor dan member.",
+      "wa": "https://wa.me/6289653353780",
+      "linkedin": "https://www.linkedin.com/in/ulfiatun-wahidah-349226305/",
+      "instagram": "https://www.instagram.com/ulfiiaaaaaa",
+      "resumePdf": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/pdf/resume/ulfiatun-wahidah.pdf",
+      "summary": "Hai perkenalkan nama saya Ulfiatun Wahidah, saya lulusan Bimbingan dan Konseling Islam di UIN Saefuddin Zuhri Purwokerto, saya memiliki minat yang sangat tinggi terkait bidang komunikasi dan juga pendidikan, saya juga me…",
+      "about": "Hai perkenalkan nama saya Ulfiatun Wahidah, saya lulusan Bimbingan dan Konseling Islam di UIN Saefuddin Zuhri Purwokerto, saya memiliki minat yang sangat tinggi terkait bidang komunikasi dan juga pendidikan, saya juga memiliki kemampuan berpikir sistematis untuk pemecahan masalah, dan suka melakukan hal-hal yang baru ataupun tantangan.",
       "scores": {
         "ach": {
           "value": "23.0",
@@ -407,118 +419,2728 @@
       "supervisor_note": "Ulfiatun sangat terorganisir, tenang menghadapi situasi mendadak, dan dipercaya oleh para mentor."
     },
     {
-      "slug": "m-rachmeza-ibrahim",
-      "id": "INT-HR-2025-08",
-      "name": "M. Rachmeza Ibrahim",
-      "position": "HR Generalist",
-      "division": "Human Resources Division",
-      "category": "hr",
-      "university": "Psikologi — Universitas Islam Indonesia",
+      "slug": "nisa-nurlatifa-rahmah",
+      "id": "INT-C-007",
+      "name": "Nisa Nurlatifa Rahmah",
+      "position": "Telemarketing",
+      "division": "Dialogika Internship",
+      "category": "business",
+      "university": "",
       "badges": [
         "Completed Intern"
       ],
+      "rating": 3,
       "featured": false,
-      "photo": "assets/img/alumni/m-rachmeza-ibrahim.webp",
-      "wa": "https://wa.me/6285780007799",
-      "linkedin": "https://www.linkedin.com/company/dialogika",
-      "instagram": "https://instagram.com/dialogika.co",
-      "summary": "Mahasiswa S1 Psikologi Universitas Islam Indonesia dengan sertifikasi CHRNLP serta pengalaman asesmen psikologi dan behavioral interview.",
-      "about": "Mahasiswa S1 Psikologi Universitas Islam Indonesia bersertifikasi CHRNLP yang berpengalaman dalam asesmen psikologi, behavioral interview, serta pengelolaan administrasi SDM harian.",
-      "scores": {
-        "ach": {
-          "value": "23.3",
-          "label": "Outstanding",
-          "pct": 93
-        },
-        "int": {
-          "value": "22.7",
-          "label": "Very Good",
-          "pct": 91
-        },
-        "tw": {
-          "value": "22.9",
-          "label": "Outstanding",
-          "pct": 92
-        },
-        "oc": {
-          "value": "23.4",
-          "label": "Outstanding",
-          "pct": 94
-        },
-        "tl": {
-          "value": "22.1",
-          "label": "Very Good",
-          "pct": 88
-        },
-        "sct": {
-          "value": "22.8",
-          "label": "Very Good",
-          "pct": 91
-        }
-      },
-      "achievements": [
-        "Melaksanakan behavioral event interview & menyusun laporan psikogram kandidat.",
-        "Merapikan database kontrak, surat keterangan magang, dan evaluasi kinerja tim.",
-        "Berkontribusi dalam penyusunan alur manpower planning triwulanan."
-      ],
-      "supervisor_note": "Rachmeza membawa pendekatan psikologi yang terstruktur dan profesional dalam setiap proses HR."
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/nisa-nurlatifa-rahmah/avatar.webp",
+      "wa": "https://wa.me/6289689974039",
+      "linkedin": "https://www.linkedin.com/in/nisanurlatifarahmah/",
+      "instagram": "http://instagram.com/nisanurlatifa11",
+      "resumePdf": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/pdf/resume/nisa-nurlatifa-rahmah.pdf",
+      "summary": "Saya Nisa Nurlatifa Rahmah, lulusan Universitas Pendidikan Indonesia dengan minat pada administrasi, marketing dan business development. Saya memiliki pengalaman dalam pengelolaan data, komunikasi, dan marketing. Saya be…",
+      "about": "Saya Nisa Nurlatifa Rahmah, lulusan Universitas Pendidikan Indonesia dengan minat pada administrasi, marketing dan business development. Saya memiliki pengalaman dalam pengelolaan data, komunikasi, dan marketing. Saya bersemangat untuk terus belajar, berkembang, serta memberikan kontribusi positif dalam lingkungan profesional."
     },
     {
-      "slug": "erena-valentina",
-      "id": "INT-CC-2025-09",
-      "name": "Erena Valentina",
-      "position": "Content Creator",
-      "division": "Branding Division",
-      "category": "creative",
-      "university": "Ilmu Komunikasi — Yogyakarta",
+      "slug": "maura-paska-proborini",
+      "id": "INT-C-008",
+      "name": "Maura Paska Proborini",
+      "position": "Admin Kelas",
+      "division": "Dialogika Internship",
+      "category": "business",
+      "university": "",
       "badges": [
         "Completed Intern"
       ],
+      "rating": 3,
       "featured": false,
-      "photo": "assets/img/alumni/erena-valentina.webp",
-      "wa": "https://wa.me/6285780007799",
-      "linkedin": "https://www.linkedin.com/company/dialogika",
-      "instagram": "https://instagram.com/dialogika.co",
-      "summary": "Adaptable, fast-learning individual with experience in event coordination, public speaking, and community-driven digital projects.",
-      "about": "Kreator konten komunikatif dengan pengalaman tampil di depan kamera, koordinasi event komunitas, serta membangun kampanye digital yang dekat dengan audiens anak muda.",
-      "scores": {
-        "ach": {
-          "value": "23.5",
-          "label": "Outstanding",
-          "pct": 94
-        },
-        "int": {
-          "value": "23.6",
-          "label": "Outstanding",
-          "pct": 94
-        },
-        "tw": {
-          "value": "23.2",
-          "label": "Outstanding",
-          "pct": 93
-        },
-        "oc": {
-          "value": "22.8",
-          "label": "Very Good",
-          "pct": 91
-        },
-        "tl": {
-          "value": "22.0",
-          "label": "Very Good",
-          "pct": 88
-        },
-        "sct": {
-          "value": "22.9",
-          "label": "Outstanding",
-          "pct": 92
-        }
-      },
-      "achievements": [
-        "Menjadi talent utama di lebih dari 30 konten video pendek edukasi public speaking.",
-        "Mengoordinasikan produksi konten kolaborasi bersama mentor & alumni kelas.",
-        "Menjaga konsistensi jadwal publikasi harian Instagram & TikTok Dialogika."
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/maura-paska/avatar.webp",
+      "wa": "https://wa.me/6282143165764",
+      "linkedin": "https://www.linkedin.com/in/maura-paska-5157b4307/",
+      "instagram": "https://www.instagram.com/fremilltea",
+      "resumePdf": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/pdf/resume/maura-paska.pdf",
+      "summary": "Saya seorang mahasiswi semester 6 program studi Ekonomi dari Universitas Sanata Dharma. Selama perkuliahan, saya telah mempelajari berbagai konsep dasar ekonomi seperti teori mikro dan makroekonomi, analisis data ekonomi…",
+      "about": "Saya seorang mahasiswi semester 6 program studi Ekonomi dari Universitas Sanata Dharma. Selama perkuliahan, saya telah mempelajari berbagai konsep dasar ekonomi seperti teori mikro dan makroekonomi, analisis data ekonomi, serta kebijakan ekonomi."
+    },
+    {
+      "slug": "muhammad-rachmeza-ibrahim-adha",
+      "id": "INT-C-009",
+      "name": "Muhammad Rachmeza Ibrahim Adha",
+      "position": "HR Generalist",
+      "division": "Dialogika Internship",
+      "category": "hr",
+      "university": "",
+      "badges": [
+        "Completed Intern"
       ],
-      "supervisor_note": "Erena sangat ekspresif, cepat beradaptasi dengan tren konten, dan penuh energi positif di tim."
+      "rating": 3,
+      "featured": false,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/muhammad-rachmeza/avatar.webp",
+      "wa": "https://wa.me/6282240193593",
+      "linkedin": "https://www.linkedin.com/in/muhammad-rachmeza-ibrahim-adha-a883b9220",
+      "instagram": "https://www.instagram.com/muhammadrachmeza_",
+      "resumePdf": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/pdf/resume/muhammad-rachmeza.pdf",
+      "summary": "Perkenalkan nama saya Muhammad Rachmeza Ibrahim Adha, saat ini sedang menempuh S1 Psikologi semester akhir di Universitas Islam Indonesia. saya memiliki ketertarikan di bidang human resources dan psikologi abnormal. saya…",
+      "about": "Perkenalkan nama saya Muhammad Rachmeza Ibrahim Adha, saat ini sedang menempuh S1 Psikologi semester akhir di Universitas Islam Indonesia. saya memiliki ketertarikan di bidang human resources dan psikologi abnormal. saya memiliki pengalaman sebagai asisten psikolog dan mendapatkan sertifikasi CHRNLP pada tahun 2022. Saya memiliki kemampuan bekerja secara detail, komunikatif, problem solving, behavioral interview, konseling, asesmen psikologi, dan basic microsoft word."
+    },
+    {
+      "slug": "damar-adi-nugroho",
+      "id": "INT-C-010",
+      "name": "Damar Adi Nugroho",
+      "position": "HTML Writer",
+      "division": "Dialogika Internship",
+      "category": "tech",
+      "university": "",
+      "badges": [
+        "Completed Intern"
+      ],
+      "rating": 4,
+      "featured": false,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/damar-adi-nugroho/avatar.webp",
+      "wa": "https://wa.me/6281910443084",
+      "linkedin": "https://www.linkedin.com/in/damar-adi-nugroho-a79725331",
+      "instagram": "https://www.instagram.com/damar.an_/",
+      "resumePdf": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/pdf/resume/damar-adi-nugroho.pdf",
+      "summary": "Perkenalkan, saya Damar Adi Nugroho, mahasiswa semester 6 di Universitas Amikom Yogyakarta, program studi Sistem Informasi. Saya selalu antusias dalam belajar dan mengembangkan diri, terutama dalam bidang pengembangan we…",
+      "about": "Perkenalkan, saya Damar Adi Nugroho, mahasiswa semester 6 di Universitas Amikom Yogyakarta, program studi Sistem Informasi. Saya selalu antusias dalam belajar dan mengembangkan diri, terutama dalam bidang pengembangan web, baik dari sisi frontend maupun backend."
+    },
+    {
+      "slug": "romdhoni-afif-nasrullah",
+      "id": "INT-C-011",
+      "name": "Romdhoni Afif Nasrullah",
+      "position": "Admin Kelas",
+      "division": "Dialogika Internship",
+      "category": "business",
+      "university": "",
+      "badges": [
+        "Completed Intern"
+      ],
+      "rating": 5,
+      "featured": false,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/romdhoni-afif/avatar.webp",
+      "wa": "https://wa.me/6282119795404",
+      "linkedin": "https://www.linkedin.com/in/",
+      "instagram": "https://www.instagram.com",
+      "resumePdf": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/pdf/resume/romdhoni-afif.pdf",
+      "summary": "Saat ini, saya adalah mahasiswa di Fakultas Filsafat Universitas Gadjah Mada semester 8, dengan minat yang besar dalam mengeksplorasi isu-isu pendidikan, khususnya neuroeducation. Saya bangga dengan keterampilan interper…",
+      "about": "Saat ini, saya adalah mahasiswa di Fakultas Filsafat Universitas Gadjah Mada semester 8, dengan minat yang besar dalam mengeksplorasi isu-isu pendidikan, khususnya neuroeducation. Saya bangga dengan keterampilan interpersonal yang kuat, mudah beradaptasi, motivasi tinggi, ambisi, serta dorongan yang mendalam untuk berinovasi."
+    },
+    {
+      "slug": "erena-valentina-br-ginting",
+      "id": "INT-C-012",
+      "name": "Erena Valentina Br Ginting",
+      "position": "Content Creator",
+      "division": "Dialogika Internship",
+      "category": "creative",
+      "university": "",
+      "badges": [
+        "Completed Intern"
+      ],
+      "rating": 4,
+      "featured": false,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/erena-valentina/avatar.webp",
+      "wa": "https://wa.me/6285760734542",
+      "linkedin": "https://www.linkedin.com/in/ernvga/",
+      "instagram": "http://instagram.com/erenavga",
+      "resumePdf": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/pdf/resume/erena-valentina.pdf",
+      "summary": "I am an adaptable, fast-learning individual and driven by curiosity with a strong passion for education, finance, environment, and social impact. Throughout my experiences in student organizations, public events, and int…",
+      "about": "I am an adaptable, fast-learning individual and driven by curiosity with a strong passion for education, finance, environment, and social impact. Throughout my experiences in student organizations, public events, and international programs, I have developed the ability to work collaboratively, communicate effectively, and take initiative in diverse settings. I thrive in dynamic and growth-oriented environments, where I can contribute meaningfully through strategic planning, event coordination, public speaking, and community-driven projects. I take pride in building connections, solving problems, and helping others access broader opportunities. With a professional mindset and a strong sense of integrity, I am committed to continuous learning and making a positive contribution wherever I am involved."
+    },
+    {
+      "slug": "ilham-afriansyah",
+      "id": "INT-C-013",
+      "name": "Ilham Afriansyah",
+      "position": "Admin Kelas",
+      "division": "Dialogika Internship",
+      "category": "business",
+      "university": "",
+      "badges": [
+        "Completed Intern"
+      ],
+      "rating": 5,
+      "featured": false,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/ilham-afriansyah/avatar.webp",
+      "wa": "https://wa.me/6281287912148",
+      "linkedin": "http://linkedin.com/in/ilhamafrian",
+      "instagram": "http://instagram.com/lukeeskywalkerr",
+      "resumePdf": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/pdf/resume/ilham-afriansyah.pdf",
+      "summary": "Halo, saya Ilham Afriansyah, mahasiswa Psikologi Universitas Islam Indonesia dengan cita-cita menjadi psikolog yang dapat memberi manfaat bagi banyak orang. Pengalaman magang di divisi Client Manager mengasah keterampila…",
+      "about": "Halo, saya Ilham Afriansyah, mahasiswa Psikologi Universitas Islam Indonesia dengan cita-cita menjadi psikolog yang dapat memberi manfaat bagi banyak orang. Pengalaman magang di divisi Client Manager mengasah keterampilan saya dalam komunikasi, problem solving cepat, serta manajemen klien dengan mentor ataupun member. Dengan etos kerja disiplin, adaptif, dan solutif, saya berkomitmen untuk terus berkembang dan berkontribusi nyata dalam menaiki tangga karir profesional."
+    },
+    {
+      "slug": "bela-setiya-ambarwati",
+      "id": "INT-C-014",
+      "name": "Bela Setiya Ambarwati",
+      "position": "Telemarketing",
+      "division": "Dialogika Internship",
+      "category": "business",
+      "university": "",
+      "badges": [
+        "Completed Intern"
+      ],
+      "rating": 4,
+      "featured": false,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/bela-setiya/avatar.webp",
+      "wa": "https://wa.me/6285741592802",
+      "linkedin": "https://www.linkedin.com/in/bela-setiya-ambarwati-9b41b9312/",
+      "instagram": "http://instagram.com/bellaset__",
+      "resumePdf": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/pdf/resume/bela-setiya.pdf",
+      "summary": "A management student actively involved in organizations and social activities, with a strong interest in marketing, communication, education, and social issues. Highly motivated to contribute to team success through ambi…",
+      "about": "A management student actively involved in organizations and social activities, with a strong interest in marketing, communication, education, and social issues. Highly motivated to contribute to team success through ambition, hard work, attention to detail, and excellent organizational and leadership skills. Excellent verbal and written communicator with a strong background in cultivating positive relationships and exceeding goals. Empathetic, motivated to learn and grow, and capable of working independently or collaboratively in dynamic environments"
+    },
+    {
+      "slug": "ariful-fathoni",
+      "id": "INT-C-015",
+      "name": "Ariful Fathoni",
+      "position": "AI Content/Copy Writer",
+      "division": "Dialogika Internship",
+      "category": "tech",
+      "university": "",
+      "badges": [
+        "Completed Intern"
+      ],
+      "rating": 4,
+      "featured": false,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/ariful-fathoni/avatar.webp",
+      "wa": "https://wa.me/6282233080858",
+      "linkedin": "http://linkedin.com/in/ariful-fathoni-823194235",
+      "instagram": "http://instagram.com/rif.fathoni",
+      "resumePdf": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/pdf/resume/ariful-fathoni.pdf",
+      "summary": "Nama saya Ari dan mimpi saya adalah untuk memberi sumbangsih yang cemerlang pada peradaban dan masyarakat, misalnya melalui penulisan konten (content writing). Mimpi ini bukan sekedar mimpi, tapi adalah mimpi yang mewuju…",
+      "about": "Nama saya Ari dan mimpi saya adalah untuk memberi sumbangsih yang cemerlang pada peradaban dan masyarakat, misalnya melalui penulisan konten (content writing). Mimpi ini bukan sekedar mimpi, tapi adalah mimpi yang mewujud dalam berbagai kegiatan keorganisasian yang saya jalani, proyek-proyek sosial yang saya bangun, hingga tulisan-tulisan yang saya susun."
+    },
+    {
+      "slug": "muhammad-rubben-ramadhan",
+      "id": "INT-C-016",
+      "name": "Muhammad Rubben Ramadhan",
+      "position": "Video Editor",
+      "division": "Dialogika Internship",
+      "category": "tech",
+      "university": "",
+      "badges": [
+        "Completed Intern"
+      ],
+      "rating": 4,
+      "featured": false,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/muhammad-rubben/avatar.webp",
+      "wa": "https://wa.me/6282134969328",
+      "linkedin": "http://www.linkedin.com/in/ben-ramadhan",
+      "instagram": "http://instagram.com/benzramadhan",
+      "resumePdf": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/pdf/resume/muhammad-rubben.pdf",
+      "summary": "Saya Muhammad Rubben Ramadhan, mahasiswa Film & Televisi ISI Yogyakarta dengan pengalaman lebih dari 4 tahun sebagai video editor, videografer, dan sutradara. Fokus saya pada cinematic editing, storytelling, dan color gr…",
+      "about": "Saya Muhammad Rubben Ramadhan, mahasiswa Film & Televisi ISI Yogyakarta dengan pengalaman lebih dari 4 tahun sebagai video editor, videografer, dan sutradara. Fokus saya pada cinematic editing, storytelling, dan color grading. Saya terbiasa menggarap berbagai konten kreatif mulai dari film, media sosial, hingga audio visual"
+    },
+    {
+      "slug": "dyan-purnama",
+      "id": "INT-C-017",
+      "name": "Dyan Purnama",
+      "position": "AI Content/Copy Writer",
+      "division": "Dialogika Internship",
+      "category": "tech",
+      "university": "",
+      "badges": [
+        "Completed Intern"
+      ],
+      "rating": 3,
+      "featured": false,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/dyan-purnama/avatar.webp",
+      "wa": "https://wa.me/62895424446730",
+      "linkedin": "https://www.linkedin.com/in/dyan-purnama",
+      "instagram": "https://www.instagram.com/_dyanprn",
+      "resumePdf": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/pdf/resume/dyan-purnama.pdf",
+      "summary": "Deskripsi singkat tentang intern",
+      "about": "Deskripsi singkat tentang intern"
+    },
+    {
+      "slug": "irsyadassabila",
+      "id": "INT-C-018",
+      "name": "Irsyadassabila",
+      "position": "Designer Specialist",
+      "division": "Dialogika Internship",
+      "category": "creative",
+      "university": "",
+      "badges": [
+        "Completed Intern"
+      ],
+      "rating": 4,
+      "featured": false,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/irsyadassabila/avatar.webp",
+      "wa": "https://wa.me/6289510043418",
+      "linkedin": "https://www.linkedin.com/in/irsya-dassabila/",
+      "instagram": "http://instagram.com/syaunthetic",
+      "resumePdf": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/pdf/resume/irsyadassabila.pdf",
+      "summary": "Visual Communication Design student, with a focus on education, digital, and writing. Easy-adaptable and enthusiastic about exploring references and perspectives on visual design and human collaboration.",
+      "about": "Visual Communication Design student, with a focus on education, digital, and writing. Easy-adaptable and enthusiastic about exploring references and perspectives on visual design and human collaboration."
+    },
+    {
+      "slug": "cincinniati-ika-noveria",
+      "id": "INT-C-019",
+      "name": "Cincinniati Ika Noveria",
+      "position": "Recruiters Spesialist",
+      "division": "Dialogika Internship",
+      "category": "tech",
+      "university": "",
+      "badges": [
+        "Completed Intern"
+      ],
+      "rating": 4,
+      "featured": false,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/cincinniati-ika-noveria/avatar.webp",
+      "wa": "https://wa.me/6285727353772",
+      "linkedin": "http://linkedin.com/in/cincinniati-ika-noveria",
+      "instagram": "http://instagram.com/cikaairaa/",
+      "resumePdf": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/pdf/resume/cincinniati-ika-noveria.pdf",
+      "summary": "Alumni Program Magang Dialogika posisi Recruiters Spesialist.",
+      "about": "Alumni Program Magang Dialogika pada posisi Recruiters Spesialist."
+    },
+    {
+      "slug": "qonita-azkiyyah",
+      "id": "INT-C-020",
+      "name": "Qonita Azkiyyah",
+      "position": "People Development",
+      "division": "Dialogika Internship",
+      "category": "tech",
+      "university": "",
+      "badges": [
+        "Completed Intern"
+      ],
+      "rating": 3,
+      "featured": false,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/qonita-azkiyyah/avatar.webp",
+      "wa": "https://wa.me/6281293554730",
+      "linkedin": "http://linkedin.com/in/qonita-azkiyyah",
+      "instagram": "http://instagram.com/qonita.azk",
+      "resumePdf": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/pdf/resume/qonita-azkiyyah.pdf",
+      "summary": "Alumni Program Magang Dialogika posisi People Development.",
+      "about": "Alumni Program Magang Dialogika pada posisi People Development."
+    },
+    {
+      "slug": "a-la-abid",
+      "id": "INT-C-021",
+      "name": "A'la 'Abid",
+      "position": "Telemarketing",
+      "division": "Dialogika Internship",
+      "category": "business",
+      "university": "",
+      "badges": [
+        "Completed Intern"
+      ],
+      "rating": 4,
+      "featured": false,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/ala-abid/avatar.webp",
+      "wa": "https://wa.me/6282247505821",
+      "linkedin": "https://www.linkedin.com/in/alaabid",
+      "instagram": "https://www.instagram.com/alastair.12_/",
+      "resumePdf": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/pdf/resume/ala-abid.pdf",
+      "summary": "Halo, saya A’la Abid, mahasiswa semester 7 Universitas Pendidikan Indonesia jurusan Bisnis Digital. Saya memiliki minat di bidang digital marketing dan telah menyelesaikan pengalaman magang di Dialogika sebagai Telemarke…",
+      "about": "Halo, saya A’la Abid, mahasiswa semester 7 Universitas Pendidikan Indonesia jurusan Bisnis Digital. Saya memiliki minat di bidang digital marketing dan telah menyelesaikan pengalaman magang di Dialogika sebagai Telemarketing Intern. Di luar kampus, saya senang traveling ke alam seperti gunung dan air terjun."
+    },
+    {
+      "slug": "anas-solihin",
+      "id": "INT-C-022",
+      "name": "Anas Solihin",
+      "position": "Telemarketing",
+      "division": "Dialogika Internship",
+      "category": "business",
+      "university": "",
+      "badges": [
+        "Completed Intern"
+      ],
+      "rating": 4,
+      "featured": false,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/anas-solihin/avatar.webp",
+      "wa": "https://wa.me/6289507690998",
+      "linkedin": "https://www.linkedin.com/in/anas-solihin",
+      "instagram": "https://www.instagram.com/anasss_ez/",
+      "resumePdf": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/pdf/resume/anas-solihin.pdf",
+      "summary": "Perkenalkan saya Anas Solihin dan sekarang sedang menempuh pendidikan S1 Manajemen semester akhir di Sekolah Tinggi Ilmu Manajemen YKPN Yogyakarta. Saya memiliki ketertarikan di bidang Manajemen Pemasaran dibuktikan deng…",
+      "about": "Perkenalkan saya Anas Solihin dan sekarang sedang menempuh pendidikan S1 Manajemen semester akhir di Sekolah Tinggi Ilmu Manajemen YKPN Yogyakarta. Saya memiliki ketertarikan di bidang Manajemen Pemasaran dibuktikan dengan pengalaman kerja dan magang di bagian marketing. Kemudian pada tahun 2025 saya baru memperoleh sertifikasi Digital Marketing ber lisensi BNSP pada Asosiasi Digital Marketing Indonesia. Saya merupakan orang yang kreatif, inovatif dan memiliki semangat juang yang tinggi."
+    },
+    {
+      "slug": "octafiana-hanani",
+      "id": "INT-C-023",
+      "name": "Octafiana Hanani",
+      "position": "Video editor",
+      "division": "Dialogika Internship",
+      "category": "tech",
+      "university": "",
+      "badges": [
+        "Completed Intern"
+      ],
+      "rating": 3,
+      "featured": false,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/octafiana-hanani/avatar.webp",
+      "wa": "https://wa.me/6285326906778",
+      "linkedin": "https://www.linkedin.com/in/octafianahanani",
+      "instagram": "https://www.instagram.com/octfianah/",
+      "resumePdf": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/pdf/resume/octafiana-hanani-fityati-syifa.pdf",
+      "summary": "Saya adalah mahasiswa Sistem Informasi dengan konsentrasi di Creative Multimedia, yang fokus pada pengembangan karir di bidang teknologi dan multimedia. Selama studi, saya terlibat dalam berbagai proyek, seperti desain U…",
+      "about": "Saya adalah mahasiswa Sistem Informasi dengan konsentrasi di Creative Multimedia, yang fokus pada pengembangan karir di bidang teknologi dan multimedia. Selama studi, saya terlibat dalam berbagai proyek, seperti desain UI/UX, pengembangan website, perancangan game AR dan VR, serta editing video. Pengalaman ini telah mengasah keterampilan saya dalam pemrograman, kreativitas, manajemen proyek, serta kemampuan bekerja dalam tim. Selain itu, saya juga memiliki kemampuan komunikasi yang baik, inisiatif yang tinggi, dan kemampuan analisis yang kuat. Keterampilan-keterampilan ini mendukung saya dalam memecahkan masalah dan bekerja secara efektif dalam tim, baik dalam proyek kolaboratif maupun saat bekerja mandiri."
+    },
+    {
+      "slug": "athif-fakhri-firmansyah",
+      "id": "INT-C-024",
+      "name": "Athif Fakhri Firmansyah",
+      "position": "Copywriter",
+      "division": "Dialogika Internship",
+      "category": "tech",
+      "university": "",
+      "badges": [
+        "Completed Intern"
+      ],
+      "rating": 4,
+      "featured": false,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/athif-fakhri-firmansyah/avatar.webp",
+      "wa": "https://wa.me/6287738127417",
+      "linkedin": "https://www.linkedin.com/in/athif-fakhri-firmansyah-02717426a",
+      "instagram": "https://www.instagram.com/athiffakhri/",
+      "resumePdf": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/pdf/resume/athif-fakhri-firmansyah.pdf",
+      "summary": "Saya Athif Fakhri Firmansyah, saya saat ini adalah mahasiswa tingkat akhir dari Sekolah Vokasi Universitas Gadjah Mada. Memiliki ketertarikan di dunia copywriting, social media content creation, dan event management. Saa…",
+      "about": "Saya Athif Fakhri Firmansyah, saya saat ini adalah mahasiswa tingkat akhir dari Sekolah Vokasi Universitas Gadjah Mada. Memiliki ketertarikan di dunia copywriting, social media content creation, dan event management. Saat ini saya terus mengasah soft skill & hard skill saya dengan mencoba eksplorasi magang sekaligus meningkatkan value diri sendiri dengan menerapkan integritas, empati, kepercayaan, dan attitude di dunia kerja dan juga diluar pekerjaan."
+    },
+    {
+      "slug": "erico-rizky-nabilah",
+      "id": "INT-C-025",
+      "name": "Erico Rizky Nabilah",
+      "position": "Designer Specialist",
+      "division": "Dialogika Internship",
+      "category": "creative",
+      "university": "",
+      "badges": [
+        "Completed Intern"
+      ],
+      "rating": 3,
+      "featured": false,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/erico-rizky/avatar.webp",
+      "wa": "https://wa.me/6282247463677",
+      "linkedin": "https://www.linkedin.com/in/erico-rizky-011a74280/",
+      "instagram": "https://www.instagram.com/ericorizky.n",
+      "resumePdf": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/pdf/resume/erico-rizky-nabilah.pdf",
+      "summary": "Halo Nama aku Erico, mahasiswa informatika yang tertarik di industri kreatif khususnya di bidang graphic design dan game development.",
+      "about": "Halo Nama aku Erico, mahasiswa informatika yang tertarik di industri kreatif khususnya di bidang graphic design dan game development."
+    },
+    {
+      "slug": "nadia-nasywa",
+      "id": "INT-C-026",
+      "name": "Nadia Nasywa",
+      "position": "Telemarketing",
+      "division": "Dialogika Internship",
+      "category": "business",
+      "university": "",
+      "badges": [
+        "Completed Intern"
+      ],
+      "rating": 3,
+      "featured": false,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/nadia-nasywa/avatar.webp",
+      "wa": "https://wa.me/6289665716724",
+      "linkedin": "https://www.linkedin.com/in/nadia-nasywa-nurul-huda-bb512b31b/",
+      "instagram": "https://www.instagram.com/nadnsw_/",
+      "resumePdf": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/pdf/resume/nadia-nasywa-nurul-huda.pdf",
+      "summary": "An undergraduate student of Communication Science at Yogyakarta State University, who has interests in several fields such as marketing, advertising, and public relations. Experienced in managing databases and communicat…",
+      "about": "An undergraduate student of Communication Science at Yogyakarta State University, who has interests in several fields such as marketing, advertising, and public relations. Experienced in managing databases and communication with clients, and able to build relationships with new clients."
+    },
+    {
+      "slug": "veni-listiyaningsih",
+      "id": "INT-C-027",
+      "name": "Veni Listiyaningsih",
+      "position": "Client Manager",
+      "division": "Dialogika Internship",
+      "category": "business",
+      "university": "",
+      "badges": [
+        "Completed Intern"
+      ],
+      "rating": 4,
+      "featured": false,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/veni-listiyaningsih/avatar.webp",
+      "wa": "https://wa.me/6282133659317",
+      "linkedin": "https://www.linkedin.com/in/veni-listiyaningsih-4625412a0/",
+      "instagram": "https://www.instagram.com/venilstynh",
+      "resumePdf": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/pdf/resume/veni-listiyaningsih.pdf",
+      "summary": "Saya adalah mahasiswa jurusan Ekonomi Pembangunan UPN \"Veteran\" Yogyakarta yang bersemangat, berorientasi pada solusi, dan selalu terbuka untuk belajar hal-hal baru. Saya memiliki ketertarikan di bidang Public Relations,…",
+      "about": "Saya adalah mahasiswa jurusan Ekonomi Pembangunan UPN \"Veteran\" Yogyakarta yang bersemangat, berorientasi pada solusi, dan selalu terbuka untuk belajar hal-hal baru. Saya memiliki ketertarikan di bidang Public Relations, Business Development, Manajemen, dan Administrasi. Berbekal pengalaman dalam magang, organisasi, dan kepanitiaan, saya telah mengasah keterampilan komunikasi, kepemimpinan, manajemen proyek, serta problem-solving. Saya terbiasa bekerja di lingkungan yang dinamis, berpikir strategis, dan menyelesaikan tugas secara terorganisir dengan hasil yang maksimal. Dengan kemampuan beradaptasi yang baik serta komitmen untuk terus berkembang, saya siap berkontribusi dan menjalin hubungan kerja yang positif dalam tim maupun dengan klien."
+    },
+    {
+      "slug": "natalia-cristi-fany-br-b",
+      "id": "INT-C-028",
+      "name": "Natalia Cristi Fany Br B.",
+      "position": "Client Manager",
+      "division": "Dialogika Internship",
+      "category": "business",
+      "university": "",
+      "badges": [
+        "Completed Intern"
+      ],
+      "rating": 4,
+      "featured": false,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/natalia/natalia-avt.webp",
+      "wa": "https://wa.me/6281914782067",
+      "linkedin": "https://www.linkedin.com/in/natalia-cristi-fany-barus-563735281/",
+      "instagram": "https://www.instagram.com/nataliabarus15",
+      "resumePdf": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/pdf/resume/natalia-cristy-fany-br-barus.pdf",
+      "summary": "Saya adalah seorang mahasiswa Administrasi Bisnis di Universitas Pembangunan Nasional Veteran Yogyakarta dengan minat yang kuat dalam manajemen sumber daya manusia dan digital marketing. Saat ini, saya aktif mengikuti du…",
+      "about": "Saya adalah seorang mahasiswa Administrasi Bisnis di Universitas Pembangunan Nasional Veteran Yogyakarta dengan minat yang kuat dalam manajemen sumber daya manusia dan digital marketing. Saat ini, saya aktif mengikuti dua organisasi yang mendukung minat saya, yaitu UKM Bisnis Digital dan Ikatan Mahasiswa Administrasi Bisnis (IMABI). Selain itu, saya juga memiliki pengalaman kepemimpinan yang signifikan, salah satunya sebagai leader di Persekutuan Kaum Muda Gereja Mawar Sharon Yogyakarta. Dalam peran ini, saya memimpin kegiatan ibadah, merencanakan acara sosial, dan mendampingi anggota untuk berkembang dalam iman. Pengalaman saya ini mengasah keterampilan kepemimpinan, komunikasi, dan manajemen waktu yang sangat berguna dalam berbagai konteks profesional."
+    },
+    {
+      "slug": "novita-irianti-merauje",
+      "id": "INT-C-029",
+      "name": "Novita Irianti Merauje",
+      "position": "Client Manager",
+      "division": "Dialogika Internship",
+      "category": "business",
+      "university": "",
+      "badges": [
+        "Completed Intern",
+        "Excellent Talent"
+      ],
+      "rating": 4,
+      "featured": true,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/novita-merauje/novita-profil.webp",
+      "wa": "https://wa.me/6281344609351",
+      "linkedin": "https://www.linkedin.com/in/novitairiantimerauje/",
+      "instagram": "https://www.instagram.com/novitamrj",
+      "resumePdf": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/pdf/resume/novita-irianti-merauje.pdf",
+      "summary": "Saya adalah seorang individu yang bersemangat, berorientasi pada solusi, dan selalu terbuka untuk belajar hal-hal baru. Dengan latar belakang pendidikan di bidang manajemen, saya terbiasa bekerja di lingkungan yang dinam…",
+      "about": "Saya adalah seorang individu yang bersemangat, berorientasi pada solusi, dan selalu terbuka untuk belajar hal-hal baru. Dengan latar belakang pendidikan di bidang manajemen, saya terbiasa bekerja di lingkungan yang dinamis dan menuntut kreativitas. Saya memiliki kemampuan komunikasi yang baik, yang memungkinkan saya untuk menjalin hubungan kerja yang positif dengan tim maupun klien. Selain itu, saya juga terampil dalam mengelola proyek secara terorganisir dan memastikan setiap tugas selesai dengan hasil yang maksimal."
+    },
+    {
+      "slug": "lavendi-kurnia-utama",
+      "id": "INT-C-030",
+      "name": "Lavendi Kurnia Utama",
+      "position": "Telemarketing",
+      "division": "Dialogika Internship",
+      "category": "business",
+      "university": "",
+      "badges": [
+        "Excellent Talent",
+        "Completed Intern",
+        "Extended Intern"
+      ],
+      "rating": 4,
+      "featured": true,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/lavendi-kurnia/vendi-avatar.webp",
+      "wa": "https://wa.me/6281247721081",
+      "linkedin": "https://www.linkedin.com/in/lavendi-kurnia-utama-459597222/",
+      "instagram": "https://www.instagram.com/lavendik.u/?hl=id",
+      "resumePdf": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/pdf/resume/lavendi-kurnia-utama.pdf",
+      "summary": "Mahasiswa aktif program studi Manajemen di Sekolah Tinggi Ilmu Manajemen YKPN Yogyakarta yang tertarik pada bidang Marketing terutama Digital Marketing. Era digital yang semakin pesat pertumbuhannya, mengiringi pengemban…",
+      "about": "Mahasiswa aktif program studi Manajemen di Sekolah Tinggi Ilmu Manajemen YKPN Yogyakarta yang tertarik pada bidang Marketing terutama Digital Marketing. Era digital yang semakin pesat pertumbuhannya, mengiringi pengembanganilmu marketing dalam memberikan inovasi strategi yang mutakhir bagi perusahaan. Ketertarikan dalam mempelajari hal baru dan ketekunan yang telah tertanam dalam diri saya membuat saya tertarik terjun dalam bidang ini."
+    },
+    {
+      "slug": "ilham-nadhip-muhammad",
+      "id": "INT-C-031",
+      "name": "Ilham Nadhip Muhammad",
+      "position": "Telemarketing",
+      "division": "Dialogika Internship",
+      "category": "business",
+      "university": "",
+      "badges": [
+        "Excellent Talent",
+        "Completed Intern"
+      ],
+      "rating": 4,
+      "featured": true,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/ilham-nadhip-muhammad/avatar.webp",
+      "wa": "https://wa.me/6281220265890",
+      "linkedin": "https://www.linkedin.com/in/ilham-nadhip-muhammad-392b5616b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app",
+      "instagram": "https://www.instagram.com/nadhiippp/",
+      "resumePdf": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/pdf/resume/ilham-nadhip-muhammad.pdf",
+      "summary": "Saya adalah seorang yang memiliki latar belakang Ilmu Komunikasi dengan minat besar dalam Marketing, khususnya di bidang telemarketing digital. Selama intern di Dialogika, saya bertugas menjalankan strategi pemasaran ber…",
+      "about": "Saya adalah seorang yang memiliki latar belakang Ilmu Komunikasi dengan minat besar dalam Marketing, khususnya di bidang telemarketing digital. Selama intern di Dialogika, saya bertugas menjalankan strategi pemasaran berbasis data, melakukan komunikasi langsung dengan calon klien, dan mendukung kampanye pemasaran yang kreatif. Saya memiliki kemampuan analitis, keterampilan komunikasi interpersonal, dan adaptasi yang membantu saya berkontribusi dalam mencapai tujuan perusahaan"
+    },
+    {
+      "slug": "jeremia-siahaan",
+      "id": "INT-C-032",
+      "name": "Jeremia Siahaan",
+      "position": "People Development",
+      "division": "Dialogika Internship",
+      "category": "tech",
+      "university": "",
+      "badges": [
+        "Excellent Talent",
+        "Completed Intern"
+      ],
+      "rating": 4,
+      "featured": true,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/jeremia-siahaan/jeremia-siahaan-avatar.webp",
+      "wa": "https://wa.me/6281298561322",
+      "linkedin": "https://www.linkedin.com/in/jeremiasiahaan22",
+      "instagram": "https://www.instagram.com/jrmshnnn/",
+      "resumePdf": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/pdf/resume/jeremia-siahaan.pdf",
+      "summary": "A dedicated individual passionate about the field of Human Resource Development (HRD), with a particular focus on recruitment, people development, and organizational development. I am deeply interested in understanding h…",
+      "about": "A dedicated individual passionate about the field of Human Resource Development (HRD), with a particular focus on recruitment, people development, and organizational development. I am deeply interested in understanding human behavior, fostering personal growth, and creating environments that drive organizational success"
+    },
+    {
+      "slug": "rahma-kamila",
+      "id": "INT-C-033",
+      "name": "Rahma Kamila",
+      "position": "Designer Specialist",
+      "division": "Dialogika Internship",
+      "category": "creative",
+      "university": "",
+      "badges": [
+        "Excellent Talent",
+        "Completed Intern",
+        "Extended Intern",
+        "CEO Verified"
+      ],
+      "rating": 5,
+      "featured": true,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/rahma-kamila/avatar.webp",
+      "wa": "https://wa.me/628118338025",
+      "linkedin": "https://www.linkedin.com/in/rahma-kamila-hyz",
+      "instagram": "http://instagram.com/mhayaze/",
+      "resumePdf": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/pdf/resume/rahma-kamila.pdf",
+      "summary": "A versatile and innovative designer with a strong eye for detail and a passion for creating impactful visual materials. I specialize in developing cohesive design systems that ensure brand consistency across platforms. W…",
+      "about": "A versatile and innovative designer with a strong eye for detail and a passion for creating impactful visual materials. I specialize in developing cohesive design systems that ensure brand consistency across platforms. With expertise in social media strategy and content creation, I excel at turning creative concepts into high-performing designs that drive engagement and growth. My approach combines aesthetic precision with strategic thinking, enabling me to craft visuals that not only stand out but also effectively communicate a brand's unique identity."
+    },
+    {
+      "slug": "sabrina-yolanda",
+      "id": "INT-C-034",
+      "name": "Sabrina Yolanda",
+      "position": "Content Creator",
+      "division": "Dialogika Internship",
+      "category": "creative",
+      "university": "",
+      "badges": [
+        "Completed Intern",
+        "Excellent Talent"
+      ],
+      "rating": 3.5,
+      "featured": true,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/sabrina-yolanda/sabrina-yolanda-putri.webp",
+      "wa": "https://wa.me/6288228771388",
+      "linkedin": "https://www.linkedin.com/in/sabrinayolandaputri/",
+      "instagram": "https://www.instagram.com/sabrinayld",
+      "resumePdf": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/pdf/resume/sabrina-yolanda-putri.pdf",
+      "summary": "Saya adalah seorang mahasiswi jurusan Ilmu Komunikasi di Universitas Negeri Yogyakarta yang memiliki minat tinggi di bidang produksi media dan editing. Selama berkuliah saya telah mengasah kemampuan saya melalui berbagai…",
+      "about": "Saya adalah seorang mahasiswi jurusan Ilmu Komunikasi di Universitas Negeri Yogyakarta yang memiliki minat tinggi di bidang produksi media dan editing. Selama berkuliah saya telah mengasah kemampuan saya melalui berbagai projek dan mengikuti lomba untuk mendapatkan pengalaman berharga."
+    },
+    {
+      "slug": "lisda-nur-halisa",
+      "id": "INT-C-035",
+      "name": "Lisda Nur Halisa",
+      "position": "Client Manager",
+      "division": "Dialogika Internship",
+      "category": "business",
+      "university": "",
+      "badges": [
+        "Completed Intern",
+        "Excellent Talent",
+        "CEO Verified"
+      ],
+      "rating": 4.5,
+      "featured": true,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/lisda-nur-halisa/avatar.webp",
+      "wa": "https://wa.me/6289504338354",
+      "linkedin": "https://www.linkedin.com/in/lisda-nur-halisa-244b0a220/",
+      "instagram": "https://www.instagram.com/lisdanrh",
+      "resumePdf": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/pdf/resume/Lisda-Nur-Halisa.pdf",
+      "summary": "Halo! Aku Lisda Nur Halisa! Aku magang pada posisi Client Manager di Dialogika pada bulan Agustus - November 2024. Saat ini, aku merupakan salah satu mahasiswa aktif program studi Ilmu Komunikasi dari UPN \"Veteran\" Yogya…",
+      "about": "Halo! Aku Lisda Nur Halisa! Aku magang pada posisi Client Manager di Dialogika pada bulan Agustus - November 2024. Saat ini, aku merupakan salah satu mahasiswa aktif program studi Ilmu Komunikasi dari UPN \"Veteran\" Yogyakarta."
+    },
+    {
+      "slug": "darma-putra-kusuma-wijaya",
+      "id": "INT-C-036",
+      "name": "Darma Putra Kusuma Wijaya",
+      "position": "Copywriter",
+      "division": "Dialogika Internship",
+      "category": "tech",
+      "university": "",
+      "badges": [
+        "Completed Intern"
+      ],
+      "rating": 3.5,
+      "featured": false,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/darma-putra-kusuma-wijaya/darma-avatar.webp",
+      "wa": "https://wa.me/6285263512084",
+      "linkedin": "https://www.linkedin.com/in/darma-putra-kusuma-wijaya-11a98b247/",
+      "instagram": "https://www.instagram.com/darma._.x/",
+      "resumePdf": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/pdf/resume/darma-putra-kusuma-wijaya.pdf",
+      "summary": "Saya adalah mahasiswa jurusan Pembangunan Sosial dan Kesejahteraan, Universitas Gadjah Mada. Saya memiliki minat dalam dunia kepenulisan dan tertarik dengan isu pendidikan.",
+      "about": "Saya adalah mahasiswa jurusan Pembangunan Sosial dan Kesejahteraan, Universitas Gadjah Mada. Saya memiliki minat dalam dunia kepenulisan dan tertarik dengan isu pendidikan."
+    },
+    {
+      "slug": "annisa-parahita-rahmandya",
+      "id": "INT-C-037",
+      "name": "Annisa Parahita Rahmandya",
+      "position": "Client Manager",
+      "division": "Dialogika Internship",
+      "category": "business",
+      "university": "",
+      "badges": [
+        "Completed Intern",
+        "Excellent Talent",
+        "CEO Verified"
+      ],
+      "rating": 4.5,
+      "featured": true,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/annisa-parahita-rahmandya/annisa.webp",
+      "wa": "https://wa.me/6281908126664",
+      "linkedin": "https://www.linkedin.com/in/annisa-parahita-rahmandya-025752218/",
+      "instagram": "https://www.instagram.com/annisaparahita/",
+      "resumePdf": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/pdf/resume/annisa-parahita-rahmandya.pdf",
+      "summary": "Saya merupakan seseorang yang rajin, bertanggung jawab, mampu bekerja dalam tim dengan baik, dan mampu beradaptasi dengan baik pada lingkungan baru.",
+      "about": "Saya merupakan seseorang yang rajin, bertanggung jawab, mampu bekerja dalam tim dengan baik, dan mampu beradaptasi dengan baik pada lingkungan baru."
+    },
+    {
+      "slug": "muh-awaluddin",
+      "id": "INT-C-038",
+      "name": "Muh. Awaluddin",
+      "position": "HTML Writer",
+      "division": "Dialogika Internship",
+      "category": "tech",
+      "university": "",
+      "badges": [
+        "Completed Intern"
+      ],
+      "rating": 3,
+      "featured": false,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/muh-awaluddin/awal.webp",
+      "wa": "https://wa.me/6289654692549",
+      "linkedin": "https://www.linkedin.com/in/muh-awaluddin/",
+      "instagram": "https://www.instagram.com/muh_wal/",
+      "resumePdf": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/pdf/resume/muh-awaluddin.pdf",
+      "summary": "Professional specializing in front-end development and UI/UX design, with hands-on experience in building responsive, user-centric web solutions. Proficient in HTML, CSS, JavaScript, React.js, and Vue.js, I have been inv…",
+      "about": "Professional specializing in front-end development and UI/UX design, with hands-on experience in building responsive, user-centric web solutions. Proficient in HTML, CSS, JavaScript, React.js, and Vue.js, I have been involved in creating innovative web features and integrating modern technologies such as APIs and payment gateways. Additionally, I have experience managing e-commerce businesses and developing creative products, including custom mechanical keyboards. With a creative and adaptive approach, I am committed to delivering solutions that align with user needs and industry trends."
+    },
+    {
+      "slug": "syahriza-indra-utomo",
+      "id": "INT-C-039",
+      "name": "Syahriza Indra Utomo",
+      "position": "Client Manager",
+      "division": "Dialogika Internship",
+      "category": "business",
+      "university": "",
+      "badges": [
+        "Completed Intern",
+        "Excellent Talent",
+        "CEO Verified"
+      ],
+      "rating": 5,
+      "featured": true,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/syahriza-indra-utomo/avatar.webp",
+      "wa": "https://wa.me/6289653793594",
+      "linkedin": "https://www.linkedin.com/in/syahriza-indra-utomo-395269296/",
+      "instagram": "https://instagram.com/riza.id29",
+      "resumePdf": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/pdf/resume/syahriza-indra-utomo.pdf",
+      "summary": "Bachelor of Philosophy from Gadjah Mada University with a GPA of 3.88 (cum laude). Possesses strong leadership, analytical thinking, and managerial skills. Held key roles, including Leader of the Pekan Kreativitas Mahasi…",
+      "about": "Bachelor of Philosophy from Gadjah Mada University with a GPA of 3.88 (cum laude). Possesses strong leadership, analytical thinking, and managerial skills. Held key roles, including Leader of the Pekan Kreativitas Mahasiswa, Secretary General of Keluarga Muslim Filsafat, and Coordinator of the Socio-Cultural Cluster in the Kuliah Kerja Nyata program at Gadjah Mada University. Deeply passionate about education, technology, research, and philosophy, as reflected in a thesis titled 'Symbolic Meaning of Physical Computation Theory in the Perspective of Analytical Philosophy of Gottlob Frege' and the development of the Do-You mobile app. Currently exploring new career opportunities, including experience as an Intern Client Manager at Dialogika."
+    },
+    {
+      "slug": "delya-fatima-az-zahra",
+      "id": "INT-C-040",
+      "name": "Delya Fatima Az Zahra",
+      "position": "Telemarketing",
+      "division": "Dialogika Internship",
+      "category": "business",
+      "university": "",
+      "badges": [
+        "Completed Intern"
+      ],
+      "rating": 4,
+      "featured": false,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/delya-fatima-az-zahra/avatar.webp",
+      "wa": "https://wa.me/6281210210176",
+      "linkedin": "https://www.linkedin.com/in/delyafazhr02/",
+      "instagram": "https://instagram.com/delyafazhr",
+      "resumePdf": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/pdf/resume/delya-fatima-az-zahra.pdf",
+      "summary": "A management undergraduate student who has creativity, the ability to learn quickly, and is enthusiastic about exploring opportunities in various fields such as marketing, business development, and human resources.",
+      "about": "A management undergraduate student who has creativity, the ability to learn quickly, and is enthusiastic about exploring opportunities in various fields such as marketing, business development, and human resources."
+    },
+    {
+      "slug": "sesilia-octamivia-kayla-nugraha",
+      "id": "INT-C-041",
+      "name": "Sesilia Octamivia Kayla Nugraha",
+      "position": "Recruiter Specialist",
+      "division": "Dialogika Internship",
+      "category": "tech",
+      "university": "",
+      "badges": [
+        "Completed Intern",
+        "CEO Verified"
+      ],
+      "rating": 3,
+      "featured": true,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/sesilia-octamivia-kayla-nugraha/sesilia-avatar.webp",
+      "wa": "https://wa.me/6281221712390",
+      "linkedin": "https://www.linkedin.com/in/sesilia-kayla-375691233/",
+      "instagram": "https://www.instagram.com/sesiliakayla/",
+      "resumePdf": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/pdf/resume/sesilia-octamivia-kayla-nugraha.pdf",
+      "summary": "Sesilia Octamivia Kayla Nugraha was born in Bekasi on October 19, 2003. She is undergraduate student of Psychology Major in Sanata Dharma University. She has a keen interest on Human Resource Management, especially in re…",
+      "about": "Sesilia Octamivia Kayla Nugraha was born in Bekasi on October 19, 2003. She is undergraduate student of Psychology Major in Sanata Dharma University. She has a keen interest on Human Resource Management, especially in recruitment, employer branding, training & development, and talent acquisition."
+    },
+    {
+      "slug": "ismi-wulandari",
+      "id": "INT-C-042",
+      "name": "Ismi Wulandari",
+      "position": "People Development",
+      "division": "Dialogika Internship",
+      "category": "tech",
+      "university": "",
+      "badges": [
+        "Completed Intern"
+      ],
+      "rating": 4,
+      "featured": false,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/ismia-wulandari/ismi-avatar.webp",
+      "wa": "https://wa.me/6283811435540",
+      "linkedin": "https://www.linkedin.com/in/ismia-wulandari-73138a216",
+      "instagram": "https://www.instagram.com/ISMIAWLN_",
+      "resumePdf": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/pdf/resume/ismi-wulandari.pdf",
+      "summary": "Highly adaptable and results-driven individual with a proven track record of excelling in collaborative research projects, laboratory analysis, advanced analytical thinking and scientific writing. Expertise in cross-disc…",
+      "about": "Highly adaptable and results-driven individual with a proven track record of excelling in collaborative research projects, laboratory analysis, advanced analytical thinking and scientific writing. Expertise in cross-disciplinary research, data-driven problem solving, and project management. Contributed to diverse initiatives, including conducting research, mentoring peers, publishing scientific journals, and organizing events focused on human resources and public relations. Deeply passionate about driving innovation in the biotechnology and molecular industry, particularly in research and development, data analysis, team leadership and strategic communication. Seeking for knowledge and eager to contribute to impactful projects that advance knowledge and create tangible benefits for society."
+    },
+    {
+      "slug": "adnan-kusumahadi",
+      "id": "INT-C-043",
+      "name": "Adnan Kusumahadi",
+      "position": "Client Manager",
+      "division": "Dialogika Internship",
+      "category": "business",
+      "university": "",
+      "badges": [
+        "Completed Intern",
+        "Excellent Talent"
+      ],
+      "rating": 4,
+      "featured": true,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/adnan-kusumahadi/avatar.webp",
+      "wa": "https://wa.me/6285815950607",
+      "linkedin": "https://www.linkedin.com/in/adnan-kusumahadi/",
+      "instagram": "https://www.instagram.com/adnan.nda",
+      "resumePdf": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/pdf/resume/adnan-kusumahadi.pdf",
+      "summary": "Saya Adnan kusumahadi adalah seorang mahasiswa kesehatan masyarakat Universitas veteran Bantara Sukoharjo, saya gemar mempelajari hal baru untuk menambah value, experience diri serta explore ilmu. Saya memiliki keunggula…",
+      "about": "Saya Adnan kusumahadi adalah seorang mahasiswa kesehatan masyarakat Universitas veteran Bantara Sukoharjo, saya gemar mempelajari hal baru untuk menambah value, experience diri serta explore ilmu. Saya memiliki keunggulan dalam adalah persiapan awal menuju kesuksesan.Saya mempunyai minat di bidang marketing, public relationship, dan pendidikan. Salah satu langkah yang baik adalah memberikan diri sendiri ruang untuk mengeksplor banyak hal agar mendapatkan ilmu, wawasan, dan sudut pandang yang baru."
+    },
+    {
+      "slug": "didik-firmansyah",
+      "id": "INT-C-044",
+      "name": "Didik Firmansyah",
+      "position": "Telemarketing",
+      "division": "Dialogika Internship",
+      "category": "business",
+      "university": "",
+      "badges": [
+        "Completed Intern"
+      ],
+      "rating": 3,
+      "featured": false,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/didik-firmansyah/avatar.webp",
+      "wa": "https://wa.me/6281229587639",
+      "linkedin": "https://www.linkedin.com/in/didik-firmansyah-7a6956241/",
+      "instagram": "https://www.instagram.com/didikf_",
+      "resumePdf": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/pdf/resume/didik-firmansyah.pdf",
+      "summary": "Saya merupakan mahasiswa pendidikan guru Sekolah Dasar Universitas Negeri Yogyakarta yang memiliki semangat tinggi dalam memperoleh hal-hal baru serta kemampuan berkomunikasi dan memimpin. ini adalah persiapan awal menuj…",
+      "about": "Saya merupakan mahasiswa pendidikan guru Sekolah Dasar Universitas Negeri Yogyakarta yang memiliki semangat tinggi dalam memperoleh hal-hal baru serta kemampuan berkomunikasi dan memimpin. ini adalah persiapan awal menuju kesuksesan. Saya mempunyai minat di bidang marketing, public relationship, dan pendidikan. Salah satu langkah yang baik adalah memberikan diri sendiri ruang untuk mengeksplor banyak hal agar mendapatkan ilmu, wawasan, dan sudut pandang yang baru."
+    },
+    {
+      "slug": "dian-lies-seviona-dabukke",
+      "id": "INT-C-045",
+      "name": "Dian Lies Seviona Dabukke",
+      "position": "HTML Writer",
+      "division": "Dialogika Internship",
+      "category": "tech",
+      "university": "",
+      "badges": [
+        "Completed Intern"
+      ],
+      "rating": 3,
+      "featured": false,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/dian-lies-seviona-dabukke/dian.webp",
+      "wa": "https://wa.me/6282163134338",
+      "linkedin": "https://www.linkedin.com/in/dian-dabukke/",
+      "instagram": "https://www.instagram.com/dian.dabukke",
+      "resumePdf": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/pdf/resume/dian-lies-seviona-dabukke.pdf",
+      "summary": "Orang yang bersemangat dan termotivasi dengan minat yang kuat dalam mengeksplorasi hal baru. Saya memiliki pengalaman langsung melalui proyek akademis dalam HTML, CSS, JavaScript, SQL, Machine Learning, dan saya terampil…",
+      "about": "Orang yang bersemangat dan termotivasi dengan minat yang kuat dalam mengeksplorasi hal baru. Saya memiliki pengalaman langsung melalui proyek akademis dalam HTML, CSS, JavaScript, SQL, Machine Learning, dan saya terampil dalam menerapkan prinsip desain web dan praktik UX/UI."
+    },
+    {
+      "slug": "naela-rosya-nurilita",
+      "id": "INT-C-046",
+      "name": "Naela Rosya Nurilita",
+      "position": "Telemarketing",
+      "division": "Dialogika Internship",
+      "category": "business",
+      "university": "",
+      "badges": [
+        "Completed Intern"
+      ],
+      "rating": 4,
+      "featured": false,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/naela-rosya/avatar.webp",
+      "wa": "https://wa.me/6281225109302",
+      "linkedin": "https://www.linkedin.com/in/naela-nurilita-59410123b/",
+      "instagram": "https://www.instagram.com/naylaarosya",
+      "resumePdf": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/pdf/resume/naela-rosya-nurilita.pdf",
+      "summary": "Digital Marketing Enthusiast dengan keterampilan dalam telemarketing, manajemen media sosial, dan strategi pemasaran digital. Berpengalaman dalam mengelola administrasi, database, dan komunikasi dengan klien, serta proak…",
+      "about": "Digital Marketing Enthusiast dengan keterampilan dalam telemarketing, manajemen media sosial, dan strategi pemasaran digital. Berpengalaman dalam mengelola administrasi, database, dan komunikasi dengan klien, serta proaktif dalam mencari dan membangun relasi dengan klien baru. Memahami tren media sosial terkini untuk mendukung kebutuhan pemasaran."
+    },
+    {
+      "slug": "ariq-nabil-widigdo",
+      "id": "INT-C-047",
+      "name": "Ariq Nabil Widigdo",
+      "position": "Client Manager",
+      "division": "Dialogika Internship",
+      "category": "business",
+      "university": "",
+      "badges": [
+        "Completed Intern",
+        "Excellent Talent",
+        "CEO Verified"
+      ],
+      "rating": 4.5,
+      "featured": true,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/ariq-nabil-widigdo/ariq-avatar-2.webp",
+      "wa": "https://wa.me/6282265015104",
+      "linkedin": "https://www.linkedin.com/in/ariq-nabil-w-4a01352ba/",
+      "instagram": "https://www.instagram.com/ariqw_",
+      "resumePdf": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/pdf/resume/ariq-nabil-widigdo.pdf",
+      "summary": "Saya seorang mahasiswa freshgraduate jurusan Manajemen Pemasaran, Fakultas Ekonomi dan Bisnis, Universitas Muhammadiyah Yogyakarta, dengan IPK 3,75 (cum laude) dan masa studi 3,5 tahun. Saya juga memiliki sertifikat komp…",
+      "about": "Saya seorang mahasiswa freshgraduate jurusan Manajemen Pemasaran, Fakultas Ekonomi dan Bisnis, Universitas Muhammadiyah Yogyakarta, dengan IPK 3,75 (cum laude) dan masa studi 3,5 tahun. Saya juga memiliki sertifikat kompetensi dengan kualifikasi 'Sales Managerial Marketer' yang dikeluarkan oleh BNSP (Badan Nasional Sertifikasi Profesi) dan dinyatakan kompeten. Saya mampu bekerja sama dalam tim, disiplin dalam bekerja dan waktu, jujur, serta selalu mencari hal-hal baru dalam bekerja."
+    },
+    {
+      "slug": "mahdalena-shinta-nugroho",
+      "id": "INT-C-048",
+      "name": "Mahdalena Shinta Nugroho",
+      "position": "Designer Specialist",
+      "division": "Dialogika Internship",
+      "category": "creative",
+      "university": "",
+      "badges": [
+        "Completed Intern"
+      ],
+      "rating": 3,
+      "featured": false,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/mahdalena-shinta/mahda5.webp",
+      "wa": "https://wa.me/628989205608",
+      "linkedin": "https://www.linkedin.com/in/mahdalena-shinta-nugroho-403a112a5/",
+      "instagram": "http://instagram.com/eliammn_",
+      "resumePdf": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/pdf/resume/mahdalena-shinta.pdf",
+      "summary": "A second semester student of Applied English for Public Relations with an interest in the creative field, especially graphic design. Passionate about developing creativity in design for social media posts.",
+      "about": "A second semester student of Applied English for Public Relations with an interest in the creative field, especially graphic design. Passionate about developing creativity in design for social media posts."
+    },
+    {
+      "slug": "artika-dian-kumarajati",
+      "id": "INT-C-049",
+      "name": "Artika Dian Kumarajati",
+      "position": "Social Media Analyst",
+      "division": "Dialogika Internship",
+      "category": "creative",
+      "university": "",
+      "badges": [
+        "Completed Intern"
+      ],
+      "rating": 4,
+      "featured": false,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/Artika/Artika.webp",
+      "wa": "https://wa.me/6282136956994",
+      "linkedin": "https://www.linkedin.com/in/artikakmra/",
+      "instagram": "http://instagram.com/artikakmra",
+      "resumePdf": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/pdf/resume/artika-dian-kumarajati-artika-dian-k.pdf",
+      "summary": "An enthusiastic and driven individual with a passion for digital branding and data analysis. Experienced as a social media analyst, public relation staff, and digital marketer.",
+      "about": "An enthusiastic and driven individual with a passion for digital branding and data analysis. Experienced as a social media analyst, public relation staff, and digital marketer."
+    },
+    {
+      "slug": "m-faris-nauval-r",
+      "id": "INT-C-050",
+      "name": "M. Faris Nauval. R",
+      "position": "Designer Specialist",
+      "division": "Dialogika Internship",
+      "category": "creative",
+      "university": "",
+      "badges": [
+        "Completed Intern",
+        "Excellent Talent"
+      ],
+      "rating": 4,
+      "featured": true,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/m-faris-naufal-r/1.webp",
+      "wa": "https://wa.me/6281367721551",
+      "linkedin": "https://www.linkedin.com/in/m-faris-nauval-589483245/",
+      "instagram": "https://www.instagram.com/m.farisn",
+      "resumePdf": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/pdf/resume/m.faris-naufal.r.pdf",
+      "summary": "Broadcasting graduates who have creative and innovative thinking. Enthusiast with the creative industry world especially graphic design.",
+      "about": "Broadcasting graduates who have creative and innovative thinking. Enthusiast with the creative industry world especially graphic design."
+    },
+    {
+      "slug": "muhammad-nasrudin-fahmi",
+      "id": "INT-C-051",
+      "name": "Muhammad Nasrudin Fahmi",
+      "position": "HTML Writer",
+      "division": "Dialogika Internship",
+      "category": "tech",
+      "university": "",
+      "badges": [
+        "Completed Intern",
+        "Excellent Talent"
+      ],
+      "rating": 4,
+      "featured": true,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/nasrudin-fahmi/1.webp",
+      "wa": "https://wa.me/6287748561989",
+      "linkedin": "https://www.linkedin.com/in/muhammadnasrudinfahmi/",
+      "instagram": "https://www.instagram.com/muhammadnasrudinfahmi",
+      "resumePdf": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/pdf/resume/muhammad-nasrudin-fahmi.pdf",
+      "summary": "Mastered the JavaScript ecosystem including React, Next.js, Node.js, and Express.js. Able to build front-end and back-end applications, as well as integrate Firebase for real-time database and authentication.",
+      "about": "Mastered the JavaScript ecosystem including React, Next.js, Node.js, and Express.js. Able to build front-end and back-end applications, as well as integrate Firebase for real-time database and authentication."
+    },
+    {
+      "slug": "septi-allya-rizki",
+      "id": "INT-C-052",
+      "name": "Septi Allya Rizki",
+      "position": "Designer Specialist",
+      "division": "Dialogika Internship",
+      "category": "creative",
+      "university": "",
+      "badges": [
+        "Completed Intern"
+      ],
+      "rating": 3,
+      "featured": false,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/septi-allya/1.webp",
+      "wa": "https://wa.me/6281283736311",
+      "linkedin": "https://www.linkedin.com/in/septiallyarizki",
+      "instagram": "https://www.instagram.com/septirizki",
+      "resumePdf": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/pdf/resume/septi-allya-rizki.pdf",
+      "summary": "A person who is eager for knowledge, curious about everything, and willing to learn.",
+      "about": "A person who is eager for knowledge, curious about everything, and willing to learn."
+    },
+    {
+      "slug": "tasya-carolina-simanjuntak",
+      "id": "INT-C-053",
+      "name": "Tasya Carolina Simanjuntak",
+      "position": "Client Manager",
+      "division": "Dialogika Internship",
+      "category": "business",
+      "university": "",
+      "badges": [
+        "Completed Intern",
+        "CEO Verified"
+      ],
+      "rating": 3.5,
+      "featured": true,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/Tasya/Tasya-Carolina-Simanjuntak.webp",
+      "wa": "https://wa.me/6289673862662",
+      "linkedin": "https://www.linkedin.com/in/tasya-carolina-b33652319",
+      "instagram": "https://www.instagram.com/carolinaatasya",
+      "resumePdf": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/pdf/resume/tasya-carolina-simanjuntak.pdf",
+      "summary": "I am adaptable in new environments, responsible, and take initiative. I also enjoy learning new things.",
+      "about": "I am adaptable in new environments, responsible, and take initiative. I also enjoy learning new things."
+    },
+    {
+      "slug": "rana-fairus-hanifah",
+      "id": "INT-C-054",
+      "name": "Rana Fairus Hanifah",
+      "position": "Recruiter Specialist",
+      "division": "Dialogika Internship",
+      "category": "tech",
+      "university": "",
+      "badges": [
+        "Completed Intern",
+        "Excellent Talent"
+      ],
+      "rating": 4,
+      "featured": true,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/rana-fairus-hanifah/Rana.webp",
+      "wa": "https://wa.me/6285876062095",
+      "linkedin": "http://www.linkedin.com/in/rana-fairus",
+      "instagram": "https://www.instagram.com/ranafrs",
+      "resumePdf": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/pdf/resume/rana-fairus-hanifah.pdf",
+      "summary": "A highly motivated individual with strong passion for learning and personal growth. Have interest on Marketing and Human Resource with experience at doing end-to-end recruitment process.",
+      "about": "A highly motivated individual with strong passion for learning and personal growth. Have interest on Marketing and Human Resource with experience at doing end-to-end recruitment process."
+    },
+    {
+      "slug": "mei-taufik-hidayat",
+      "id": "INT-C-055",
+      "name": "Mei Taufik Hidayat",
+      "position": "Client Manager",
+      "division": "Dialogika Internship",
+      "category": "business",
+      "university": "",
+      "badges": [
+        "Completed Intern",
+        "CEO Verified"
+      ],
+      "rating": 3.5,
+      "featured": true,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/mei-taufik-hidayat/IMG_1002-Mei-Taufik-Hidayat.webp",
+      "wa": "https://wa.me/6282313100881",
+      "linkedin": "https://www.linkedin.com/in/mei-taufik-hidayat05",
+      "instagram": "https://www.instagram.com/1002_550",
+      "resumePdf": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/pdf/resume/mei-taufik-hidayat.pdf",
+      "summary": "I'm a final semester law student who is enthusiastic and open to continuous learning. I am committed to developing a deep understanding of various aspects of law and am ready to face new challenges to expand my skills an…",
+      "about": "I'm a final semester law student who is enthusiastic and open to continuous learning. I am committed to developing a deep understanding of various aspects of law and am ready to face new challenges to expand my skills and knowledge."
+    },
+    {
+      "slug": "sidiq-imam-maulana",
+      "id": "INT-C-056",
+      "name": "Sidiq Imam Maulana",
+      "position": "Telemarketing",
+      "division": "Dialogika Internship",
+      "category": "business",
+      "university": "",
+      "badges": [
+        "Completed Intern",
+        "Excellent Talent"
+      ],
+      "rating": 2,
+      "featured": true,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/sidiq-imam-maulana/avatar.webp",
+      "wa": "https://wa.me/6289644560239",
+      "linkedin": "https://www.linkedin.com/in/sidiqimammaulana",
+      "instagram": "https://www.instagram.com/arthreadys",
+      "resumePdf": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/pdf/resume/Sidiq-Imam-Maulana.pdf",
+      "summary": "Bachelor of Psychology with experience of almost 2 years as a Human Resource Recruiter, Organizational Development, Employee Relations, Culture, Employer Branding.",
+      "about": "Bachelor of Psychology with experience of almost 2 years as a Human Resource Recruiter, Organizational Development, Employee Relations, Culture, Employer Branding."
+    },
+    {
+      "slug": "resti-aisyah-qotrunada",
+      "id": "INT-C-057",
+      "name": "Resti Aisyah Qotrunada",
+      "position": "HTML Writer",
+      "division": "Dialogika Internship",
+      "category": "tech",
+      "university": "",
+      "badges": [
+        "Completed Intern"
+      ],
+      "rating": 4,
+      "featured": false,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/resti-aisyah-qotrunada/avatar.webp",
+      "wa": "https://wa.me/6283123611054",
+      "linkedin": "https://www.linkedin.com/in/resti-aisyah-qotrunada-134342221",
+      "instagram": "https://www.instagram.com/restian.res",
+      "resumePdf": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/pdf/resume/resti-aisyah-qotrunnada.pdf",
+      "summary": "Suka mencoba hal baru, bertemu dan berinteraksi dengan orang baru, cepat beradaptasi dan komunikatif adalah hal - hal yang cukup mendeskripsikan diri saya.",
+      "about": "Suka mencoba hal baru, bertemu dan berinteraksi dengan orang baru, cepat beradaptasi dan komunikatif adalah hal - hal yang cukup mendeskripsikan diri saya."
+    },
+    {
+      "slug": "mahdini-majidah",
+      "id": "INT-C-058",
+      "name": "Mahdini Majidah",
+      "position": "People Development",
+      "division": "Dialogika Internship",
+      "category": "tech",
+      "university": "",
+      "badges": [
+        "Completed Intern"
+      ],
+      "rating": 3,
+      "featured": false,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/mahdini-majidah/mahdini.webp",
+      "wa": "https://wa.me/6281905514625",
+      "linkedin": "https://www.linkedin.com/in/mahdini-majidah-71b228222",
+      "instagram": "https://www.instagram.com/mahdinim_",
+      "resumePdf": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/pdf/resume/mahdini-majidah.pdf",
+      "summary": "Saya adalah mahasiswa aktif di Universitas Teknologi Yogyakarta, memiliki pengalaman kepanitiaan sebagai sekretaris, baik dalam organisasi kampus maupun luar kampus. Memiliki pengalaman magang di tim Human Resources Deve…",
+      "about": "Saya adalah mahasiswa aktif di Universitas Teknologi Yogyakarta, memiliki pengalaman kepanitiaan sebagai sekretaris, baik dalam organisasi kampus maupun luar kampus. Memiliki pengalaman magang di tim Human Resources Development dengan kemampuan bekerja tim, tanggung jawab tinggi, disiplin, dan manajemen waktu. Berambisi memberikan kontribusi maksimal di bidang HR, content writing, dan media sosial."
+    },
+    {
+      "slug": "alfa-yudishtira",
+      "id": "INT-C-059",
+      "name": "Alfa Yudishtira",
+      "position": "Telemarketing",
+      "division": "Dialogika Internship",
+      "category": "business",
+      "university": "",
+      "badges": [
+        "Completed Intern",
+        "Extended Intern",
+        "Excellent Talent"
+      ],
+      "rating": 4,
+      "featured": true,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/alfa-yudishtira/avatar.webp",
+      "wa": "https://wa.me/6285273350062",
+      "linkedin": "https://www.linkedin.com/in/alfa-yudishtira-524435298",
+      "instagram": "",
+      "resumePdf": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/pdf/resume/alfa-Yudishtira.pdf",
+      "summary": "Mahasiswa Manajemen Universitas Islam Indonesia dengan ketertarikan di bidang pemasaran dan operasi. Bercita-cita menjadi pengusaha sukses yang mampu mensejahterakan karyawan. Memiliki kemampuan belajar baik, semangat ke…",
+      "about": "Mahasiswa Manajemen Universitas Islam Indonesia dengan ketertarikan di bidang pemasaran dan operasi. Bercita-cita menjadi pengusaha sukses yang mampu mensejahterakan karyawan. Memiliki kemampuan belajar baik, semangat kerja tinggi, komunikasi efektif, dan manajemen proyek."
+    },
+    {
+      "slug": "muhammad-ariq-dzulfikar",
+      "id": "INT-C-060",
+      "name": "Muhammad Ariq Dzulfikar",
+      "position": "Recruiter Specialist",
+      "division": "Dialogika Internship",
+      "category": "tech",
+      "university": "",
+      "badges": [
+        "Completed Intern"
+      ],
+      "rating": 3,
+      "featured": false,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/muhammad-ariq-dzulfikar/avatar.webp",
+      "wa": "https://wa.me/6285176860612",
+      "linkedin": "https://www.linkedin.com/in/ariqdzulfikar",
+      "instagram": "https://instagram.com/ariqdz_",
+      "resumePdf": "",
+      "summary": "Passionate about building efficient, people-centered HR systems and continuously expanding my skills in areas like talent management, organizational development, and strategic recruitment.",
+      "about": "Passionate about building efficient, people-centered HR systems and continuously expanding my skills in areas like talent management, organizational development, and strategic recruitment."
+    },
+    {
+      "slug": "thomas-theo-arisadewo",
+      "id": "INT-C-061",
+      "name": "Thomas Theo Arisadewo",
+      "position": "Video Editor",
+      "division": "Dialogika Internship",
+      "category": "tech",
+      "university": "",
+      "badges": [
+        "Completed Intern",
+        "Extended Intern",
+        "Excellent Talent"
+      ],
+      "rating": 5,
+      "featured": true,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/thomas-theo-arisadewo/thomas.webp",
+      "wa": "https://wa.me/6285155449851",
+      "linkedin": "https://www.linkedin.com/in/arisadewotheo",
+      "instagram": "https://www.instagram.com/arisadewok",
+      "resumePdf": "",
+      "summary": "Hi, I’m Theo Arisadewo, a recent Psychology graduate with a keen interest in Talent Acquisition. During my time in university, I gained hands-on experience in end-to-end recruitment through various campus activities, fro…",
+      "about": "Hi, I’m Theo Arisadewo, a recent Psychology graduate with a keen interest in Talent Acquisition. During my time in university, I gained hands-on experience in end-to-end recruitment through various campus activities, from sourcing candidates to conducting interviews. My background in psychology has equipped me with valuable insights into understanding human behavior and communication, which I apply to help identify the right talent for the right roles. I’m excited to begin my professional journey in Talent Acquisition and contribute to creating strong teams that drive business success. I’m always eager to learn and grow in the HR industry, particularly in recruitment strategies, candidate experience, and employer branding."
+    },
+    {
+      "slug": "theo-martin-santoso",
+      "id": "INT-C-062",
+      "name": "Theo Martin Santoso",
+      "position": "Copywriter",
+      "division": "Dialogika Internship",
+      "category": "tech",
+      "university": "",
+      "badges": [
+        "Completed Intern"
+      ],
+      "rating": 3,
+      "featured": false,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/theo-martin-santoso/avatar.webp",
+      "wa": "https://wa.me/6287772855088",
+      "linkedin": "https://www.linkedin.com/in/theomartinsantoso",
+      "instagram": "http://instagram.com/theomartinsantoso",
+      "resumePdf": "",
+      "summary": "Seorang copywriter yang bukan hanya menulis, tapi meramu kata menjadi pesan bermakna. Pesan yang mampu menyentuh hati audiens, membangun koneksi emosional, serta menjadikan brand tidak sekadar terdengar, melainkan benar-…",
+      "about": "Seorang copywriter yang bukan hanya menulis, tapi meramu kata menjadi pesan bermakna. Pesan yang mampu menyentuh hati audiens, membangun koneksi emosional, serta menjadikan brand tidak sekadar terdengar, melainkan benar-benar diingat, dipercaya, dan melekat kuat dalam benak mereka."
+    },
+    {
+      "slug": "rosievi-hijrih-juniar",
+      "id": "INT-C-063",
+      "name": "Rosievi Hijrih Juniar",
+      "position": "Video Editor",
+      "division": "Dialogika Internship",
+      "category": "tech",
+      "university": "",
+      "badges": [
+        "Completed Intern"
+      ],
+      "rating": 3,
+      "featured": false,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/rosievi-hijrih-juniar/avatar.webp",
+      "wa": "https://wa.me/6282192074307",
+      "linkedin": "https://www.linkedin.com/in/rosievi-hijrih-juniar-132976253",
+      "instagram": "https://www.instagram.com/jieemv",
+      "resumePdf": "",
+      "summary": "I’m a student passionate about creativity, currently growing as a 3D artist focused on modeling and animation. With a background in motion graphics, video editing, and design, I love blending digital art to bring stories…",
+      "about": "I’m a student passionate about creativity, currently growing as a 3D artist focused on modeling and animation. With a background in motion graphics, video editing, and design, I love blending digital art to bring stories to life and always enjoy learning new tools."
+    },
+    {
+      "slug": "agatha-betasabrina-sampebua",
+      "id": "INT-C-064",
+      "name": "Agatha Betasabrina Sampebua",
+      "position": "CopyWriter",
+      "division": "Dialogika Internship",
+      "category": "tech",
+      "university": "",
+      "badges": [
+        "Completed Intern",
+        "Excellent Talent"
+      ],
+      "rating": 3.5,
+      "featured": true,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/agatha-betasabrina-sampebua/avatar.webp",
+      "wa": "https://wa.me/6282326610533",
+      "linkedin": "https://www.linkedin.com/in/agatha-sampebua",
+      "instagram": "https://www.instagram.com/agathabs23",
+      "resumePdf": "",
+      "summary": "Saya Agatha Betasabrina Sampebua adalah lulusan S1 Akuntansi dari Universitas Atma Jaya Yogyakarta. Berawal dari pengalaman berorganisasi saya selama berkuliah menjadikan saya tertarik dalam dunia content writing.",
+      "about": "Saya Agatha Betasabrina Sampebua adalah lulusan S1 Akuntansi dari Universitas Atma Jaya Yogyakarta. Berawal dari pengalaman berorganisasi saya selama berkuliah menjadikan saya tertarik dalam dunia content writing."
+    },
+    {
+      "slug": "elizabet-noviliani-arruanlinggi",
+      "id": "INT-C-065",
+      "name": "Elizabet Noviliani Arruanlinggi",
+      "position": "Account Executive",
+      "division": "Dialogika Internship",
+      "category": "business",
+      "university": "",
+      "badges": [
+        "Completed Intern"
+      ],
+      "rating": 4,
+      "featured": false,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/elizabet-noviliani-arruanlinggi/avatar.webp",
+      "wa": "https://wa.me/6283103068614",
+      "linkedin": "https://www.linkedin.com/in/elizabetnoviliani",
+      "instagram": "https://instagram.com/elnoviliani",
+      "resumePdf": "",
+      "summary": "Hello, my name is Elizabet. I’m a final-year accounting student with a strong background in organizational activities, where I’ve developed solid management and creative skills through various campus projects and competi…",
+      "about": "Hello, my name is Elizabet. I’m a final-year accounting student with a strong background in organizational activities, where I’ve developed solid management and creative skills through various campus projects and competitions. I also have hands-on experience in both accounting and marketing through internships, where I worked on financial documentation, invoice tracking, and content planning. These roles have sharpened my attention to detail, adaptability, and analytical thinking. I am now seeking an internship opportunity aligned with my major to further grow and contribute effectively."
+    },
+    {
+      "slug": "arya-difa-hendrawan",
+      "id": "INT-C-066",
+      "name": "Arya Difa Hendrawan",
+      "position": "HTML Writer",
+      "division": "Dialogika Internship",
+      "category": "tech",
+      "university": "",
+      "badges": [
+        "Completed Intern",
+        "Excellent Talent"
+      ],
+      "rating": 3.5,
+      "featured": true,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/arya-difa/1.webp",
+      "wa": "https://wa.me/6281386009315",
+      "linkedin": "http://linkedin.com/in/aryadh",
+      "instagram": "http://instagram.com/aryadh_",
+      "resumePdf": "",
+      "summary": "Bachelor of Psychology with experience of almost 2 years as a Human Resource Recruiter, Organizational Development, Employee Relations, Culture, Employer Branding.",
+      "about": "Bachelor of Psychology with experience of almost 2 years as a Human Resource Recruiter, Organizational Development, Employee Relations, Culture, Employer Branding."
+    },
+    {
+      "slug": "yudhoyono-novianto",
+      "id": "INT-C-067",
+      "name": "Yudhoyono Novianto",
+      "position": "Recruiter Specialist",
+      "division": "Dialogika Internship",
+      "category": "tech",
+      "university": "",
+      "badges": [
+        "Completed Intern"
+      ],
+      "rating": 3.5,
+      "featured": false,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/yudhoyono-novianto/avatar.webp",
+      "wa": "https://wa.me/62895363361484",
+      "linkedin": "https://www.linkedin.com/in/yudhoyononovianto/",
+      "instagram": "https://www.instagram.com/noviannn__/",
+      "resumePdf": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/pdf/resume/yudhoyono-novianto.pdf",
+      "summary": "Undergraduate management student with a strong interest in Human Resources and Organizational Development. Experienced in end-to-end recruitment, employer branding, talent management, and organizational culture. Proven l…",
+      "about": "Undergraduate management student with a strong interest in Human Resources and Organizational Development. Experienced in end-to-end recruitment, employer branding, talent management, and organizational culture. Proven leadership through national-level roles and impactful project execution. Seeking to contribute to HR excellence in a dynamic organization."
+    },
+    {
+      "slug": "haqqirais-rahmanulya-suryaman",
+      "id": "INT-C-068",
+      "name": "Haqqirais Rahmanulya Suryaman",
+      "position": "People Development",
+      "division": "Dialogika Internship",
+      "category": "tech",
+      "university": "",
+      "badges": [
+        "Completed Intern"
+      ],
+      "rating": 4,
+      "featured": false,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/haqqirais/avatar.webp",
+      "wa": "https://wa.me/62895363361484",
+      "linkedin": "https://www.linkedin.com/in/haqqirais-rahmanulya-suryaman-3129a7226/",
+      "instagram": "https://www.instagram.com/haqqirs/",
+      "resumePdf": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/pdf/resume/haqqirais-rahmanulya-suryaman.pdf",
+      "summary": "Mahasiswa dari Universitas Gadjah Mada jurusan Ilmu Komunikasi yang memiliki minat di bidang Data Marketing, Management, dan Internal Development. Memiliki pribadi yang gemar belajar hal baru dan adaptif di segala situas…",
+      "about": "Mahasiswa dari Universitas Gadjah Mada jurusan Ilmu Komunikasi yang memiliki minat di bidang Data Marketing, Management, dan Internal Development. Memiliki pribadi yang gemar belajar hal baru dan adaptif di segala situasi, dengan memprioritaskan hasil kerja efektif dan progresif dengan sistem yang terukur"
+    },
+    {
+      "slug": "arsha-haroun-al-rasyid",
+      "id": "INT-C-069",
+      "name": "Arsha Haroun Al Rasyid",
+      "position": "AI Content/Copy Writer",
+      "division": "Dialogika Internship",
+      "category": "tech",
+      "university": "",
+      "badges": [
+        "Completed Intern"
+      ],
+      "rating": 3,
+      "featured": false,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/arsha-haroun-al-rasyid/avatar.webp",
+      "wa": "https://wa.me/6289648610262",
+      "linkedin": "https://www.linkedin.com/in/arsha-rasyid-50207735b/",
+      "instagram": "http://instagram.com/arshaharounn",
+      "resumePdf": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/pdf/resume/arsha-haroun-al-rasyid.pdf",
+      "summary": "Mahasiswa dari Universitas Amikom Yogyakarta jurusan Ilmu Komunikasi yang memiliki ketertarikan dalam bidang Media, Digital Marketing, dan Content Development. Memiliki semangat belajar tinggi, mampu beradaptasi dengan c…",
+      "about": "Mahasiswa dari Universitas Amikom Yogyakarta jurusan Ilmu Komunikasi yang memiliki ketertarikan dalam bidang Media, Digital Marketing, dan Content Development. Memiliki semangat belajar tinggi, mampu beradaptasi dengan cepat pada situasi baru, serta berkomitmen untuk menghasilkan karya yang efektif, kreatif, dan berdampak positif. Berfokus pada pengembangan diri serta kontribusi dalam tim dengan sistem kerja yang terstruktur dan progresif."
+    },
+    {
+      "slug": "falah-rahman-kurniasyah",
+      "id": "INT-C-070",
+      "name": "Falah Rahman Kurniasyah",
+      "position": "Designer Specialist",
+      "division": "Dialogika Internship",
+      "category": "creative",
+      "university": "",
+      "badges": [
+        "Completed Intern",
+        "Extended Intern"
+      ],
+      "rating": 5,
+      "featured": false,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/falah-rahman-kurniasyah/avatar.webp",
+      "wa": "https://wa.me/628157914922",
+      "linkedin": "http://linkedin.com/in/falah-rahman",
+      "instagram": "http://instagram.com/fal.rk",
+      "resumePdf": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/pdf/resume/falah-rahman-kurniasyah.pdf",
+      "summary": "Mahasiswa dari Universitas AMIKOM Yogyakarta jurusan Ilmu Komunikasi yang memiliki ketertarikan dalam bidang perfilman, produksi iklan, MV dan desain grafis. Gemar belajar banyak hal baru, aktif dalam mengeksplorasi topi…",
+      "about": "Mahasiswa dari Universitas AMIKOM Yogyakarta jurusan Ilmu Komunikasi yang memiliki ketertarikan dalam bidang perfilman, produksi iklan, MV dan desain grafis. Gemar belajar banyak hal baru, aktif dalam mengeksplorasi topik-topik seputar film, desain grafis, media dan branding."
+    },
+    {
+      "slug": "puti-cinta-novtazulfa",
+      "id": "INT-C-071",
+      "name": "Puti Cinta Novtazulfa",
+      "position": "AI Content/Copy Writer",
+      "division": "Dialogika Internship",
+      "category": "tech",
+      "university": "",
+      "badges": [
+        "Completed Intern"
+      ],
+      "rating": 3,
+      "featured": false,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/puti-cinta-novtazulfa/avatar.webp",
+      "wa": "https://wa.me/6281229370976",
+      "linkedin": "https://www.linkedin.com/in/puti-cinta-novtazulfa-b58b02343/",
+      "instagram": "https://www.instagram.com/putiicinta/",
+      "resumePdf": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/pdf/resume/puti-cinta-novtazulfa.pdf",
+      "summary": "Alumni Program Magang Dialogika posisi AI Content/Copy Writer.",
+      "about": "Alumni Program Magang Dialogika pada posisi AI Content/Copy Writer."
+    },
+    {
+      "slug": "misdaleni-syafitri",
+      "id": "INT-R-001",
+      "name": "Misdaleni Syafitri",
+      "position": "Client Manager",
+      "division": "Dialogika Internship",
+      "category": "business",
+      "university": "",
+      "badges": [
+        "Completed Intern"
+      ],
+      "rating": 3,
+      "featured": false,
+      "photo": "",
+      "wa": "",
+      "linkedin": "https://www.linkedin.com/in/misdaleni-syafitri-86721a312/",
+      "instagram": "https://www.instagram.com/yxzlen127/",
+      "resumePdf": "",
+      "summary": "Alumni Program Magang Dialogika posisi Client Manager.",
+      "about": "Alumni Program Magang Dialogika pada posisi Client Manager."
+    },
+    {
+      "slug": "yoga-pangestu",
+      "id": "INT-R-002",
+      "name": "Yoga Pangestu",
+      "position": "HTML Writer",
+      "division": "Dialogika Internship",
+      "category": "tech",
+      "university": "",
+      "badges": [
+        "Completed Intern"
+      ],
+      "rating": 3,
+      "featured": false,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/yoga-pangestu/avatar.webp",
+      "wa": "",
+      "linkedin": "https://www.linkedin.com/in/yoga-pangestu-395b682b3/",
+      "instagram": "https://www.instagram.com/asura7235/",
+      "resumePdf": "",
+      "summary": "Alumni Program Magang Dialogika posisi HTML Writer.",
+      "about": "Alumni Program Magang Dialogika pada posisi HTML Writer."
+    },
+    {
+      "slug": "abrori-abdul-jabbar",
+      "id": "INT-R-003",
+      "name": "Abrori Abdul Jabbar",
+      "position": "Video Editor",
+      "division": "Dialogika Internship",
+      "category": "tech",
+      "university": "",
+      "badges": [
+        "Completed Intern"
+      ],
+      "rating": 3,
+      "featured": false,
+      "photo": "",
+      "wa": "",
+      "linkedin": "https://www.linkedin.com/in/abrori-abdul-jabbar-84a251246/",
+      "instagram": "http://instagram.com/abroriabii17/",
+      "resumePdf": "",
+      "summary": "Alumni Program Magang Dialogika posisi Video Editor.",
+      "about": "Alumni Program Magang Dialogika pada posisi Video Editor."
+    },
+    {
+      "slug": "agnes-debora-marina-sangkide",
+      "id": "INT-R-004",
+      "name": "Agnes Debora Marina Sangkide",
+      "position": "Intern",
+      "division": "Dialogika Internship",
+      "category": "business",
+      "university": "",
+      "badges": [
+        "Completed Intern"
+      ],
+      "rating": 3,
+      "featured": false,
+      "photo": "",
+      "wa": "",
+      "linkedin": "https://www.linkedin.com/in/abrori-abdul-jabbar-84a251246/",
+      "instagram": "http://instagram.com/abroriabii17/",
+      "resumePdf": "",
+      "summary": "Alumni Program Magang Dialogika posisi Intern.",
+      "about": "Alumni Program Magang Dialogika pada posisi Intern."
+    },
+    {
+      "slug": "amira-dhea-salfaritzi",
+      "id": "INT-R-005",
+      "name": "Amira Dhea Salfaritzi",
+      "position": "Recruiter Specialist",
+      "division": "Dialogika Internship",
+      "category": "tech",
+      "university": "",
+      "badges": [
+        "Completed Intern"
+      ],
+      "rating": 3,
+      "featured": false,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/amira-dhea-salfaritzi/IMG_4842.webp",
+      "wa": "",
+      "linkedin": "https://www.linkedin.com/in/amiraads/",
+      "instagram": "https://www.instagram.com/muhammadnasrudinfahmi",
+      "resumePdf": "",
+      "summary": "Alumni Program Magang Dialogika posisi Recruiter Specialist.",
+      "about": "Alumni Program Magang Dialogika pada posisi Recruiter Specialist."
+    },
+    {
+      "slug": "an-nisa-nur-rizky",
+      "id": "INT-R-006",
+      "name": "An Nisa Nur Rizky",
+      "position": "AI Content/Copy Writer",
+      "division": "Dialogika Internship",
+      "category": "tech",
+      "university": "",
+      "badges": [
+        "Completed Intern"
+      ],
+      "rating": 3,
+      "featured": false,
+      "photo": "",
+      "wa": "",
+      "linkedin": "http://linkedin.com/in/annisa-nurr",
+      "instagram": "http://instagram.com/annisaaasnr",
+      "resumePdf": "",
+      "summary": "Alumni Program Magang Dialogika posisi AI Content/Copy Writer.",
+      "about": "Alumni Program Magang Dialogika pada posisi AI Content/Copy Writer."
+    },
+    {
+      "slug": "annisa-eka-safitri",
+      "id": "INT-R-007",
+      "name": "Annisa Eka Safitri",
+      "position": "Telemarketing",
+      "division": "Dialogika Internship",
+      "category": "business",
+      "university": "",
+      "badges": [
+        "Completed Intern"
+      ],
+      "rating": 3,
+      "featured": false,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/annisa-eka-safitri/avatar.webp",
+      "wa": "",
+      "linkedin": "https://www.linkedin.com/in/nisaekafitri/",
+      "instagram": "https://www.instagram.com/nnisaeka_/",
+      "resumePdf": "",
+      "summary": "Alumni Program Magang Dialogika posisi Telemarketing.",
+      "about": "Alumni Program Magang Dialogika pada posisi Telemarketing."
+    },
+    {
+      "slug": "avip-al-mukti",
+      "id": "INT-R-008",
+      "name": "Avip Al Mukti",
+      "position": "Intern",
+      "division": "Dialogika Internship",
+      "category": "business",
+      "university": "",
+      "badges": [
+        "Completed Intern"
+      ],
+      "rating": 3,
+      "featured": false,
+      "photo": "",
+      "wa": "",
+      "linkedin": "https://www.linkedin.com/in/abrori-abdul-jabbar-84a251246/",
+      "instagram": "http://instagram.com/abroriabii17/",
+      "resumePdf": "",
+      "summary": "Alumni Program Magang Dialogika posisi Intern.",
+      "about": "Alumni Program Magang Dialogika pada posisi Intern."
+    },
+    {
+      "slug": "dafa-davinza",
+      "id": "INT-R-009",
+      "name": "Dafa Davinza",
+      "position": "Content Creator",
+      "division": "Dialogika Internship",
+      "category": "creative",
+      "university": "",
+      "badges": [
+        "Completed Intern"
+      ],
+      "rating": 3,
+      "featured": false,
+      "photo": "",
+      "wa": "",
+      "linkedin": "http://linkedin.com/in/dafadavinza",
+      "instagram": "http://instagram.com/dafadavinzaa",
+      "resumePdf": "",
+      "summary": "Alumni Program Magang Dialogika posisi Content Creator.",
+      "about": "Alumni Program Magang Dialogika pada posisi Content Creator."
+    },
+    {
+      "slug": "dika-isnaida",
+      "id": "INT-R-010",
+      "name": "Dika Isnaida",
+      "position": "HTML Writer",
+      "division": "Dialogika Internship",
+      "category": "tech",
+      "university": "",
+      "badges": [
+        "Completed Intern"
+      ],
+      "rating": 3,
+      "featured": false,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/dika-isnaida/dika.webp",
+      "wa": "",
+      "linkedin": "https://www.linkedin.com/in/dikaisnaida/",
+      "instagram": "https://www.instagram.com/dikkaisn",
+      "resumePdf": "",
+      "summary": "Alumni Program Magang Dialogika posisi HTML Writer.",
+      "about": "Alumni Program Magang Dialogika pada posisi HTML Writer."
+    },
+    {
+      "slug": "dilla-nafisa",
+      "id": "INT-R-011",
+      "name": "Dilla Nafisa",
+      "position": "Intern",
+      "division": "Dialogika Internship",
+      "category": "business",
+      "university": "",
+      "badges": [
+        "Completed Intern"
+      ],
+      "rating": 3,
+      "featured": false,
+      "photo": "",
+      "wa": "",
+      "linkedin": "https://www.linkedin.com/in/abrori-abdul-jabbar-84a251246/",
+      "instagram": "http://instagram.com/abroriabii17/",
+      "resumePdf": "",
+      "summary": "Alumni Program Magang Dialogika posisi Intern.",
+      "about": "Alumni Program Magang Dialogika pada posisi Intern."
+    },
+    {
+      "slug": "dinda-nur-anisa",
+      "id": "INT-R-012",
+      "name": "Dinda Nur Anisa",
+      "position": "AI Content/Copy Writer",
+      "division": "Dialogika Internship",
+      "category": "tech",
+      "university": "",
+      "badges": [
+        "Completed Intern"
+      ],
+      "rating": 3,
+      "featured": false,
+      "photo": "",
+      "wa": "",
+      "linkedin": "http://www.linkedin.com/in/dinda-nur-anisa",
+      "instagram": "https://www.instagram.com/dindanisaa._/",
+      "resumePdf": "",
+      "summary": "Alumni Program Magang Dialogika posisi AI Content/Copy Writer.",
+      "about": "Alumni Program Magang Dialogika pada posisi AI Content/Copy Writer."
+    },
+    {
+      "slug": "farida-nuraini-beru-peranginangin",
+      "id": "INT-R-013",
+      "name": "Farida Nuraini Beru Peranginangin",
+      "position": "Intern",
+      "division": "Dialogika Internship",
+      "category": "business",
+      "university": "",
+      "badges": [
+        "Completed Intern"
+      ],
+      "rating": 3,
+      "featured": false,
+      "photo": "",
+      "wa": "",
+      "linkedin": "https://www.linkedin.com/in/abrori-abdul-jabbar-84a251246/",
+      "instagram": "http://instagram.com/abroriabii17/",
+      "resumePdf": "",
+      "summary": "Alumni Program Magang Dialogika posisi Intern.",
+      "about": "Alumni Program Magang Dialogika pada posisi Intern."
+    },
+    {
+      "slug": "fauziah-fadilla-rachma",
+      "id": "INT-R-014",
+      "name": "Fauziah Fadilla Rachma",
+      "position": "Intern",
+      "division": "Dialogika Internship",
+      "category": "business",
+      "university": "",
+      "badges": [
+        "Completed Intern"
+      ],
+      "rating": 3,
+      "featured": false,
+      "photo": "",
+      "wa": "",
+      "linkedin": "https://www.linkedin.com/in/abrori-abdul-jabbar-84a251246/",
+      "instagram": "http://instagram.com/abroriabii17/",
+      "resumePdf": "",
+      "summary": "Alumni Program Magang Dialogika posisi Intern.",
+      "about": "Alumni Program Magang Dialogika pada posisi Intern."
+    },
+    {
+      "slug": "geraldus-dwi-raharja",
+      "id": "INT-R-015",
+      "name": "Geraldus Dwi Raharja",
+      "position": "People Development",
+      "division": "Dialogika Internship",
+      "category": "tech",
+      "university": "",
+      "badges": [
+        "Completed Intern"
+      ],
+      "rating": 3,
+      "featured": false,
+      "photo": "",
+      "wa": "",
+      "linkedin": "https://www.linkedin.com/in/geraldus-dwi-raharja-040032281/",
+      "instagram": "https://www.instagram.com/grldrh_/profilecard/?igsh=MW9pYW5hMHV6b2RqNw==",
+      "resumePdf": "",
+      "summary": "Alumni Program Magang Dialogika posisi People Development.",
+      "about": "Alumni Program Magang Dialogika pada posisi People Development."
+    },
+    {
+      "slug": "gisella-keilsa-purwono-putri",
+      "id": "INT-R-016",
+      "name": "Gisella Keilsa Purwono Putri",
+      "position": "CopyWriter",
+      "division": "Dialogika Internship",
+      "category": "tech",
+      "university": "",
+      "badges": [
+        "Completed Intern"
+      ],
+      "rating": 3,
+      "featured": false,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/gisella-keilsa-purwono-putri/gisella.webp",
+      "wa": "",
+      "linkedin": "https://www.linkedin.com/in/gisella-keilsa-980439264/?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app",
+      "instagram": "https://www.instagram.com/itsjijelll",
+      "resumePdf": "",
+      "summary": "Alumni Program Magang Dialogika posisi CopyWriter.",
+      "about": "Alumni Program Magang Dialogika pada posisi CopyWriter."
+    },
+    {
+      "slug": "iqbal-abdul-falaq",
+      "id": "INT-R-017",
+      "name": "Iqbal Abdul Falaq",
+      "position": "Client Manager",
+      "division": "Dialogika Internship",
+      "category": "business",
+      "university": "",
+      "badges": [
+        "Completed Intern"
+      ],
+      "rating": 3,
+      "featured": false,
+      "photo": "",
+      "wa": "",
+      "linkedin": "http://www.linkedin.com/in/iqbalabdulf",
+      "instagram": "https://www.instagram.com/qbal.aff",
+      "resumePdf": "",
+      "summary": "Alumni Program Magang Dialogika posisi Client Manager.",
+      "about": "Alumni Program Magang Dialogika pada posisi Client Manager."
+    },
+    {
+      "slug": "jessica-caesya-agustin",
+      "id": "INT-R-018",
+      "name": "Jessica Caesya Agustin",
+      "position": "AI Content/Copy Writer",
+      "division": "Dialogika Internship",
+      "category": "tech",
+      "university": "",
+      "badges": [
+        "Completed Intern"
+      ],
+      "rating": 3,
+      "featured": false,
+      "photo": "",
+      "wa": "",
+      "linkedin": "https://www.linkedin.com/in/jessica-caesya-agustin/",
+      "instagram": "http://instagram.com/jessicaesya_",
+      "resumePdf": "",
+      "summary": "Alumni Program Magang Dialogika posisi AI Content/Copy Writer.",
+      "about": "Alumni Program Magang Dialogika pada posisi AI Content/Copy Writer."
+    },
+    {
+      "slug": "jihaan-nuraziizah",
+      "id": "INT-R-019",
+      "name": "Jihaan Nuraziizah",
+      "position": "Recruiter Specialist",
+      "division": "Dialogika Internship",
+      "category": "tech",
+      "university": "",
+      "badges": [
+        "Completed Intern"
+      ],
+      "rating": 3,
+      "featured": false,
+      "photo": "",
+      "wa": "",
+      "linkedin": "",
+      "instagram": "http://instagram.com/jihaanuraa",
+      "resumePdf": "",
+      "summary": "Alumni Program Magang Dialogika posisi Recruiter Specialist.",
+      "about": "Alumni Program Magang Dialogika pada posisi Recruiter Specialist."
+    },
+    {
+      "slug": "kayla-ranatasya-rahmadania-putri",
+      "id": "INT-R-020",
+      "name": "Kayla Ranatasya Rahmadania Putri",
+      "position": "Intern",
+      "division": "Dialogika Internship",
+      "category": "business",
+      "university": "",
+      "badges": [
+        "Completed Intern"
+      ],
+      "rating": 3,
+      "featured": false,
+      "photo": "",
+      "wa": "",
+      "linkedin": "https://www.linkedin.com/in/abrori-abdul-jabbar-84a251246/",
+      "instagram": "http://instagram.com/abroriabii17/",
+      "resumePdf": "",
+      "summary": "Alumni Program Magang Dialogika posisi Intern.",
+      "about": "Alumni Program Magang Dialogika pada posisi Intern."
+    },
+    {
+      "slug": "maftuhatul-khoiryyah",
+      "id": "INT-R-021",
+      "name": "Maftuhatul Khoiryyah",
+      "position": "Client Manager",
+      "division": "Dialogika Internship",
+      "category": "business",
+      "university": "",
+      "badges": [
+        "Completed Intern"
+      ],
+      "rating": 3,
+      "featured": false,
+      "photo": "",
+      "wa": "",
+      "linkedin": "http://linkedin.com/in/maftuhatulkhoiryyah/",
+      "instagram": "http://instagram.com/khoir.yyah/",
+      "resumePdf": "",
+      "summary": "Alumni Program Magang Dialogika posisi Client Manager.",
+      "about": "Alumni Program Magang Dialogika pada posisi Client Manager."
+    },
+    {
+      "slug": "maulana-renaldo-julio-s",
+      "id": "INT-R-022",
+      "name": "Maulana Renaldo Julio S",
+      "position": "People Development",
+      "division": "Dialogika Internship",
+      "category": "tech",
+      "university": "",
+      "badges": [
+        "Completed Intern"
+      ],
+      "rating": 3,
+      "featured": false,
+      "photo": "",
+      "wa": "",
+      "linkedin": "http://linkedin.com/in/renaldojsp",
+      "instagram": "http://instagram.com/renaldojsp",
+      "resumePdf": "",
+      "summary": "Alumni Program Magang Dialogika posisi People Development.",
+      "about": "Alumni Program Magang Dialogika pada posisi People Development."
+    },
+    {
+      "slug": "miftakhul-hudha",
+      "id": "INT-R-023",
+      "name": "Miftakhul Hudha",
+      "position": "HTML Writer",
+      "division": "Dialogika Internship",
+      "category": "tech",
+      "university": "",
+      "badges": [
+        "Completed Intern"
+      ],
+      "rating": 3,
+      "featured": false,
+      "photo": "",
+      "wa": "",
+      "linkedin": "https://www.linkedin.com/in/muhammadnasrudinfahmi/",
+      "instagram": "https://www.instagram.com/muhammadnasrudinfahmi",
+      "resumePdf": "",
+      "summary": "Alumni Program Magang Dialogika posisi HTML Writer.",
+      "about": "Alumni Program Magang Dialogika pada posisi HTML Writer."
+    },
+    {
+      "slug": "muhammad-abyan-alhafizh",
+      "id": "INT-R-024",
+      "name": "Muhammad Abyan Alhafizh",
+      "position": "Intern",
+      "division": "Dialogika Internship",
+      "category": "business",
+      "university": "",
+      "badges": [
+        "Completed Intern"
+      ],
+      "rating": 3,
+      "featured": false,
+      "photo": "",
+      "wa": "",
+      "linkedin": "https://www.linkedin.com/in/abrori-abdul-jabbar-84a251246/",
+      "instagram": "http://instagram.com/abroriabii17/",
+      "resumePdf": "",
+      "summary": "Alumni Program Magang Dialogika posisi Intern.",
+      "about": "Alumni Program Magang Dialogika pada posisi Intern."
+    },
+    {
+      "slug": "muhammad-alban",
+      "id": "INT-R-025",
+      "name": "Muhammad Alban",
+      "position": "Intern",
+      "division": "Dialogika Internship",
+      "category": "business",
+      "university": "",
+      "badges": [
+        "Completed Intern"
+      ],
+      "rating": 3,
+      "featured": false,
+      "photo": "",
+      "wa": "",
+      "linkedin": "https://www.linkedin.com/in/abrori-abdul-jabbar-84a251246/",
+      "instagram": "http://instagram.com/abroriabii17/",
+      "resumePdf": "",
+      "summary": "Alumni Program Magang Dialogika posisi Intern.",
+      "about": "Alumni Program Magang Dialogika pada posisi Intern."
+    },
+    {
+      "slug": "muhammad-izkha-khoirur-rifa-l",
+      "id": "INT-R-026",
+      "name": "Muhammad Izkha Khoirur Rifa’l",
+      "position": "Content Creator",
+      "division": "Dialogika Internship",
+      "category": "creative",
+      "university": "",
+      "badges": [
+        "Completed Intern"
+      ],
+      "rating": 3,
+      "featured": false,
+      "photo": "",
+      "wa": "",
+      "linkedin": "https://www.linkedin.com/in/muhammad-izkha-khoirur-r-993a12326?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app",
+      "instagram": "https://www.instagram.com/iz_izkha/profilecard/?igsh=cTF5MHNqaHpkeDk5",
+      "resumePdf": "",
+      "summary": "Alumni Program Magang Dialogika posisi Content Creator.",
+      "about": "Alumni Program Magang Dialogika pada posisi Content Creator."
+    },
+    {
+      "slug": "muhammad-nafis-muwaffaq-muwas",
+      "id": "INT-R-027",
+      "name": "Muhammad Nafis Muwaffaq Muwas",
+      "position": "Intern",
+      "division": "Dialogika Internship",
+      "category": "business",
+      "university": "",
+      "badges": [
+        "Completed Intern"
+      ],
+      "rating": 3,
+      "featured": false,
+      "photo": "",
+      "wa": "",
+      "linkedin": "https://www.linkedin.com/in/abrori-abdul-jabbar-84a251246/",
+      "instagram": "http://instagram.com/abroriabii17/",
+      "resumePdf": "",
+      "summary": "Alumni Program Magang Dialogika posisi Intern.",
+      "about": "Alumni Program Magang Dialogika pada posisi Intern."
+    },
+    {
+      "slug": "muhammad-rumi-fasabrun-jamil",
+      "id": "INT-R-028",
+      "name": "Muhammad Rumi Fasabrun Jamil",
+      "position": "Intern",
+      "division": "Dialogika Internship",
+      "category": "business",
+      "university": "",
+      "badges": [
+        "Completed Intern"
+      ],
+      "rating": 3,
+      "featured": false,
+      "photo": "",
+      "wa": "",
+      "linkedin": "https://www.linkedin.com/in/abrori-abdul-jabbar-84a251246/",
+      "instagram": "http://instagram.com/abroriabii17/",
+      "resumePdf": "",
+      "summary": "Alumni Program Magang Dialogika posisi Intern.",
+      "about": "Alumni Program Magang Dialogika pada posisi Intern."
+    },
+    {
+      "slug": "muhammad-sulthoni-akbar",
+      "id": "INT-R-029",
+      "name": "Muhammad Sulthoni Akbar",
+      "position": "Intern",
+      "division": "Dialogika Internship",
+      "category": "business",
+      "university": "",
+      "badges": [
+        "Completed Intern"
+      ],
+      "rating": 3,
+      "featured": false,
+      "photo": "",
+      "wa": "",
+      "linkedin": "https://www.linkedin.com/in/abrori-abdul-jabbar-84a251246/",
+      "instagram": "http://instagram.com/abroriabii17/",
+      "resumePdf": "",
+      "summary": "Alumni Program Magang Dialogika posisi Intern.",
+      "about": "Alumni Program Magang Dialogika pada posisi Intern."
+    },
+    {
+      "slug": "nabilah-al-mira",
+      "id": "INT-R-030",
+      "name": "Nabilah Al Mira",
+      "position": "Intern",
+      "division": "Dialogika Internship",
+      "category": "business",
+      "university": "",
+      "badges": [
+        "Completed Intern"
+      ],
+      "rating": 3,
+      "featured": false,
+      "photo": "",
+      "wa": "",
+      "linkedin": "https://www.linkedin.com/in/abrori-abdul-jabbar-84a251246/",
+      "instagram": "http://instagram.com/abroriabii17/",
+      "resumePdf": "",
+      "summary": "Alumni Program Magang Dialogika posisi Intern.",
+      "about": "Alumni Program Magang Dialogika pada posisi Intern."
+    },
+    {
+      "slug": "naomi-meutia-novelina",
+      "id": "INT-R-031",
+      "name": "Naomi Meutia Novelina",
+      "position": "People Development",
+      "division": "Dialogika Internship",
+      "category": "tech",
+      "university": "",
+      "badges": [
+        "Completed Intern"
+      ],
+      "rating": 3,
+      "featured": false,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/naomi-meutia-novelina/naomi-meutia-avatar.webp",
+      "wa": "",
+      "linkedin": "https://www.linkedin.com/in/naomimeutianovelina/",
+      "instagram": "https://www.instagram.com/NAOMIIMN/",
+      "resumePdf": "",
+      "summary": "Alumni Program Magang Dialogika posisi People Development.",
+      "about": "Alumni Program Magang Dialogika pada posisi People Development."
+    },
+    {
+      "slug": "ni-made-ana-maharani",
+      "id": "INT-R-032",
+      "name": "Ni Made Ana Maharani",
+      "position": "Intern",
+      "division": "Dialogika Internship",
+      "category": "business",
+      "university": "",
+      "badges": [
+        "Completed Intern"
+      ],
+      "rating": 3,
+      "featured": false,
+      "photo": "",
+      "wa": "",
+      "linkedin": "https://www.linkedin.com/in/abrori-abdul-jabbar-84a251246/",
+      "instagram": "http://instagram.com/abroriabii17/",
+      "resumePdf": "",
+      "summary": "Alumni Program Magang Dialogika posisi Intern.",
+      "about": "Alumni Program Magang Dialogika pada posisi Intern."
+    },
+    {
+      "slug": "nilam-azzahro",
+      "id": "INT-R-033",
+      "name": "Nilam Azzahro",
+      "position": "Intern",
+      "division": "Dialogika Internship",
+      "category": "business",
+      "university": "",
+      "badges": [
+        "Completed Intern"
+      ],
+      "rating": 3,
+      "featured": false,
+      "photo": "",
+      "wa": "",
+      "linkedin": "https://www.linkedin.com/in/abrori-abdul-jabbar-84a251246/",
+      "instagram": "http://instagram.com/abroriabii17/",
+      "resumePdf": "",
+      "summary": "Alumni Program Magang Dialogika posisi Intern.",
+      "about": "Alumni Program Magang Dialogika pada posisi Intern."
+    },
+    {
+      "slug": "rakha-damonza-yodiansyah",
+      "id": "INT-R-034",
+      "name": "Rakha Damonza Yodiansyah",
+      "position": "Intern",
+      "division": "Dialogika Internship",
+      "category": "business",
+      "university": "",
+      "badges": [
+        "Completed Intern"
+      ],
+      "rating": 3,
+      "featured": false,
+      "photo": "",
+      "wa": "",
+      "linkedin": "https://www.linkedin.com/in/abrori-abdul-jabbar-84a251246/",
+      "instagram": "http://instagram.com/abroriabii17/",
+      "resumePdf": "",
+      "summary": "Alumni Program Magang Dialogika posisi Intern.",
+      "about": "Alumni Program Magang Dialogika pada posisi Intern."
+    },
+    {
+      "slug": "riyandika-rizki-nugroho",
+      "id": "INT-R-035",
+      "name": "Riyandika Rizki Nugroho",
+      "position": "Recruiter Specialist",
+      "division": "Dialogika Internship",
+      "category": "tech",
+      "university": "",
+      "badges": [
+        "Completed Intern"
+      ],
+      "rating": 3,
+      "featured": false,
+      "photo": "",
+      "wa": "",
+      "linkedin": "https://www.linkedin.com/in/muhammadnasrudinfahmi/",
+      "instagram": "https://www.instagram.com/muhammadnasrudinfahmi",
+      "resumePdf": "",
+      "summary": "Alumni Program Magang Dialogika posisi Recruiter Specialist.",
+      "about": "Alumni Program Magang Dialogika pada posisi Recruiter Specialist."
+    },
+    {
+      "slug": "rosita-atika-devi",
+      "id": "INT-R-036",
+      "name": "Rosita Atika Devi",
+      "position": "Recruiter Specialist",
+      "division": "Dialogika Internship",
+      "category": "tech",
+      "university": "",
+      "badges": [
+        "Completed Intern"
+      ],
+      "rating": 3,
+      "featured": false,
+      "photo": "",
+      "wa": "",
+      "linkedin": "http://linkedin.com/in/rositaatika",
+      "instagram": "http://instagram.com/rositaatika",
+      "resumePdf": "",
+      "summary": "Alumni Program Magang Dialogika posisi Recruiter Specialist.",
+      "about": "Alumni Program Magang Dialogika pada posisi Recruiter Specialist."
+    },
+    {
+      "slug": "siti-rachma-fauziyah",
+      "id": "INT-R-037",
+      "name": "Siti Rachma Fauziyah",
+      "position": "Video Editor",
+      "division": "Dialogika Internship",
+      "category": "tech",
+      "university": "",
+      "badges": [
+        "Completed Intern"
+      ],
+      "rating": 3,
+      "featured": false,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/siti-rachma-fauziyah/siti-rachma-fauziyah-avatar.webp",
+      "wa": "",
+      "linkedin": "https://www.linkedin.com/in/siti-rachma-fauziyah-712480264/",
+      "instagram": "https://www.instagram.com/rachmfz/",
+      "resumePdf": "",
+      "summary": "Alumni Program Magang Dialogika posisi Video Editor.",
+      "about": "Alumni Program Magang Dialogika pada posisi Video Editor."
+    },
+    {
+      "slug": "tiara-aulia-salsabila",
+      "id": "INT-R-038",
+      "name": "Tiara Aulia Salsabila",
+      "position": "Client Manager",
+      "division": "Dialogika Internship",
+      "category": "business",
+      "university": "",
+      "badges": [
+        "Completed Intern"
+      ],
+      "rating": 3,
+      "featured": false,
+      "photo": "",
+      "wa": "",
+      "linkedin": "https://www.linkedin.com/in/tiaraauliaa",
+      "instagram": "http://instagram.com/tiiaraaulia",
+      "resumePdf": "",
+      "summary": "Alumni Program Magang Dialogika posisi Client Manager.",
+      "about": "Alumni Program Magang Dialogika pada posisi Client Manager."
+    },
+    {
+      "slug": "vina-ayu-lestari",
+      "id": "INT-R-039",
+      "name": "Vina Ayu Lestari",
+      "position": "Intern",
+      "division": "Dialogika Internship",
+      "category": "business",
+      "university": "",
+      "badges": [
+        "Completed Intern"
+      ],
+      "rating": 3,
+      "featured": false,
+      "photo": "",
+      "wa": "",
+      "linkedin": "https://www.linkedin.com/in/abrori-abdul-jabbar-84a251246/",
+      "instagram": "http://instagram.com/abroriabii17/",
+      "resumePdf": "",
+      "summary": "Alumni Program Magang Dialogika posisi Intern.",
+      "about": "Alumni Program Magang Dialogika pada posisi Intern."
+    },
+    {
+      "slug": "zahwa-aufa-febrina",
+      "id": "INT-R-040",
+      "name": "Zahwa Aufa Febrina",
+      "position": "Intern",
+      "division": "Dialogika Internship",
+      "category": "business",
+      "university": "",
+      "badges": [
+        "Completed Intern"
+      ],
+      "rating": 3,
+      "featured": false,
+      "photo": "",
+      "wa": "",
+      "linkedin": "https://www.linkedin.com/in/abrori-abdul-jabbar-84a251246/",
+      "instagram": "http://instagram.com/abroriabii17/",
+      "resumePdf": "",
+      "summary": "Alumni Program Magang Dialogika posisi Intern.",
+      "about": "Alumni Program Magang Dialogika pada posisi Intern."
+    },
+    {
+      "slug": "zefanya-gandhi-maharani",
+      "id": "INT-R-041",
+      "name": "Zefanya Gandhi Maharani",
+      "position": "People Development",
+      "division": "Dialogika Internship",
+      "category": "tech",
+      "university": "",
+      "badges": [
+        "Completed Intern"
+      ],
+      "rating": 3,
+      "featured": false,
+      "photo": "",
+      "wa": "",
+      "linkedin": "http://linkedin.com/in/zefanyagandhi",
+      "instagram": "https://www.instagram.com/muhammadnasrudinfahmi",
+      "resumePdf": "",
+      "summary": "Alumni Program Magang Dialogika posisi People Development.",
+      "about": "Alumni Program Magang Dialogika pada posisi People Development."
+    }
+  ],
+  "incomplete": [
+    {
+      "slug": "muhammad-nashih-al-wafi",
+      "id": "INT-INC-001",
+      "name": "Muhammad Nashih Al Wafi",
+      "position": "HTML Writer",
+      "category": "tech",
+      "badges": [
+        "Incomplete Intern"
+      ],
+      "rating": 2,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/muhammad-nashih-alwafi/avatar.png",
+      "wa": "https://wa.me/6288229793327",
+      "linkedin": "https://www.linkedin.com/in/mnalwafi/",
+      "instagram": "https://www.instagram.com/nidanone",
+      "summary": "Peserta tidak menyelesaikan program magang hingga selesai."
+    },
+    {
+      "slug": "winema-aleshanee-rasti-azzayna",
+      "id": "INT-INC-002",
+      "name": "Winema Aleshanee Rasti Azzayna",
+      "position": "AI Content/Copy Writer",
+      "category": "tech",
+      "badges": [
+        "Incomplete Intern"
+      ],
+      "rating": 2,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/winema-aleshanee-rasti-azzayna/avatar.png",
+      "wa": "https://wa.me/62895353021037",
+      "linkedin": "https://www.linkedin.com/in/winemaaleshaneera/",
+      "instagram": "https://www.instagram.com/aleshaneera",
+      "summary": "Peserta tidak menyelesaikan program magang hingga selesai."
+    },
+    {
+      "slug": "ridho-alfattah",
+      "id": "INT-INC-003",
+      "name": "Ridho Alfattah",
+      "position": "Video Editor",
+      "category": "tech",
+      "badges": [
+        "Incomplete Intern"
+      ],
+      "rating": 2,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/no-picture/avatar.webp",
+      "wa": "https://wa.me/6285752535606",
+      "linkedin": "https://www.linkedin.com/404/",
+      "instagram": "http://ant.idoyyy/",
+      "summary": "Peserta tidak menyelesaikan program magang hingga selesai."
+    },
+    {
+      "slug": "sharoomita-prameshvari",
+      "id": "INT-INC-004",
+      "name": "Sharoomita Prameshvari",
+      "position": "Content Creator",
+      "category": "creative",
+      "badges": [
+        "Incomplete Intern"
+      ],
+      "rating": 2,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/no-picture/avatar.webp",
+      "wa": "https://wa.me/6289638886512",
+      "linkedin": "",
+      "instagram": "",
+      "summary": "Peserta tidak menyelesaikan program magang hingga selesai."
+    },
+    {
+      "slug": "dyota-medhataqiya-zaizafuni",
+      "id": "INT-INC-005",
+      "name": "Dyota Medhataqiya Zaizafuni",
+      "position": "AI Content/Copy Writer",
+      "category": "tech",
+      "badges": [
+        "Incomplete Intern"
+      ],
+      "rating": 2,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/dyota-medhataqiya-zaizafuni/avatar.png",
+      "wa": "https://wa.me/6281234263309",
+      "linkedin": "https://www.linkedin.com/in/dyotamedhataqiya/",
+      "instagram": "https://www.instagram.com/_dyota.mz",
+      "summary": "Peserta tidak menyelesaikan program magang hingga selesai."
+    },
+    {
+      "slug": "indah-nariyatur-rachmah",
+      "id": "INT-INC-006",
+      "name": "Indah Nariyatur Rachmah",
+      "position": "Sosial Media Analyst",
+      "category": "creative",
+      "badges": [
+        "Incomplete Intern"
+      ],
+      "rating": 2,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/indah-nariyatur-rachmah/avatar.png",
+      "wa": "https://wa.me/6285780628349",
+      "linkedin": "https://www.linkedin.com/in/indnysnr/",
+      "instagram": "https://www.instagram.com/indnysnr_?igsh=czR4NTMyc3pkaHV0&utm_source=qr",
+      "summary": "Peserta tidak menyelesaikan program magang hingga selesai."
+    },
+    {
+      "slug": "waila-sofia",
+      "id": "INT-INC-007",
+      "name": "Waila Sofia",
+      "position": "Admin Kelas",
+      "category": "business",
+      "badges": [
+        "Incomplete Intern"
+      ],
+      "rating": 2,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/waila-sofia/avatar.png",
+      "wa": "https://wa.me/6282331561202",
+      "linkedin": "https://www.linkedin.com/in/waila-sofia-03a859268/?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
+      "instagram": "https://www.instagram.com/waill_sf/profilecard/?igsh=a2d0ODNxcXQxZGFs",
+      "summary": "Peserta tidak menyelesaikan program magang hingga selesai."
+    },
+    {
+      "slug": "ricky-christian",
+      "id": "INT-INC-008",
+      "name": "Ricky Christian",
+      "position": "Recruiter Specialist",
+      "category": "tech",
+      "badges": [
+        "Incomplete Intern"
+      ],
+      "rating": 2,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/ricky-christian/avatar.png",
+      "wa": "https://wa.me/628987763620",
+      "linkedin": "https://www.linkedin.com/in/rckychrstian/",
+      "instagram": "https://www.instagram.com/rckychrstian",
+      "summary": "Peserta tidak menyelesaikan program magang hingga selesai."
+    },
+    {
+      "slug": "ni-nyoman-della-lies-indistra",
+      "id": "INT-INC-009",
+      "name": "Ni Nyoman Della Lies Indistra",
+      "position": "Recruiter Specialist",
+      "category": "tech",
+      "badges": [
+        "Incomplete Intern"
+      ],
+      "rating": 2,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/ni-nyoman-della-lies-indistra/avatar.png",
+      "wa": "https://wa.me/6282326318117",
+      "linkedin": "https://www.linkedin.com/in/nyomanindistra/",
+      "instagram": "https://www.instagram.com/nyomanindistra",
+      "summary": "Peserta tidak menyelesaikan program magang hingga selesai."
+    },
+    {
+      "slug": "widya-pramowardani",
+      "id": "INT-INC-010",
+      "name": "Widya Pramowardani",
+      "position": "Sosial Media Analyst",
+      "category": "creative",
+      "badges": [
+        "Incomplete Intern"
+      ],
+      "rating": 2,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/widya-pramowardani/avatar.png",
+      "wa": "https://wa.me/6281293407103",
+      "linkedin": "https://www.linkedin.com/in/widya-pramowardani/?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
+      "instagram": "https://www.instagram.com/widya_prw",
+      "summary": "Peserta tidak menyelesaikan program magang hingga selesai."
+    },
+    {
+      "slug": "imelda-stevani",
+      "id": "INT-INC-011",
+      "name": "Imelda Stevani",
+      "position": "Recruiter Specialist",
+      "category": "tech",
+      "badges": [
+        "Incomplete Intern"
+      ],
+      "rating": 2,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/imelda-stevani/avatar.png",
+      "wa": "https://wa.me/62895402942200",
+      "linkedin": "https://www.linkedin.com/in/imeldastevani/",
+      "instagram": "https://www.instagram.com/imeldastevani_",
+      "summary": "Peserta tidak menyelesaikan program magang hingga selesai."
+    },
+    {
+      "slug": "aivi-apriliani-alvionita",
+      "id": "INT-INC-012",
+      "name": "Aivi Apriliani Alvionita",
+      "position": "Recruiter Specialist",
+      "category": "tech",
+      "badges": [
+        "Incomplete Intern"
+      ],
+      "rating": 2,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/aivi-apriliani-alvionita/aivi-apriliani.jpeg",
+      "wa": "https://wa.me/6285157589963",
+      "linkedin": "https://www.linkedin.com/in/aiviapriliani/",
+      "instagram": "",
+      "summary": "An enthusiastic and driven individual with a passion for digital branding and data analysis. Experienced as a social media analyst, public relation staff, and digital marketer."
+    },
+    {
+      "slug": "muh-surya-putra-fajar",
+      "id": "INT-INC-013",
+      "name": "Muh Surya Putra Fajar",
+      "position": "Content Creator",
+      "category": "creative",
+      "badges": [
+        "Incomplete Intern"
+      ],
+      "rating": 2,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/muh-surya-putra-fajar/avatar.jpg",
+      "wa": "https://wa.me/6282344212065",
+      "linkedin": "https://www.linkedin.com/in/muh-surya-putra-fajar-244ab9316/",
+      "instagram": "https://www.instagram.com/suryapf_",
+      "summary": "Peserta tidak menyelesaikan program magang hingga selesai."
+    },
+    {
+      "slug": "anis-hasnawati",
+      "id": "INT-INC-014",
+      "name": "Anis Hasnawati",
+      "position": "Recruiter Specialist",
+      "category": "tech",
+      "badges": [
+        "Incomplete Intern"
+      ],
+      "rating": 2,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/anis-hasnawati/avatar.webp",
+      "wa": "https://wa.me/6282143700131",
+      "linkedin": "https://www.linkedin.com/in/anis-hasnawati",
+      "instagram": "http://instagram.com/anishasna_",
+      "summary": "Peserta tidak menyelesaikan program magang hingga selesai."
+    },
+    {
+      "slug": "adelia-wahyu-suryandari",
+      "id": "INT-INC-015",
+      "name": "Adelia Wahyu Suryandari",
+      "position": "Client Manager",
+      "category": "business",
+      "badges": [
+        "Incomplete Intern"
+      ],
+      "rating": 2,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/adelia-wahyu-suryandari/adel.webp",
+      "wa": "https://wa.me/6281325012868",
+      "linkedin": "https://www.linkedin.com/in/adelia-wahyu-suryandari.html",
+      "instagram": "https://instagram.com/adeliawys",
+      "summary": "Peserta tidak menyelesaikan program magang hingga selesai."
+    },
+    {
+      "slug": "mayla-anita-fariska",
+      "id": "INT-INC-016",
+      "name": "Mayla Anita Fariska",
+      "position": "Client Manager",
+      "category": "business",
+      "badges": [
+        "Incomplete Intern"
+      ],
+      "rating": 2,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/mayla-anita-fariska/avatar.webp",
+      "wa": "https://wa.me/6285954365493",
+      "linkedin": "https://www.linkedin.com/in/maylaanitafariska",
+      "instagram": "http://instagram.com/maynfr",
+      "summary": "Peserta tidak menyelesaikan program magang hingga selesai."
+    },
+    {
+      "slug": "al-virizky-arjunitha-al-munawir",
+      "id": "INT-INC-017",
+      "name": "Al Virizky Arjunitha Al Munawir",
+      "position": "Client Manager",
+      "category": "business",
+      "badges": [
+        "Incomplete Intern"
+      ],
+      "rating": 2,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/al-virizky-arjunitha/avatar.webp",
+      "wa": "https://wa.me/6285702708164",
+      "linkedin": "",
+      "instagram": "instagram.com/alvrzkyam",
+      "summary": "Peserta tidak menyelesaikan program magang hingga selesai."
+    },
+    {
+      "slug": "elzahra-aufi-salsabila",
+      "id": "INT-INC-018",
+      "name": "Elzahra Aufi Salsabila",
+      "position": "HTML Writer",
+      "category": "tech",
+      "badges": [
+        "Incomplete Intern"
+      ],
+      "rating": 2,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/elzahra-aufi-salsabila/avatar.jpg",
+      "wa": "https://wa.me/628976227887",
+      "linkedin": "https://www.linkedin.com/in/elzahra-aufi-49a563222/",
+      "instagram": "",
+      "summary": "Peserta tidak menyelesaikan program magang hingga selesai."
+    },
+    {
+      "slug": "ariani-eka-putri",
+      "id": "INT-INC-019",
+      "name": "Ariani Eka Putri",
+      "position": "Admin Kelas",
+      "category": "business",
+      "badges": [
+        "Incomplete Intern"
+      ],
+      "rating": 2,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/ariani-eka-putrii/avatar.webp",
+      "wa": "https://wa.me/62895344393231",
+      "linkedin": "https://www.linkedin.com/in/aariiyy/",
+      "instagram": "https://www.instagram.com/arianii.e",
+      "summary": "Peserta tidak menyelesaikan program magang hingga selesai."
+    },
+    {
+      "slug": "audi-faradilla-rachman",
+      "id": "INT-INC-020",
+      "name": "Audi Faradilla Rachman",
+      "position": "HR Generalist",
+      "category": "hr",
+      "badges": [
+        "Incomplete Intern"
+      ],
+      "rating": 2,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/audi-faradilla-rachman/avatar.webp",
+      "wa": "https://wa.me/62895344393231",
+      "linkedin": "https://www.linkedin.com/in/audi-faradilla-rachman-6b4775217/",
+      "instagram": "https://www.instagram.com/audifaradilla",
+      "summary": "Mahasiswa D4 Administrasi Negara Universitas Negeri Surabaya yang memiliki minat di bidang administrasi dan kepegawaian. Selama berkuliah aktif dalam organisasi dan berkontribusi dalam penelitian dengan dosen sehingga ikut serta mempublikasikan artikel."
+    },
+    {
+      "slug": "hanifah-mutiara-puspa",
+      "id": "INT-INC-021",
+      "name": "Hanifah Mutiara Puspa",
+      "position": "AI Content/Copy Writer",
+      "category": "tech",
+      "badges": [
+        "Incomplete Intern"
+      ],
+      "rating": 2,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/hanifah-mutiara-puspa/avatar.webp",
+      "wa": "https://wa.me/6285191259268",
+      "linkedin": "https://www.linkedin.com/in/hanifahmutiara/",
+      "instagram": "https://www.instagram.com/olirsders",
+      "summary": "Peserta tidak menyelesaikan program magang hingga selesai."
+    },
+    {
+      "slug": "imroatun-nurul-jannah",
+      "id": "INT-INC-022",
+      "name": "Imroatun Nurul Jannah",
+      "position": "Recruiter Specialist",
+      "category": "tech",
+      "badges": [
+        "Incomplete Intern"
+      ],
+      "rating": 2,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/imroatun-nurul-jannah/avatar.webp",
+      "wa": "https://wa.me/6282131851856",
+      "linkedin": "https://www.linkedin.com/in/imroatun-nurul-a9946b306/",
+      "instagram": "https://www.instagram.com/imroatunnurul9",
+      "summary": "Peserta tidak menyelesaikan program magang hingga selesai."
+    },
+    {
+      "slug": "melta-meliano-putri",
+      "id": "INT-INC-023",
+      "name": "Melta Meliano Putri",
+      "position": "Content Creator",
+      "category": "creative",
+      "badges": [
+        "Incomplete Intern"
+      ],
+      "rating": 2,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/melta-meliano-putri/avatar.webp",
+      "wa": "https://wa.me/628953800439",
+      "linkedin": "https://www.linkedin.com/in/melta-meliano-putri/",
+      "instagram": "https://www.instagram.com/meltaamp",
+      "summary": "Peserta tidak menyelesaikan program magang hingga selesai."
+    },
+    {
+      "slug": "dinda-artya-hamidah",
+      "id": "INT-INC-024",
+      "name": "Dinda Artya Hamidah",
+      "position": "Social Media Analyst",
+      "category": "creative",
+      "badges": [
+        "Incomplete Intern"
+      ],
+      "rating": 2,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/dinda-artya-hamidah/avatar.webp",
+      "wa": "https://wa.me/6287838190516",
+      "linkedin": "https://www.linkedin.com/in/dindaartya/",
+      "instagram": "https://www.instagram.com/dindaartya_",
+      "summary": "Peserta tidak menyelesaikan program magang hingga selesai."
+    },
+    {
+      "slug": "firly-faturachmi-yatnikaputri",
+      "id": "INT-INC-025",
+      "name": "Firly Faturachmi Yatnikaputri",
+      "position": "Telemarketing",
+      "category": "business",
+      "badges": [
+        "Incomplete Intern"
+      ],
+      "rating": 2,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/firly-faturachmi/avatar.webp",
+      "wa": "https://wa.me/6285797853194",
+      "linkedin": "https://www.linkedin.com/in/firly-faturachmi-8646401b7/",
+      "instagram": "https://www.instagram.com/firlyfputri",
+      "summary": "I’m bachelor management graduate from Universitas Islam Indonesia. I have hands-on experience in sales promotion and sales pricing at Telkom Indonesia. Skilled in SAP ERP, teamwork, marketing, and data analysis. These areas of interest and expertise are supported by certifications in Data Analytics and SAP Overview."
+    },
+    {
+      "slug": "paulina-berliana-ananto",
+      "id": "INT-INC-026",
+      "name": "Paulina Berliana Ananto",
+      "position": "Admin Kelas",
+      "category": "business",
+      "badges": [
+        "Incomplete Intern"
+      ],
+      "rating": 2,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/paulina-berliana/avatar.webp",
+      "wa": "https://wa.me/6285797853194",
+      "linkedin": "https://www.linkedin.com/in/PaulinaBerlianaAnanto/",
+      "instagram": "https://www.instagram.com/paulinaberlianaa",
+      "summary": "Peserta tidak menyelesaikan program magang hingga selesai."
+    },
+    {
+      "slug": "estetika-nusantara-yutardo",
+      "id": "INT-INC-027",
+      "name": "Estetika Nusantara Yutardo",
+      "position": "HTML Writer",
+      "category": "tech",
+      "badges": [
+        "Incomplete Intern"
+      ],
+      "rating": 2,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/estetika-nusantara/avatar.webp",
+      "wa": "https://wa.me/6282329310878",
+      "linkedin": "https://www.linkedin.com/in/estetika-nusantara-yutardo-667223247/",
+      "instagram": "https://www.instagram.com/estetikaaa.19",
+      "summary": "Estetika is a highly motivated and hardworking undergraduate Information System student, with a passion for data science and creative design, especially in website design and development. She is currently an event organizer staff member at the Google Developer Student Club where she pursues her creative thinking skills and public speaking."
+    },
+    {
+      "slug": "evina-delavani",
+      "id": "INT-INC-028",
+      "name": "Evina Delavani",
+      "position": "People Development",
+      "category": "tech",
+      "badges": [
+        "Incomplete Intern"
+      ],
+      "rating": 2,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/evina-delavani/avatar.webp",
+      "wa": "https://wa.me/6285162625457",
+      "linkedin": "https://www.linkedin.com/in/evinadelavani/",
+      "instagram": "https://www.instagram.com/ghiyatsasyifa",
+      "summary": "A Certified Human Capital Officer (CHCO) with a Bachelor's degree in Human Resources Management from Universitas Islam Indonesia and a passion for fostering organizational growth through strategic talent acquisition and employee development. Recently contributed to diverse recruitment and people development initiatives, sourcing top talent and designing impactful training programs."
+    },
+    {
+      "slug": "ghiyatsa-syifa-kirana",
+      "id": "INT-INC-029",
+      "name": "Ghiyatsa Syifa Kirana",
+      "position": "Admin Kelas",
+      "category": "business",
+      "badges": [
+        "Incomplete Intern"
+      ],
+      "rating": 2,
+      "photo": "https://cdn.jsdelivr.net/gh/dialogika/intern@main/assets/img/portofolio/ghiyatsa-syifa/avatar.webp",
+      "wa": "https://wa.me/6282153917890",
+      "linkedin": "https://www.linkedin.com/in/ghiyatsasyifa/",
+      "instagram": "https://www.instagram.com/ghiyatsasyifa",
+      "summary": "Undergraduate communication science student specializing in public relations, skilled in external links, strategic communications, and media relations. Proven track record in building cooperative relationships. Proficient in public affairs, conflict resolution, and decisionmaking processes. Adept at empowering communities through targeted programs."
     }
   ]
 }

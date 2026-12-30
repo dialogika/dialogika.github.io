@@ -40,9 +40,15 @@
   <style>
     .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
     [hidden] { display: none !important; }
+    .recruitment-blend-section {
+      background:
+        radial-gradient(circle at 12% 8%, rgba(28, 121, 199, 0.12), transparent 36%),
+        radial-gradient(circle at 88% 12%, rgba(99, 102, 241, 0.1), transparent 34%),
+        #f4f7fb;
+    }
   </style>
 </head>
-<body class="bg-surface-container-low text-on-surface font-body antialiased">
+<body class="bg-[#f4f7fb] text-on-surface font-body antialiased">
   <div class="min-h-screen flex flex-col">
 
     <!-- Exact dialogika.co Topbar + Header -->
@@ -84,18 +90,16 @@
       </section>
 
       <!-- Live Recruitment Form Embed (tim.dialogika.co/form/recruitment?track=internship) -->
-      <section class="py-8 lg:py-12">
-        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div class="bg-white rounded-2xl border border-outline-variant shadow-sm overflow-hidden">
-            <iframe
-              id="recruitment-iframe"
-              title="Formulir Pendaftaran Internship Dialogika"
-              src="https://tim.dialogika.co/form/recruitment?track=internship"
-              class="w-full min-h-[1200px] lg:min-h-[1150px] border-0 block"
-              loading="eager"
-              allow="clipboard-write"
-            ></iframe>
-          </div>
+      <section class="recruitment-blend-section py-6 lg:py-10">
+        <div class="max-w-5xl mx-auto px-2 sm:px-4 lg:px-6">
+          <iframe
+            id="recruitment-iframe"
+            title="Formulir Pendaftaran Internship Dialogika"
+            src="https://tim.dialogika.co/form/recruitment?track=internship"
+            class="w-full min-h-[1200px] lg:min-h-[1150px] border-0 block bg-transparent"
+            loading="eager"
+            allow="clipboard-write"
+          ></iframe>
           <p class="mt-4 text-center text-xs text-on-surface-variant">
             Jika formulir tidak tampil dengan baik di perangkatmu, silakan buka langsung melalui
             <a id="fallback-form-link" href="https://tim.dialogika.co/form/recruitment?track=internship" target="_blank" rel="noopener noreferrer" class="text-secondary font-semibold underline hover:text-primary">
