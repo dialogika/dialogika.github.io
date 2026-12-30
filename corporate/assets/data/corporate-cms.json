@@ -1,0 +1,232 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-30T15:40:00.000Z",
+  "hero": {
+    "badge": "KELAS KHUSUS KARYAWAN PERUSAHAAN",
+    "title_prefix": "Upscale Produktivitas dengan",
+    "title_accent": "Softskill Karyawan.",
+    "subtitle": "Tingkatkan kemampuan komunikasi, kepemimpinan, presentasi, dan kolaborasi tim perusahaan Anda melalui In House Training berbasis praktik bersama mentor praktisi Dialogika.",
+    "primary_cta_label": "Jadwalkan Konsultasi",
+    "secondary_cta_label": "Lihat Materi Training",
+    "hero_image": "../assets/img/homepage/program-corporate.webp",
+    "highlights": [
+      "Fokus Praktik & Implementasi",
+      "Materi Bisa Disesuaikan",
+      "Online & Offline"
+    ]
+  },
+  "about": {
+    "kicker": "About Us",
+    "title": "Unleash Your Employee Full Potential",
+    "description": "Dialogika adalah rumah perubahan bagi Anda dan karyawan yang ingin meningkatkan pola pikir, memperluas jejaring, serta menguasai komunikasi profesional. Kami menghadirkan pelatihan, workshop, dan in house training yang berdampak langsung pada kinerja tim.",
+    "cta_label": "Ajukan Proposal Training"
+  },
+  "programs": [
+    {
+      "id": "leadership-communication",
+      "slug": "leadership-communication",
+      "category": "leadership",
+      "category_label": "Leadership & Tim",
+      "badge": "Populer",
+      "title": "Leadership Communication",
+      "short_desc": "Menguasai gaya komunikasi yang diperlukan untuk memimpin tim secara efektif, memotivasi, dan menyampaikan visi.",
+      "detail_url": "high-impact-presentation.html?slug=leadership-communication",
+      "hero_image": "../assets/img/homepage/program-corporate.webp",
+      "inhouse_price": "Rp 8.579K",
+      "inhouse_original": "Rp 16.000K",
+      "inhouse_pax": "7 Person",
+      "inhouse_duration": "6 Hours",
+      "seminar_price": "Rp 2.579K",
+      "seminar_original": "Rp 5.000K",
+      "seminar_pax": "20 Person",
+      "seminar_duration": "2 Hours",
+      "is_active": true,
+      "sort_order": 1
+    },
+    {
+      "id": "team-communication",
+      "slug": "team-communication",
+      "category": "leadership",
+      "category_label": "Leadership & Tim",
+      "badge": "",
+      "title": "Team Communication & Collaboration",
+      "short_desc": "Meningkatkan koordinasi dan sinergi antar anggota tim melalui alur komunikasi harian yang efisien.",
+      "detail_url": "high-impact-presentation.html?slug=team-communication",
+      "hero_image": "../assets/img/homepage/program-first-class.webp",
+      "inhouse_price": "Rp 8.579K",
+      "inhouse_original": "Rp 16.000K",
+      "inhouse_pax": "7 Person",
+      "inhouse_duration": "6 Hours",
+      "seminar_price": "Rp 2.579K",
+      "seminar_original": "Rp 5.000K",
+      "seminar_pax": "20 Person",
+      "seminar_duration": "2 Hours",
+      "is_active": true,
+      "sort_order": 2
+    },
+    {
+      "id": "crisis-communication",
+      "slug": "crisis-communication",
+      "category": "leadership",
+      "category_label": "Leadership & Tim",
+      "badge": "",
+      "title": "Crisis Communication",
+      "short_desc": "Mempersiapkan tim untuk merespons cepat dan menyampaikan informasi yang kredibel selama situasi kritis.",
+      "detail_url": "high-impact-presentation.html?slug=crisis-communication",
+      "hero_image": "../assets/img/homepage/program-corporate.webp",
+      "inhouse_price": "Rp 8.579K",
+      "inhouse_original": "Rp 16.000K",
+      "inhouse_pax": "7 Person",
+      "inhouse_duration": "6 Hours",
+      "seminar_price": "Rp 2.579K",
+      "seminar_original": "Rp 5.000K",
+      "seminar_pax": "20 Person",
+      "seminar_duration": "2 Hours",
+      "is_active": true,
+      "sort_order": 3
+    },
+    {
+      "id": "sales-pitch-persuasion",
+      "slug": "sales-pitch-persuasion",
+      "category": "sales",
+      "category_label": "Sales & Layanan",
+      "badge": "Best Request",
+      "title": "Sales Pitch & Persuasion",
+      "short_desc": "Menyusun narasi penawaran yang meyakinkan, menggali kebutuhan klien, dan menutup kesepakatan bisnis lebih cepat.",
+      "detail_url": "high-impact-presentation.html?slug=sales-pitch-persuasion",
+      "hero_image": "../assets/img/homepage/program-first-private.webp",
+      "inhouse_price": "Rp 8.579K",
+      "inhouse_original": "Rp 16.000K",
+      "inhouse_pax": "7 Person",
+      "inhouse_duration": "6 Hours",
+      "seminar_price": "Rp 2.579K",
+      "seminar_original": "Rp 5.000K",
+      "seminar_pax": "20 Person",
+      "seminar_duration": "2 Hours",
+      "is_active": true,
+      "sort_order": 4
+    },
+    {
+      "id": "handling-complain-hospitality",
+      "slug": "handling-complain-hospitality",
+      "category": "sales",
+      "category_label": "Sales & Layanan",
+      "badge": "",
+      "title": "Handling Complain & Hospitality",
+      "short_desc": "Melatih tim frontliner meredakan keluhan pelanggan dengan empati, ketenangan, dan solusi yang menjaga reputasi brand.",
+      "detail_url": "high-impact-presentation.html?slug=handling-complain-hospitality",
+      "hero_image": "../assets/img/homepage/program-basic-class.webp",
+      "inhouse_price": "Rp 8.579K",
+      "inhouse_original": "Rp 16.000K",
+      "inhouse_pax": "7 Person",
+      "inhouse_duration": "6 Hours",
+      "seminar_price": "Rp 2.579K",
+      "seminar_original": "Rp 5.000K",
+      "seminar_pax": "20 Person",
+      "seminar_duration": "2 Hours",
+      "is_active": true,
+      "sort_order": 5
+    },
+    {
+      "id": "high-impact-presentation",
+      "slug": "high-impact-presentation",
+      "category": "speaking",
+      "category_label": "Presentasi & Media",
+      "badge": "Featured",
+      "title": "High Impact Presentation & Host Live",
+      "short_desc": "Membekali tim dengan teknik storytelling, olah vokal, dan penguasaan panggung untuk presentasi eksekutif maupun live commerce.",
+      "detail_url": "high-impact-presentation.html",
+      "hero_image": "../assets/img/program/presentation/presentation.webp",
+      "inhouse_price": "Rp 8.579K",
+      "inhouse_original": "Rp 16.000K",
+      "inhouse_pax": "7 Person",
+      "inhouse_duration": "6 Hours",
+      "seminar_price": "Rp 2.579K",
+      "seminar_original": "Rp 5.000K",
+      "seminar_pax": "20 Person",
+      "seminar_duration": "2 Hours",
+      "is_active": true,
+      "sort_order": 6
+    }
+  ],
+  "trainers": [
+    {
+      "id": "pitta-sekar",
+      "name": "Pitta Sekar",
+      "role": "Mentor Bintaro",
+      "bio": "Berpengalaman lebih dari 15 tahun di dunia public relation dan MC profesional.",
+      "photo_url": "../assets/img/mentor/pitta.jpg",
+      "sort_order": 1
+    },
+    {
+      "id": "fanny-carolina",
+      "name": "Fanny Carolina",
+      "role": "Mentor Yogyakarta",
+      "bio": "15+ tahun berkecimpung di dunia MC profesional berskala nasional dan corporate coaching.",
+      "photo_url": "../assets/img/mentor/fanny.jpg",
+      "sort_order": 2
+    },
+    {
+      "id": "husnul-fatiya",
+      "name": "Husnul Fatiya",
+      "role": "Mentor Online",
+      "bio": "Salah satu mentor online terbaik di Dialogika untuk pelatihan komunikasi digital dan presentasi.",
+      "photo_url": "../assets/img/mentor/tiya.jpg",
+      "sort_order": 3
+    }
+  ],
+  "testimonials": [
+    {
+      "id": "setyana-vidita",
+      "name": "Setyana Vidita",
+      "role": "Alumni Program Profesional",
+      "initials": "SV",
+      "quote": "Pembelajarannya fleksibel. Di kelas privat kami bisa menyesuaikan materi sesuai kebutuhan profesional tim dan mentor membimbing dengan tepat.",
+      "sort_order": 1
+    },
+    {
+      "id": "kaori-azzahra",
+      "name": "Kaori Azzahra",
+      "role": "Alumni Kelas Public Speaking",
+      "initials": "KA",
+      "quote": "Pelatihan public speaking ini mengubah cara saya berkomunikasi. Dulu gugup di depan banyak orang, sekarang jauh lebih percaya diri menyampaikan ide.",
+      "sort_order": 2
+    },
+    {
+      "id": "miftahul-jannah",
+      "name": "Miftahul Jannah, S.Pd",
+      "role": "Alumni Kelas Reguler",
+      "initials": "MJ",
+      "quote": "Materinya sangat terstruktur dan langsung praktik di setiap sesi. Sangat membantu dalam meningkatkan performa presentasi di tempat kerja.",
+      "sort_order": 3
+    }
+  ],
+  "cta": {
+    "kicker": "Free Consultation",
+    "title": "Masih bingung menentukan training yang cocok untuk perusahaan Anda?",
+    "description": "Diskusikan kebutuhan tim Anda bersama Admin Dialogika untuk mendapatkan rekomendasi silabus dan penawaran terbaik.",
+    "button_label": "Whatsapp Admin",
+    "wa_number": "6285780007799",
+    "wa_text": "Halo Admin Dialogika, saya ingin konsultasi program Corporate In House Training untuk perusahaan kami."
+  },
+  "faqs": [
+    {
+      "id": "faq-1",
+      "question": "Apa kami perlu mengambil pelatihan dasar terlebih dahulu?",
+      "answer": "Tidak perlu. Materi pelatihan akan disesuaikan dengan level kemampuan komunikasi peserta serta target bisnis perusahaan Anda.",
+      "sort_order": 1
+    },
+    {
+      "id": "faq-2",
+      "question": "Bagaimana kami tahu ada peningkatan pada karyawan kami?",
+      "answer": "Setiap program dilengkapi sesi praktik terukur, feedback langsung dari trainer, serta evaluasi perkembangan sebelum dan sesudah pelatihan.",
+      "sort_order": 2
+    },
+    {
+      "id": "faq-3",
+      "question": "Apakah akomodasi trainer ditanggung oleh perusahaan?",
+      "answer": "Untuk pelatihan tatap muka di luar Yogyakarta, detail transportasi dan akomodasi akan dirinci secara transparan dalam penawaran resmi.",
+      "sort_order": 3
+    }
+  ]
+}

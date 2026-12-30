@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kelas Karyawan Perusahaan | Public Speaking Dialogika Corporate</title>
+  <meta name="description" content="In House Training, Workshop, dan Seminar Public Speaking khusus karyawan perusahaan bersama mentor praktisi Dialogika.">
+  <link rel="icon" href="../assets/img/favicon.webp">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'primary': '#0b2b6a',
+            'on-primary': '#FFFFFF',
+            'primary-container': '#EEF0FF',
+            'on-primary-container': '#001848',
+            'secondary': '#0057CF',
+            'on-secondary': '#FFFFFF',
+            'secondary-container': '#DAE2FF',
+            'on-secondary-container': '#001946',
+            'accent': '#f9c72e',
+            'on-accent': '#151e2f',
+            'accent-hover': '#f7b12c',
+            'surface': '#FFFFFF',
+            'on-surface': '#151e2f',
+            'surface-container-low': '#F4F7FC',
+            'surface-container': '#EEF4FF',
+            'surface-container-high': '#E1E2EE',
+            'on-surface-variant': '#444650',
+            'outline': '#757781',
+            'outline-variant': '#E1E2EE',
+            'navy-deep': '#000E32',
+            'on-navy-deep': '#FFFFFF',
+            'royal-blue': '#0163ea',
+            'on-royal-blue': '#FFFFFF'
+          },
+          borderRadius: {
+            'sm': '8px',
+            'DEFAULT': '12px',
+            'md': '16px',
+            'lg': '24px',
+            'full': '9999px'
+          },
+          spacing: {
+            'gutter-xs': '4px',
+            'gutter-sm': '8px',
+            'gutter-md': '16px',
+            'gutter-lg': '24px',
+            'gutter-xl': '32px',
+            'section-sm': '48px',
+            'section-md': '64px',
+            'section-lg': '80px'
+          },
+          fontFamily: {
+            'display': ['"Poppins"', 'sans-serif'],
+            'headline': ['"Poppins"', 'sans-serif'],
+            'title': ['"Poppins"', 'sans-serif'],
+            'body': ['"Open Sans"', 'sans-serif'],
+            'label': ['"Open Sans"', 'sans-serif']
+          },
+          fontSize: {
+            'display-lg': ['48px', { lineHeight: '58px', letterSpacing: '-0.5px', fontWeight: '700' }],
+            'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+            'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+            'headline-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '-0.15px', fontWeight: '700' }],
+            'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+            'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+            'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+            'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+            'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+            'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+            'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }]
+          }
+        }
+      }
+    };
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,500;0,600;0,700;1,600;1,700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    @keyframes corp-marquee { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+    .corp-marquee-track { display: flex; width: max-content; animation: corp-marquee 18s linear infinite; }
+    .corp-marquee-wrap:hover .corp-marquee-track { animation-play-state: paused; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top Utility Bar -->
+    <div class="bg-surface border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl py-2 flex flex-wrap items-center justify-between gap-gutter-sm">
+        <div class="flex flex-wrap items-center gap-gutter-lg text-label-sm text-on-surface-variant">
+          <a href="mailto:admin@dialogika.co" class="inline-flex items-center gap-1.5 hover:text-primary transition-colors">
+            <span class="material-symbols-outlined text-title-md text-secondary" aria-hidden="true">mail</span>
+            <span>admin@dialogika.co</span>
+          </a>
+          <a href="https://wa.me/6285162992597" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 hover:text-primary transition-colors">
+            <span class="material-symbols-outlined text-title-md text-secondary" aria-hidden="true">smartphone</span>
+            <span class="tabular-nums">+62 851 6299 2597</span>
+          </a>
+        </div>
+        <div class="hidden sm:flex items-center gap-gutter-md text-on-surface-variant">
+          <a href="https://instagram.com/dialogika.co" target="_blank" rel="noopener noreferrer" aria-label="Instagram Dialogika" class="hover:text-primary transition-colors">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">photo_camera</span>
+          </a>
+          <a href="https://linkedin.com/company/dialogika" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Dialogika" class="hover:text-primary transition-colors">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">work</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sticky Main Header -->
+    <header class="sticky top-0 z-40 bg-surface border-b border-outline-variant shadow-sm">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl h-20 flex items-center justify-between gap-gutter-lg">
+        <a href="../index.html" class="flex items-center gap-gutter-sm shrink-0">
+          <img src="../assets/img/logo.webp" alt="Dialogika Logo" class="h-7 sm:h-9 w-auto object-contain">
+        </a>
+
+        <nav aria-label="Navigasi Utama" class="hidden lg:flex items-center gap-gutter-xl font-headline text-label-lg text-on-surface">
+          <a href="../index.html" class="hover:text-secondary transition-colors">Home</a>
+          <a href="#services" class="hover:text-secondary transition-colors">Materi Training</a>
+          <a href="../mentor/" class="hover:text-secondary transition-colors">Mentor</a>
+          <a href="./" class="text-secondary font-semibold border-b-2 border-secondary pb-1">Corporate</a>
+          <a href="#faq" class="hover:text-secondary transition-colors">FAQ</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <a href="#konsultasi" class="inline-flex items-center justify-center gap-gutter-sm px-3.5 sm:px-gutter-lg py-2 sm:py-2.5 rounded-full bg-gradient-to-b from-royal-blue to-primary text-on-primary font-headline text-label-lg shadow-md hover:from-primary hover:to-royal-blue transition-transform hover:-translate-y-0.5 shrink-0 whitespace-nowrap">
+            <span>Konsultasi Gratis</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- Hero Section -->
+      <section id="hero" class="bg-gradient-to-br from-navy-deep via-primary to-royal-blue text-on-primary py-section-sm lg:py-section-lg">
+        <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+            <div class="flex items-center">
+              <span role="status" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-surface-container text-on-primary-container font-label text-label-sm">
+                <span class="material-symbols-outlined text-title-md text-secondary" aria-hidden="true">corporate_fare</span>
+                <span id="corp-hero-badge">KELAS KHUSUS KARYAWAN PERUSAHAAN</span>
+              </span>
+            </div>
+
+            <h1 id="corp-hero-title" class="font-display text-display-lg-mobile lg:text-display-lg text-on-primary text-balance">
+              Upscale Produktivitas dengan <span class="text-accent italic">Softskill Karyawan.</span>
+            </h1>
+
+            <p id="corp-hero-subtitle" class="font-body text-body-lg text-primary-container max-w-prose text-pretty">
+              Tingkatkan kemampuan komunikasi, kepemimpinan, presentasi, dan kolaborasi tim perusahaan Anda melalui In House Training berbasis praktik bersama mentor praktisi Dialogika.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+              <a href="#konsultasi" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded-full bg-accent text-on-accent font-headline text-label-lg shadow-md hover:bg-accent-hover transition-transform hover:-translate-y-0.5">
+                <span>Jadwalkan Konsultasi</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+
+              <a href="#services" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded-full bg-surface text-primary font-headline text-label-lg shadow-sm hover:bg-surface-container-low transition-colors">
+                <span class="material-symbols-outlined text-title-md text-secondary" aria-hidden="true">menu_book</span>
+                <span>Lihat Materi Training</span>
+              </a>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-gutter-lg pt-gutter-sm text-label-sm text-primary-container">
+              <div class="inline-flex items-center gap-1.5">
+                <span class="material-symbols-outlined text-title-md text-accent" aria-hidden="true">check_circle</span>
+                <span>Fokus Praktik &amp; Implementasi</span>
+              </div>
+              <div class="inline-flex items-center gap-1.5">
+                <span class="material-symbols-outlined text-title-md text-accent" aria-hidden="true">check_circle</span>
+                <span>Materi Bisa Disesuaikan</span>
+              </div>
+              <div class="inline-flex items-center gap-1.5">
+                <span class="material-symbols-outlined text-title-md text-accent" aria-hidden="true">check_circle</span>
+                <span>Online &amp; Offline</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 relative">
+            <div class="bg-surface rounded-lg p-3 shadow-xl">
+              <div class="relative rounded-md overflow-hidden aspect-[16/10]">
+                <img id="corp-hero-img" src="../assets/img/homepage/program-corporate.webp" alt="Suasana Pelatihan In House Training Dialogika Corporate" class="w-full h-full object-cover">
+              </div>
+              <div class="grid grid-cols-3 gap-2 pt-3 text-center">
+                <div class="bg-surface-container-low rounded-sm py-2.5 px-2">
+                  <p class="font-headline text-title-lg text-primary tabular-nums">100%</p>
+                  <p class="font-label text-label-sm text-on-surface-variant">Fokus Praktik</p>
+                </div>
+                <div class="bg-surface-container-low rounded-sm py-2.5 px-2">
+                  <p class="font-headline text-title-lg text-primary tabular-nums">Custom</p>
+                  <p class="font-label text-label-sm text-on-surface-variant">Silabus Tim</p>
+                </div>
+                <div class="bg-surface-container-low rounded-sm py-2.5 px-2">
+                  <p class="font-headline text-title-lg text-primary tabular-nums">4.9/5</p>
+                  <p class="font-label text-label-sm text-on-surface-variant">Rating Klien</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Shared Partner Strip (Synced with Homepage S3-partners) -->
+      <section aria-label="Mitra Resmi Dialogika" class="bg-surface border-b border-outline-variant py-6">
+        <div class="max-w-7xl mx-auto px-0 lg:px-gutter-xl flex flex-col items-center gap-4">
+          <p class="px-4 font-label text-label-sm text-on-surface-variant uppercase tracking-wider text-center">
+            Dipercaya Oleh Kampus, Media &amp; Perusahaan Terkemuka
+          </p>
+          <div class="w-full relative overflow-hidden corp-marquee-wrap py-1">
+            <div class="pointer-events-none absolute inset-y-0 left-0 w-10 bg-gradient-to-r from-surface to-transparent z-10"></div>
+            <div class="pointer-events-none absolute inset-y-0 right-0 w-10 bg-gradient-to-l from-surface to-transparent z-10"></div>
+            <div id="corp-partner-track" class="corp-marquee-track items-center">
+              <div class="flex items-center gap-4 lg:gap-5 shrink-0 pr-4 lg:pr-5">
+                <span class="inline-flex items-center px-5 py-2.5 rounded-full bg-white border border-outline-variant shadow-sm shrink-0"><img src="../assets/img/corporate/ugm.png" alt="Universitas Gadjah Mada" class="h-7 w-auto object-contain" loading="lazy"></span>
+                <span class="inline-flex items-center px-5 py-2.5 rounded-full bg-white border border-outline-variant shadow-sm shrink-0"><img src="../assets/img/corporate/ui.png" alt="Universitas Indonesia" class="h-7 w-auto object-contain" loading="lazy"></span>
+                <span class="inline-flex items-center px-5 py-2.5 rounded-full bg-white border border-outline-variant shadow-sm shrink-0"><img src="../assets/img/corporate/PertaminaDrilling.png" alt="Pertamina Drilling" class="h-7 w-auto object-contain" loading="lazy"></span>
+                <span class="inline-flex items-center px-5 py-2.5 rounded-full bg-white border border-outline-variant shadow-sm shrink-0"><img src="../assets/img/corporate/uad.png" alt="Universitas Ahmad Dahlan" class="h-7 w-auto object-contain" loading="lazy"></span>
+                <span class="inline-flex items-center px-5 py-2.5 rounded-full bg-white border border-outline-variant shadow-sm shrink-0"><img src="../assets/img/corporate/amikom.png" alt="Amikom Yogyakarta" class="h-7 w-auto object-contain" loading="lazy"></span>
+                <span class="inline-flex items-center px-5 py-2.5 rounded-full bg-white border border-outline-variant shadow-sm shrink-0"><img src="../assets/img/corporate/mnc.webp" alt="MNCTV" class="h-7 w-auto object-contain" loading="lazy"></span>
+                <span class="inline-flex items-center px-5 py-2.5 rounded-full bg-white border border-outline-variant shadow-sm shrink-0"><img src="../assets/img/corporate/avo.webp" alt="AVO Innovation" class="h-7 w-auto object-contain" loading="lazy"></span>
+              </div>
+              <div class="flex items-center gap-4 lg:gap-5 shrink-0 pr-4 lg:pr-5" aria-hidden="true">
+                <span class="inline-flex items-center px-5 py-2.5 rounded-full bg-white border border-outline-variant shadow-sm shrink-0"><img src="../assets/img/corporate/ugm.png" alt="" class="h-7 w-auto object-contain" loading="lazy"></span>
+                <span class="inline-flex items-center px-5 py-2.5 rounded-full bg-white border border-outline-variant shadow-sm shrink-0"><img src="../assets/img/corporate/ui.png" alt="" class="h-7 w-auto object-contain" loading="lazy"></span>
+                <span class="inline-flex items-center px-5 py-2.5 rounded-full bg-white border border-outline-variant shadow-sm shrink-0"><img src="../assets/img/corporate/PertaminaDrilling.png" alt="" class="h-7 w-auto object-contain" loading="lazy"></span>
+                <span class="inline-flex items-center px-5 py-2.5 rounded-full bg-white border border-outline-variant shadow-sm shrink-0"><img src="../assets/img/corporate/uad.png" alt="" class="h-7 w-auto object-contain" loading="lazy"></span>
+                <span class="inline-flex items-center px-5 py-2.5 rounded-full bg-white border border-outline-variant shadow-sm shrink-0"><img src="../assets/img/corporate/amikom.png" alt="" class="h-7 w-auto object-contain" loading="lazy"></span>
+                <span class="inline-flex items-center px-5 py-2.5 rounded-full bg-white border border-outline-variant shadow-sm shrink-0"><img src="../assets/img/corporate/mnc.webp" alt="" class="h-7 w-auto object-contain" loading="lazy"></span>
+                <span class="inline-flex items-center px-5 py-2.5 rounded-full bg-white border border-outline-variant shadow-sm shrink-0"><img src="../assets/img/corporate/avo.webp" alt="" class="h-7 w-auto object-contain" loading="lazy"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Us & 4 Value Pillars -->
+      <section id="about" class="bg-surface py-section-md">
+        <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+            <span class="font-label text-label-sm text-secondary uppercase tracking-wider">About Us</span>
+            <h2 id="corp-about-title" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-primary text-balance">
+              Unleash Your Employee Full Potential
+            </h2>
+            <p id="corp-about-desc" class="font-body text-body-lg text-on-surface-variant text-pretty">
+              Dialogika adalah rumah perubahan bagi Anda dan karyawan yang ingin meningkatkan pola pikir, memperluas jejaring, serta menguasai komunikasi profesional. Kami menghadirkan pelatihan, workshop, dan in house training yang berdampak langsung pada kinerja tim.
+            </p>
+            <div class="pt-gutter-sm">
+              <a href="#konsultasi" class="inline-flex items-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-gradient-to-b from-royal-blue to-primary text-on-primary font-headline text-label-lg shadow-sm hover:from-primary hover:to-royal-blue transition-transform hover:-translate-y-0.5">
+                <span>Ajukan Proposal Training</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-gutter-lg">
+            <article class="bg-surface-container-low rounded-md border border-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+              <div class="w-11 h-11 rounded-full bg-primary-container flex items-center justify-center text-primary">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">record_voice_over</span>
+              </div>
+              <h3 class="font-headline text-title-lg text-on-surface">Focus on Practice</h3>
+              <p class="font-body text-body-md text-on-surface-variant">In House di Dialogika berfokus pada praktik dan implementasi langsung setelah pemaparan materi.</p>
+            </article>
+
+            <article class="bg-surface-container-low rounded-md border border-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+              <div class="w-11 h-11 rounded-full bg-primary-container flex items-center justify-center text-primary">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">tune</span>
+              </div>
+              <h3 class="font-headline text-title-lg text-on-surface">Customize Material</h3>
+              <p class="font-body text-body-md text-on-surface-variant">Dialogika memiliki silabus baku yang fleksibel dan dapat disesuaikan penuh dengan kebutuhan divisi Anda.</p>
+            </article>
+
+            <article class="bg-surface-container-low rounded-md border border-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+              <div class="w-11 h-11 rounded-full bg-primary-container flex items-center justify-center text-primary">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">support_agent</span>
+              </div>
+              <h3 class="font-headline text-title-lg text-on-surface">Free Consultation</h3>
+              <p class="font-body text-body-md text-on-surface-variant">Setelah pelatihan selesai, peserta bebas berkonsultasi dengan tim mentor bila menemukan kendala di lapangan.</p>
+            </article>
+
+            <article class="bg-surface-container-low rounded-md border border-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+              <div class="w-11 h-11 rounded-full bg-primary-container flex items-center justify-center text-primary">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">devices</span>
+              </div>
+              <h3 class="font-headline text-title-lg text-on-surface">Online &amp; Offline</h3>
+              <p class="font-body text-body-md text-on-surface-variant">Pelatihan dapat diselenggarakan secara tatap muka di lokasi perusahaan maupun online interaktif sesuai permintaan.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- In House Training Modules -->
+      <section id="services" class="bg-surface-container-low py-section-md border-y border-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl flex flex-col gap-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-xs max-w-2xl">
+              <span class="font-label text-label-sm text-secondary uppercase tracking-wider">In House Training</span>
+              <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-primary">Material and Practice</h2>
+              <p class="font-body text-body-md text-on-surface-variant">Pilihan modul pelatihan umum dan spesifik yang paling sering diminta oleh mitra korporasi dan instansi. Klik modul untuk melihat silabus &amp; paket investasi.</p>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-gutter-sm" role="tablist" aria-label="Filter Materi Corporate">
+              <button type="button" data-filter="all" class="corp-tab px-4 py-2 rounded-full bg-primary text-on-primary font-headline text-label-lg transition-colors">Semua</button>
+              <button type="button" data-filter="leadership" class="corp-tab px-4 py-2 rounded-full bg-surface text-on-surface-variant border border-outline-variant font-headline text-label-lg hover:border-secondary transition-colors">Leadership &amp; Tim</button>
+              <button type="button" data-filter="sales" class="corp-tab px-4 py-2 rounded-full bg-surface text-on-surface-variant border border-outline-variant font-headline text-label-lg hover:border-secondary transition-colors">Sales &amp; Layanan</button>
+              <button type="button" data-filter="speaking" class="corp-tab px-4 py-2 rounded-full bg-surface text-on-surface-variant border border-outline-variant font-headline text-label-lg hover:border-secondary transition-colors">Presentasi &amp; Media</button>
+            </div>
+          </div>
+
+          <div id="corp-modules-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+            <article data-category="leadership" class="corp-card bg-surface rounded-md border border-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md shadow-sm hover:shadow-md transition-shadow">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span class="font-label text-label-sm text-secondary">Leadership &amp; Tim</span>
+                  <span class="px-3 py-1 rounded-full bg-accent text-on-accent font-label text-label-sm">Populer</span>
+                </div>
+                <h3 class="font-headline text-title-lg text-on-surface">Leadership Communication</h3>
+                <p class="font-body text-body-md text-on-surface-variant">Menguasai gaya komunikasi yang diperlukan untuk memimpin tim secara efektif, memotivasi, dan menyampaikan visi.</p>
+              </div>
+              <footer>
+                <a href="high-impact-presentation.html?slug=leadership-communication" class="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full bg-gradient-to-b from-royal-blue to-primary text-on-primary font-headline text-label-lg shadow-sm hover:from-primary hover:to-royal-blue transition-transform hover:-translate-y-0.5">
+                  <span>Lihat Detail</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </article>
+
+            <article data-category="leadership" class="corp-card bg-surface rounded-md border border-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md shadow-sm hover:shadow-md transition-shadow">
+              <div class="flex flex-col gap-gutter-sm">
+                <span class="font-label text-label-sm text-secondary">Leadership &amp; Tim</span>
+                <h3 class="font-headline text-title-lg text-on-surface">Team Communication &amp; Collaboration</h3>
+                <p class="font-body text-body-md text-on-surface-variant">Meningkatkan koordinasi dan sinergi antar anggota tim melalui alur komunikasi harian yang efisien.</p>
+              </div>
+              <footer>
+                <a href="high-impact-presentation.html?slug=team-communication" class="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full bg-gradient-to-b from-royal-blue to-primary text-on-primary font-headline text-label-lg shadow-sm hover:from-primary hover:to-royal-blue transition-transform hover:-translate-y-0.5">
+                  <span>Lihat Detail</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </article>
+
+            <article data-category="leadership" class="corp-card bg-surface rounded-md border border-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md shadow-sm hover:shadow-md transition-shadow">
+              <div class="flex flex-col gap-gutter-sm">
+                <span class="font-label text-label-sm text-secondary">Leadership &amp; Tim</span>
+                <h3 class="font-headline text-title-lg text-on-surface">Crisis Communication</h3>
+                <p class="font-body text-body-md text-on-surface-variant">Mempersiapkan tim untuk merespons cepat dan menyampaikan informasi yang kredibel selama situasi kritis.</p>
+              </div>
+              <footer>
+                <a href="high-impact-presentation.html?slug=crisis-communication" class="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full bg-gradient-to-b from-royal-blue to-primary text-on-primary font-headline text-label-lg shadow-sm hover:from-primary hover:to-royal-blue transition-transform hover:-translate-y-0.5">
+                  <span>Lihat Detail</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </article>
+
+            <article data-category="sales" class="corp-card bg-surface rounded-md border border-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md shadow-sm hover:shadow-md transition-shadow">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span class="font-label text-label-sm text-secondary">Sales &amp; Layanan</span>
+                  <span class="px-3 py-1 rounded-full bg-accent text-on-accent font-label text-label-sm">Best Request</span>
+                </div>
+                <h3 class="font-headline text-title-lg text-on-surface">Sales Pitch &amp; Persuasion</h3>
+                <p class="font-body text-body-md text-on-surface-variant">Menyusun narasi penawaran yang meyakinkan, menggali kebutuhan klien, dan menutup kesepakatan bisnis lebih cepat.</p>
+              </div>
+              <footer>
+                <a href="high-impact-presentation.html?slug=sales-pitch-persuasion" class="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full bg-gradient-to-b from-royal-blue to-primary text-on-primary font-headline text-label-lg shadow-sm hover:from-primary hover:to-royal-blue transition-transform hover:-translate-y-0.5">
+                  <span>Lihat Detail</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </article>
+
+            <article data-category="sales" class="corp-card bg-surface rounded-md border border-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md shadow-sm hover:shadow-md transition-shadow">
+              <div class="flex flex-col gap-gutter-sm">
+                <span class="font-label text-label-sm text-secondary">Sales &amp; Layanan</span>
+                <h3 class="font-headline text-title-lg text-on-surface">Handling Complain &amp; Hospitality</h3>
+                <p class="font-body text-body-md text-on-surface-variant">Melatih tim frontliner meredakan keluhan pelanggan dengan empati, ketenangan, dan solusi yang menjaga reputasi brand.</p>
+              </div>
+              <footer>
+                <a href="high-impact-presentation.html?slug=handling-complain-hospitality" class="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full bg-gradient-to-b from-royal-blue to-primary text-on-primary font-headline text-label-lg shadow-sm hover:from-primary hover:to-royal-blue transition-transform hover:-translate-y-0.5">
+                  <span>Lihat Detail</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </article>
+
+            <article data-category="speaking" class="corp-card bg-surface rounded-md border border-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md shadow-sm hover:shadow-md transition-shadow">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span class="font-label text-label-sm text-secondary">Presentasi &amp; Media</span>
+                  <span class="px-3 py-1 rounded-full bg-accent text-on-accent font-label text-label-sm">Featured</span>
+                </div>
+                <h3 class="font-headline text-title-lg text-on-surface">High Impact Presentation &amp; Host Live</h3>
+                <p class="font-body text-body-md text-on-surface-variant">Membekali tim dengan teknik storytelling, olah vokal, dan penguasaan panggung untuk presentasi eksekutif maupun live commerce.</p>
+              </div>
+              <footer>
+                <a href="high-impact-presentation.html" class="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full bg-gradient-to-b from-royal-blue to-primary text-on-primary font-headline text-label-lg shadow-sm hover:from-primary hover:to-royal-blue transition-transform hover:-translate-y-0.5">
+                  <span>Lihat Detail</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Why Choose Us + Formats -->
+      <section id="why-us" class="bg-surface py-section-md">
+        <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl flex flex-col gap-gutter-xl">
+          <div class="max-w-3xl flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-sm text-secondary uppercase tracking-wider">Why Choose Us?</span>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-primary">Format Pelatihan yang Fleksibel</h2>
+            <p class="font-body text-body-md text-on-surface-variant text-pretty">Sekitar 60% kendala kerja dipicu oleh kesalahpahaman komunikasi. Dialogika menyediakan tiga format pendampingan agar perusahaan Anda dapat berkolaborasi lebih optimal.</p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg">
+            <article class="bg-surface-container-low rounded-md border border-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+              <img src="../assets/img/home/in-house-after.webp" alt="In House Training" class="h-12 w-12 object-contain" loading="lazy">
+              <h3 class="font-headline text-title-lg text-on-surface">In House Training</h3>
+              <p class="font-body text-body-md text-on-surface-variant">Dialogika menyediakan beragam pelatihan intensif yang silabus dan studi kasusnya disesuaikan dengan tantangan tim Anda.</p>
+            </article>
+
+            <article class="bg-surface-container-low rounded-md border border-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+              <img src="../assets/img/home/explore-after.webp" alt="Seminar dan Webinar" class="h-12 w-12 object-contain" loading="lazy">
+              <h3 class="font-headline text-title-lg text-on-surface">Seminar / Webinar</h3>
+              <p class="font-body text-body-md text-on-surface-variant">Cocok untuk mengenalkan dan mengedukasi seluruh karyawan mengenai nilai-nilai perusahaan dan mindset komunikasi.</p>
+            </article>
+
+            <article class="bg-surface-container-low rounded-md border border-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+              <img src="../assets/img/home/customize-after.webp" alt="Consultation" class="h-12 w-12 object-contain" loading="lazy">
+              <h3 class="font-headline text-title-lg text-on-surface">Consultation</h3>
+              <p class="font-body text-body-md text-on-surface-variant">Membantu perusahaan memetakan serta mengatasi kendala komunikasi internal maupun eksternal yang sedang dihadapi.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Corporate Trainer -->
+      <section id="mentors" class="bg-surface-container-low py-section-md border-y border-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl flex flex-col gap-gutter-xl">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-secondary uppercase tracking-wider">Our Mentor</span>
+              <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-primary">Corporate Trainer</h2>
+            </div>
+            <a href="../mentor/" class="inline-flex items-center gap-1.5 font-headline text-label-lg text-secondary hover:text-primary transition-colors">
+              <span>Lihat Semua Mentor</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+
+          <div id="corp-trainers-grid" class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg">
+            <article class="bg-surface rounded-md border border-outline-variant overflow-hidden shadow-sm flex flex-col">
+              <img src="../assets/img/mentor/pitta.jpg" alt="Pitta Sekar" class="w-full h-64 object-cover object-top" loading="lazy">
+              <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-sm text-secondary">Mentor Bintaro</span>
+                <h3 class="font-headline text-title-lg text-on-surface">Pitta Sekar</h3>
+                <p class="font-body text-body-md text-on-surface-variant">Berpengalaman lebih dari 15 tahun di dunia public relation dan MC profesional.</p>
+              </div>
+            </article>
+
+            <article class="bg-surface rounded-md border border-outline-variant overflow-hidden shadow-sm flex flex-col">
+              <img src="../assets/img/mentor/fanny.jpg" alt="Fanny Carolina" class="w-full h-64 object-cover object-top" loading="lazy">
+              <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-sm text-secondary">Mentor Yogyakarta</span>
+                <h3 class="font-headline text-title-lg text-on-surface">Fanny Carolina</h3>
+                <p class="font-body text-body-md text-on-surface-variant">15+ tahun berkecimpung di dunia MC profesional berskala nasional dan corporate coaching.</p>
+              </div>
+            </article>
+
+            <article class="bg-surface rounded-md border border-outline-variant overflow-hidden shadow-sm flex flex-col">
+              <img src="../assets/img/mentor/tiya.jpg" alt="Husnul Fatiya" class="w-full h-64 object-cover object-top" loading="lazy">
+              <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-sm text-secondary">Mentor Online</span>
+                <h3 class="font-headline text-title-lg text-on-surface">Husnul Fatiya</h3>
+                <p class="font-body text-body-md text-on-surface-variant">Salah satu mentor online terbaik di Dialogika untuk pelatihan komunikasi digital dan presentasi.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Gallery & Testimonials -->
+      <section id="testimonials" class="bg-surface py-section-md">
+        <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-secondary uppercase tracking-wider">Dokumentasi &amp; Testimoni</span>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-primary">Positive Feedback</h2>
+            <p class="font-body text-body-md text-on-surface-variant max-w-2xl">Momen pelatihan langsung bersama mitra kampus dan korporasi serta ulasan asli dari alumni kelas Dialogika.</p>
+          </div>
+
+          <div class="grid grid-cols-2 lg:grid-cols-4 gap-gutter-md">
+            <img src="../assets/img/portfolio/1.webp" alt="Pelatihan Public Speaking Jogja" class="w-full h-44 object-cover rounded-md border border-outline-variant" loading="lazy">
+            <img src="../assets/img/portfolio/2.webp" alt="Kelas Karyawan In House" class="w-full h-44 object-cover rounded-md border border-outline-variant" loading="lazy">
+            <img src="../assets/img/portfolio/3.webp" alt="Sesi Praktik Presentasi" class="w-full h-44 object-cover rounded-md border border-outline-variant" loading="lazy">
+            <img src="../assets/img/portfolio/4.webp" alt="Workshop Komunikasi Korporasi" class="w-full h-44 object-cover rounded-md border border-outline-variant" loading="lazy">
+          </div>
+
+          <div id="corp-testimonials-grid" class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+            <article class="bg-surface rounded-md border border-outline-variant p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md">
+              <p class="font-body text-body-md text-on-surface-variant text-pretty">“Pembelajarannya fleksibel. Di kelas privat kami bisa menyesuaikan materi sesuai kebutuhan profesional tim dan mentor membimbing dengan tepat.”</p>
+              <div class="flex items-center gap-gutter-md pt-gutter-xs border-t border-outline-variant">
+                <div class="w-10 h-10 rounded-full bg-primary-container text-primary font-headline text-label-lg flex items-center justify-center shrink-0">SV</div>
+                <div>
+                  <p class="font-headline text-title-md text-on-surface">Setyana Vidita</p>
+                  <p class="font-label text-label-sm text-on-surface-variant">Alumni Program Profesional</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="bg-surface rounded-md border border-outline-variant p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md">
+              <p class="font-body text-body-md text-on-surface-variant text-pretty">“Pelatihan public speaking ini mengubah cara saya berkomunikasi. Dulu gugup di depan banyak orang, sekarang jauh lebih percaya diri menyampaikan ide.”</p>
+              <div class="flex items-center gap-gutter-md pt-gutter-xs border-t border-outline-variant">
+                <div class="w-10 h-10 rounded-full bg-primary-container text-primary font-headline text-label-lg flex items-center justify-center shrink-0">KA</div>
+                <div>
+                  <p class="font-headline text-title-md text-on-surface">Kaori Azzahra</p>
+                  <p class="font-label text-label-sm text-on-surface-variant">Alumni Kelas Public Speaking</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="bg-surface rounded-md border border-outline-variant p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md">
+              <p class="font-body text-body-md text-on-surface-variant text-pretty">“Materinya sangat terstruktur dan langsung praktik di setiap sesi. Sangat membantu dalam meningkatkan performa presentasi di tempat kerja.”</p>
+              <div class="flex items-center gap-gutter-md pt-gutter-xs border-t border-outline-variant">
+                <div class="w-10 h-10 rounded-full bg-primary-container text-primary font-headline text-label-lg flex items-center justify-center shrink-0">MJ</div>
+                <div>
+                  <p class="font-headline text-title-md text-on-surface">Miftahul Jannah, S.Pd</p>
+                  <p class="font-label text-label-sm text-on-surface-variant">Alumni Kelas Reguler</p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Free Consultation CTA Banner -->
+      <section id="konsultasi" class="bg-gradient-to-r from-navy-deep to-primary text-on-primary py-section-sm">
+        <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl flex flex-col lg:flex-row items-start lg:items-center justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs max-w-2xl">
+            <span class="font-label text-label-sm text-accent uppercase tracking-wider">Free Consultation</span>
+            <h2 id="corp-cta-title" class="font-headline text-headline-md text-on-primary">Masih bingung menentukan training yang cocok untuk perusahaan Anda?</h2>
+            <p id="corp-cta-desc" class="font-body text-body-md text-primary-container">Diskusikan kebutuhan tim Anda bersama Admin Dialogika untuk mendapatkan rekomendasi silabus dan penawaran terbaik.</p>
+          </div>
+          <a id="corp-cta-btn" href="https://wa.me/6285780007799?text=Halo%20Admin%20Dialogika%2C%20saya%20ingin%20konsultasi%20program%20Corporate%20In%20House%20Training." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-sm px-gutter-lg py-3.5 rounded-full bg-accent text-on-accent font-headline text-label-lg shadow-md hover:bg-accent-hover transition-transform hover:-translate-y-0.5 shrink-0">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+            <span>Whatsapp Admin</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section id="faq" class="bg-surface-container-low py-section-md">
+        <div class="max-w-4xl mx-auto px-gutter-md lg:px-gutter-xl flex flex-col gap-gutter-lg">
+          <div class="text-center flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-secondary uppercase tracking-wider">F.A.Q</span>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-primary">About Training</h2>
+          </div>
+
+          <div id="corp-faq-list" class="flex flex-col gap-gutter-md">
+            <details name="corp-faq" class="group bg-surface rounded-md border border-outline-variant p-gutter-md shadow-sm" open>
+              <summary class="flex items-center justify-between gap-gutter-md cursor-pointer list-none font-headline text-title-md text-on-surface">
+                <span>Apa kami perlu mengambil pelatihan dasar terlebih dahulu?</span>
+                <span class="material-symbols-outlined text-primary transition-transform group-open:rotate-180" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="pt-gutter-md mt-gutter-md border-t border-outline-variant">
+                <p class="font-body text-body-md text-on-surface-variant">Tidak perlu. Materi pelatihan akan disesuaikan dengan level kemampuan komunikasi peserta serta target bisnis perusahaan Anda.</p>
+              </div>
+            </details>
+
+            <details name="corp-faq" class="group bg-surface rounded-md border border-outline-variant p-gutter-md shadow-sm">
+              <summary class="flex items-center justify-between gap-gutter-md cursor-pointer list-none font-headline text-title-md text-on-surface">
+                <span>Bagaimana kami tahu ada peningkatan pada karyawan kami?</span>
+                <span class="material-symbols-outlined text-primary transition-transform group-open:rotate-180" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="pt-gutter-md mt-gutter-md border-t border-outline-variant">
+                <p class="font-body text-body-md text-on-surface-variant">Setiap program dilengkapi sesi praktik terukur, feedback langsung dari trainer, serta evaluasi perkembangan sebelum dan sesudah pelatihan.</p>
+              </div>
+            </details>
+
+            <details name="corp-faq" class="group bg-surface rounded-md border border-outline-variant p-gutter-md shadow-sm">
+              <summary class="flex items-center justify-between gap-gutter-md cursor-pointer list-none font-headline text-title-md text-on-surface">
+                <span>Apakah akomodasi trainer ditanggung oleh perusahaan?</span>
+                <span class="material-symbols-outlined text-primary transition-transform group-open:rotate-180" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="pt-gutter-md mt-gutter-md border-t border-outline-variant">
+                <p class="font-body text-body-md text-on-surface-variant">Untuk pelatihan tatap muka di luar Yogyakarta, detail transportasi dan akomodasi akan dirinci secara transparan dalam penawaran resmi.</p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Shared Deep-Navy Footer -->
+    <footer id="footer" class="bg-navy-deep text-on-navy-deep pt-section-md pb-gutter-xl">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-gutter-xl pb-section-sm border-b border-primary">
+        <div class="lg:col-span-4 flex flex-col gap-gutter-md">
+          <img src="../assets/img/white-logo.webp" alt="Dialogika" class="h-9 w-auto object-contain self-start">
+          <p class="font-body text-body-md text-primary-container">Wadah pengembangan diri membangun aura positif sekaligus meningkatkan kualitas skill, karir hingga level kehidupan Anda.</p>
+          <div class="flex flex-col gap-1 font-body text-body-md text-primary-container">
+            <p class="tabular-nums">Phone: +62 851-6299-2597</p>
+            <p class="tabular-nums">Whatsapp: +62 857-8000-7799</p>
+            <p>Email: admin@dialogika.co</p>
+          </div>
+        </div>
+
+        <div class="lg:col-span-2 flex flex-col gap-gutter-sm">
+          <h3 class="font-headline text-title-md text-on-navy-deep">Corporate Program</h3>
+          <ul class="flex flex-col gap-2 font-body text-body-md text-primary-container">
+            <li><a href="high-impact-presentation.html?slug=leadership-communication" class="hover:text-accent transition-colors">Leadership Communication</a></li>
+            <li><a href="high-impact-presentation.html?slug=sales-pitch-persuasion" class="hover:text-accent transition-colors">Sales Pitch &amp; Persuasion</a></li>
+            <li><a href="high-impact-presentation.html" class="hover:text-accent transition-colors">High Impact Presentation</a></li>
+            <li><a href="../mentor/" class="hover:text-accent transition-colors">Direktori Mentor</a></li>
+          </ul>
+        </div>
+
+        <div class="lg:col-span-3 flex flex-col gap-gutter-sm">
+          <h3 class="font-headline text-title-md text-on-navy-deep">Dokumentasi Kelas</h3>
+          <div class="grid grid-cols-2 gap-2">
+            <img src="../assets/img/portfolio/5.webp" alt="Kelas Offline Dialogika" class="w-full h-16 object-cover rounded-sm" loading="lazy">
+            <img src="../assets/img/portfolio/6.webp" alt="Tips Public Speaking" class="w-full h-16 object-cover rounded-sm" loading="lazy">
+            <img src="../assets/img/portfolio/7.webp" alt="Latihan Berbicara" class="w-full h-16 object-cover rounded-sm" loading="lazy">
+            <img src="../assets/img/portfolio/8.webp" alt="Komunikasi Dunia Kerja" class="w-full h-16 object-cover rounded-sm" loading="lazy">
+          </div>
+        </div>
+
+        <div class="lg:col-span-3 flex flex-col gap-gutter-md">
+          <h3 class="font-headline text-title-md text-on-navy-deep">Payment Method</h3>
+          <div class="flex flex-wrap items-center gap-gutter-sm">
+            <img src="../assets/img/bank.webp" alt="Bank Transfer" class="h-6 w-auto object-contain" loading="lazy">
+            <img src="../assets/img/wallet.webp" alt="E-Wallet" class="h-6 w-auto object-contain" loading="lazy">
+          </div>
+          <div class="border border-primary rounded-sm p-3 text-label-sm text-primary-container">
+            <p class="font-semibold text-on-navy-deep mb-1">Telah Terdaftar Oleh</p>
+            <p class="tabular-nums">AHU-0118640.AH.01.11.TAHUN 2022</p>
+            <p class="tabular-nums">Registrasi: 4022062334106037</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl pt-gutter-lg flex flex-wrap items-center justify-between gap-gutter-md text-label-sm text-primary-container">
+        <p>© Copyright <strong class="text-on-navy-deep">Dialogika</strong> | PT. Dialogika Persona Indonesia</p>
+        <p>Sleman, Yogyakarta — Indonesia</p>
+      </div>
+    </footer>
+
+  </div>
+
+  <script src="assets/js/corporate-cms.js"></script>
+</body>
+</html>
