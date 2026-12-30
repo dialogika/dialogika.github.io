@@ -795,14 +795,7 @@ const mentorData = [
       if (guaranteeSpan && h.guarantee_text) guaranteeSpan.textContent = h.guarantee_text;
     }
 
-    if (Array.isArray(payload.partner_names) && payload.partner_names.length > 0) {
-      const pGrid = document.querySelector(".mr-partner-grid");
-      if (pGrid) {
-        pGrid.innerHTML = payload.partner_names
-          .map((name) => `<div class="mr-partner-item">${escapeHtml(name)}</div>`)
-          .join("");
-      }
-    }
+    // Partner strip is unified with homepage-cms.json (S3-partners) — no separate text list override.
 
     if (payload.achievements && typeof payload.achievements === "object") {
       const a = payload.achievements;
@@ -897,10 +890,52 @@ const mentorData = [
     render();
   };
 
+  function hydrateSharedPartners(partners) {
+    if (!Array.isArray(partners) || !partners.length) return;
+    const track = document.getElementById("mentor-partner-track");
+    if (!track) return;
+    const active = partners.filter((p) => p && p.is_active !== false && p.logo_url);
+    if (!active.length) return;
+
+    function resolveLogo(raw) {
+      const val = String(raw || "").trim();
+      if (/^(https?:\/\/|\/|data:|\.\.\/)/i.test(val)) return val;
+      return "../" + val.replace(/^\/+/, "");
+    }
+
+    function buildSet(isDuplicate) {
+      return (
+        '<div class="mr-partner-set"' +
+        (isDuplicate ? ' aria-hidden="true"' : "") +
+        ">" +
+        active
+          .map(
+            (p) =>
+              '<span class="mr-partner-logo-pill"><img src="' +
+              escapeHtml(resolveLogo(p.logo_url)) +
+              '" alt="' +
+              (isDuplicate ? "" : escapeHtml(p.name || "")) +
+              '" loading="lazy" decoding="async"></span>',
+          )
+          .join("") +
+        "</div>"
+      );
+    }
+
+    track.innerHTML = buildSet(false) + buildSet(true);
+  }
+
   // 1. Instant render from embedded fallback
   render();
 
-  // 2. Hydrate from static mentor-cms.json (published via Mentor Website studio)
+  // 2. Sync Partner Logo Marquee directly from shared homepage-cms.json (single source of truth)
+  fetchWithTimeout("../assets/data/homepage-cms.json", 3500).then((homeData) => {
+    if (homeData && Array.isArray(homeData.partners)) {
+      hydrateSharedPartners(homeData.partners);
+    }
+  });
+
+  // 3. Hydrate from static mentor-cms.json (published via Mentor Website studio)
   //    then overlay live Mentor Management OS data from tim.dialogika.co/api/public/mentors
   fetchWithTimeout("assets/data/mentor-cms.json", 3500).then((staticData) => {
     if (staticData) applyCmsPayload(staticData);

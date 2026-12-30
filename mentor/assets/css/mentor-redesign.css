@@ -465,22 +465,87 @@
   text-align: center;
 }
 
-.mr-partner-grid {
-  width: 100%;
-  display: grid;
-  grid-template-columns: repeat(6, minmax(0, 1fr));
-  gap: 16px;
-  text-align: center;
+@keyframes mr-marquee-left {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
 }
 
-.mr-partner-item {
-  padding: 10px 16px;
-  border-radius: 12px;
-  background: var(--mr-surface-low);
-  font-family: var(--mr-font-display);
-  font-size: 14px;
-  font-weight: 600;
-  color: var(--mr-navy);
+.mr-partner-marquee-wrapper {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  padding: 4px 0;
+}
+
+.mr-partner-fade {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 48px;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.mr-partner-fade-left {
+  left: 0;
+  background: linear-gradient(to right, var(--mr-surface-lowest), transparent);
+}
+
+.mr-partner-fade-right {
+  right: 0;
+  background: linear-gradient(to left, var(--mr-surface-lowest), transparent);
+}
+
+.mr-partner-marquee-track {
+  display: flex;
+  align-items: center;
+  width: max-content;
+  animation: mr-marquee-left 18s linear infinite;
+}
+
+.mr-partner-marquee-wrapper:hover .mr-partner-marquee-track {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mr-partner-marquee-track {
+    animation-duration: 48s;
+  }
+}
+
+.mr-partner-set {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding-right: 20px;
+  flex-shrink: 0;
+}
+
+.mr-partner-logo-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 20px;
+  border-radius: 9999px;
+  background: #ffffff;
+  border: 1px solid rgba(197, 198, 210, 0.7);
+  box-shadow: 0 1px 3px rgba(18, 28, 44, 0.05);
+  flex-shrink: 0;
+  transition: transform 150ms var(--mr-ease), border-color 150ms ease, box-shadow 150ms ease;
+}
+
+.mr-partner-logo-pill:hover {
+  transform: scale(1.05);
+  border-color: rgba(11, 43, 106, 0.4);
+  box-shadow: 0 6px 16px -6px rgba(11, 43, 106, 0.18);
+}
+
+.mr-partner-logo-pill img {
+  height: 28px;
+  width: auto;
+  object-fit: contain;
+  display: block;
+  opacity: 1;
 }
 
 /* ==========================================================================
