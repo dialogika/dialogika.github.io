@@ -1882,9 +1882,10 @@
       toggleWrap.classList.toggle('hidden', category !== 'all');
 
       document.querySelectorAll('.program-card').forEach(card => {
+        const categories = (card.dataset.categories || card.dataset.category || '').split(',').map(s => s.trim()).filter(Boolean);
         const shouldHide = category === 'all'
           ? !(showAllPrograms || card.dataset.featured === 'true')
-          : card.dataset.category !== category;
+          : !categories.includes(category);
         card.classList.toggle('hidden', shouldHide);
         if (!shouldHide) {
           card.classList.add('is-revealed', 'is-reveal-done');
@@ -2306,6 +2307,7 @@
       );
     }
   </script>
+  <script src="assets/js/homepage-cms.js" defer></script>
 </body>
 
 </html>

@@ -1,0 +1,288 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-30T10:25:00.000Z",
+  "site_settings": {
+    "email": "admin@dialogika.co",
+    "wa_number": "6285162992597",
+    "wa_display": "+62 851-6299-2597",
+    "wa_url": "https://wa.me/6285162992597",
+    "alumni_count": "1,000+",
+    "city_count": "6+ Kota",
+    "rating_score": "4.9/5",
+    "review_count": "1,207+ Ulasan Maps",
+    "office_title": "Kantor Dialogika — Sleman, Yogyakarta",
+    "office_address": "Jl. Sumbawa, Purwosari, Sinduadi, Kec. Mlati, Kabupaten Sleman, Daerah Istimewa Yogyakarta 55284",
+    "open_hours": "Selasa, Kamis, Sabtu – Minggu (10.00 – 16.00)",
+    "maps_place_url": "https://www.google.com/maps/search/?api=1&query=Kelas+Public+Speaking+Dialogika+Jalan+Sumbawa+Purwosari+Sinduadi+Sleman+Yogyakarta",
+    "maps_embed_url": "https://maps.google.com/maps?q=-7.752615%2C110.382387&z=16&output=embed",
+    "google_review_url": "https://www.google.com/maps/search/?api=1&query=Kelas+Public+Speaking+Dialogika+Jalan+Sumbawa+Purwosari+Sinduadi+Sleman+Yogyakarta",
+    "socials": [
+      {
+        "platform": "instagram",
+        "label": "Instagram",
+        "url": "https://instagram.com/dialogika.co",
+        "show_in_topbar": true,
+        "show_in_floating": true
+      },
+      {
+        "platform": "whatsapp",
+        "label": "WhatsApp",
+        "url": "https://wa.me/6285162992597",
+        "show_in_topbar": true,
+        "show_in_floating": true
+      },
+      {
+        "platform": "linkedin",
+        "label": "LinkedIn",
+        "url": "https://linkedin.com/company/dialogika",
+        "show_in_topbar": true,
+        "show_in_floating": true
+      },
+      {
+        "platform": "x",
+        "label": "X",
+        "url": "https://x.com/dialogika_co",
+        "show_in_topbar": false,
+        "show_in_floating": true
+      },
+      {
+        "platform": "tiktok",
+        "label": "TikTok",
+        "url": "https://tiktok.com/@dialogika.co",
+        "show_in_topbar": false,
+        "show_in_floating": true
+      }
+    ]
+  },
+  "partners": [
+    {
+      "id": "ugm",
+      "name": "Universitas Gadjah Mada",
+      "logo_url": "assets/img/corporate/ugm.png",
+      "sort_order": 1,
+      "is_active": true
+    },
+    {
+      "id": "ui",
+      "name": "Universitas Indonesia",
+      "logo_url": "assets/img/corporate/ui.png",
+      "sort_order": 2,
+      "is_active": true
+    },
+    {
+      "id": "pertamina-drilling",
+      "name": "Pertamina Drilling",
+      "logo_url": "assets/img/corporate/PertaminaDrilling.png",
+      "sort_order": 3,
+      "is_active": true
+    },
+    {
+      "id": "uad",
+      "name": "Universitas Ahmad Dahlan",
+      "logo_url": "assets/img/corporate/uad.png",
+      "sort_order": 4,
+      "is_active": true
+    },
+    {
+      "id": "amikom",
+      "name": "Amikom Yogyakarta",
+      "logo_url": "assets/img/corporate/amikom.png",
+      "sort_order": 5,
+      "is_active": true
+    },
+    {
+      "id": "mnctv",
+      "name": "MNCTV",
+      "logo_url": "assets/img/corporate/mnc.webp",
+      "sort_order": 6,
+      "is_active": true
+    },
+    {
+      "id": "avo",
+      "name": "AVO Innovation",
+      "logo_url": "assets/img/corporate/avo.webp",
+      "sort_order": 7,
+      "is_active": true
+    }
+  ],
+  "programs": [
+    {
+      "id": "first-class-offline",
+      "source_product_id": "",
+      "title": "First Class — Offline",
+      "categories": ["offline"],
+      "is_featured_home": true,
+      "badge_text": "Best Selling",
+      "meta_line": "Yogyakarta • Tangerang • Surabaya",
+      "short_desc": "Kelas praktek langsung 10x pertemuan di kafe dengan element of surprise & garansi mengulang gratis.",
+      "thumbnail_url": "assets/img/homepage/image_2.webp",
+      "target_url": "program/first-class.html",
+      "cta_label": "Daftar Program",
+      "hover_left": "10x Pertemuan",
+      "hover_right": "Garansi Gratis",
+      "sort_order": 1,
+      "is_active": true
+    },
+    {
+      "id": "basic-class-online",
+      "source_product_id": "",
+      "title": "Basic Class — Online",
+      "categories": ["online"],
+      "is_featured_home": true,
+      "badge_text": "Best Choice",
+      "meta_line": "Online • Diskon • Garansi",
+      "short_desc": "Kelas online interaktif berbasis 100% praktek berbicara dengan umpan balik langsung dari mentor setiap sesi.",
+      "thumbnail_url": "assets/img/homepage/image_3.webp",
+      "target_url": "program/basic-class.html",
+      "cta_label": "Daftar Program",
+      "hover_left": "8x Pertemuan",
+      "hover_right": "Live Interaktif",
+      "sort_order": 2,
+      "is_active": true
+    },
+    {
+      "id": "first-kids",
+      "source_product_id": "",
+      "title": "First Kids & Kids Plus",
+      "categories": ["kids"],
+      "is_featured_home": true,
+      "badge_text": "Kids Program",
+      "meta_line": "Online & Offline • Garansi",
+      "short_desc": "Pelatihan public speaking khusus anak untuk melatih keberanian, artikulasi, dan rasa percaya diri sejak dini.",
+      "thumbnail_url": "assets/img/homepage/image_4.webp",
+      "target_url": "program/first-kids.html",
+      "cta_label": "Daftar Program",
+      "hover_left": "Usia 6–15 Thn",
+      "hover_right": "Fun Learning",
+      "sort_order": 3,
+      "is_active": true
+    },
+    {
+      "id": "first-private",
+      "source_product_id": "",
+      "title": "First Private 1-on-1",
+      "categories": ["offline"],
+      "is_featured_home": false,
+      "badge_text": "Private 1-on-1",
+      "meta_line": "Yogyakarta • Tangsel • Surabaya",
+      "short_desc": "Jadwal fleksibel dan materi khusus sesuai kebutuhan karir, presentasi eksekutif, atau persiapan lomba.",
+      "thumbnail_url": "assets/img/homepage/image_5.webp",
+      "target_url": "program/first-private.html",
+      "cta_label": "Daftar Program",
+      "hover_left": "Jadwal Fleksibel",
+      "hover_right": "Materi Custom",
+      "sort_order": 4,
+      "is_active": true
+    },
+    {
+      "id": "corporate-inhouse",
+      "source_product_id": "",
+      "title": "Corporate In-House",
+      "categories": ["corporate"],
+      "is_featured_home": false,
+      "badge_text": "Corporate",
+      "meta_line": "In-House • Certified • Guarantee",
+      "short_desc": "Pelatihan Effective Communication, Service Excellence, Sales Training, dan Tour Guide untuk tim perusahaan.",
+      "thumbnail_url": "assets/img/homepage/image_6.webp",
+      "target_url": "https://www.dialogika.co/corporate/",
+      "cta_label": "Request Penawaran",
+      "hover_left": "Custom Kurikulum",
+      "hover_right": "Tim Korporasi",
+      "sort_order": 5,
+      "is_active": true
+    },
+    {
+      "id": "basic-play",
+      "source_product_id": "",
+      "title": "Basic Play & Kids Play",
+      "categories": ["online"],
+      "is_featured_home": false,
+      "badge_text": "Komunitas",
+      "meta_line": "Online • Subscribe • Praktik Rutin",
+      "short_desc": "Sesi latihan rutin mingguan untuk menjaga konsistensi berbicara, berpikir kritis, dan memperluas relasi positif.",
+      "thumbnail_url": "assets/img/homepage/image_7.webp",
+      "target_url": "program/basic-play.html",
+      "cta_label": "Gabung Kelas",
+      "hover_left": "Latihan Mingguan",
+      "hover_right": "Komunitas Aktif",
+      "sort_order": 6,
+      "is_active": true
+    }
+  ],
+  "testimonials": [
+    {
+      "id": "fahdina-haqqi",
+      "alumni_name": "Fahdina Haqqi",
+      "program_label": "Alumni First Class — Mentor Kak Fanny",
+      "quote": "Belajar public speaking di Dialogika bukan cuma diajari cara bicara, tapi memahami akar masalah kenapa bicara kita kurang baik. Ini bukan sekadar Speaking Changing, tapi Life Changing.",
+      "is_featured_home": true,
+      "sort_order": 1,
+      "is_active": true,
+      "initials": "FH"
+    },
+    {
+      "id": "nadya-nayla-putri",
+      "alumni_name": "Nadya Nayla Putri",
+      "program_label": "Alumni Kelas Public Speaking",
+      "quote": "Materinya disampaikan sangat jelas dan praktis, langsung bisa dipraktekkan. Mentornya ramah dan positif banget, rasa percaya diri saya meningkat drastis!",
+      "is_featured_home": true,
+      "sort_order": 2,
+      "is_active": true,
+      "initials": "NN"
+    },
+    {
+      "id": "m-fadhil-rahman",
+      "alumni_name": "M. Fadhil Rahman",
+      "program_label": "Alumni Kelas Reguler",
+      "quote": "Satu kelas pesertanya tidak terlalu banyak jadi cocok untuk saya yang introvert. Mentor selalu memberi masukan membangun dan ruang praktek yang aman.",
+      "is_featured_home": true,
+      "sort_order": 3,
+      "is_active": true,
+      "initials": "MF"
+    }
+  ],
+  "mentors": [
+    {
+      "id": "ron-ashrovy",
+      "source_mentor_id": "",
+      "name": "Ron Ashrovy",
+      "role_label": "Founder & CEO",
+      "short_bio": "Inisiator wadah pengembangan diri Dialogika.",
+      "photo_url": "assets/img/team/ron.jpg",
+      "cta_label": "Konsultasi Kelas",
+      "cta_url": "",
+      "location_badge": "Dialogika",
+      "is_featured_home": true,
+      "sort_order": 1,
+      "is_active": true
+    },
+    {
+      "id": "fanny-carolina",
+      "source_mentor_id": "",
+      "name": "Fanny Carolina",
+      "role_label": "Mentor Yogyakarta",
+      "short_bio": "Public Speaker & Coach First Class.",
+      "photo_url": "assets/img/mentor/fanny.jpg",
+      "cta_label": "Lihat First Class",
+      "cta_url": "program/first-class.html",
+      "location_badge": "Yogyakarta",
+      "is_featured_home": true,
+      "sort_order": 2,
+      "is_active": true
+    },
+    {
+      "id": "rio-fariza",
+      "source_mentor_id": "",
+      "name": "Rio Fariza",
+      "role_label": "Mentor Solo",
+      "short_bio": "Trainer Komunikasi & Presentasi Bisnis.",
+      "photo_url": "assets/img/mentor/rio.jpg",
+      "cta_label": "Lihat Kelas Solo",
+      "cta_url": "program/index-solo.html",
+      "location_badge": "Solo",
+      "is_featured_home": true,
+      "sort_order": 3,
+      "is_active": true
+    }
+  ]
+}
