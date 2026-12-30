@@ -733,6 +733,7 @@ a.bg-primary,
   background-image: linear-gradient(180deg, #0163ea 0%, #0b2b6a 100%) !important;
   border-radius: 9999px !important;
   box-shadow: 0 8px 20px rgba(114, 4, 207, 0.38) !important;
+  color: #ffffff !important;
   transition: transform 200ms ease, box-shadow 200ms ease, filter 200ms ease !important;
 }
 button.bg-primary:not(.prog-tab):not([aria-label*="Testimoni"]):not([aria-label*="Program"]):not([aria-label*="Slide"]):hover,
@@ -740,6 +741,7 @@ a.bg-primary:hover,
 [role="button"].bg-primary:hover {
   background-image: linear-gradient(180deg, #0b2b6a 0%, #0163ea 100%) !important;
   box-shadow: 0 10px 26px rgba(114, 4, 207, 0.5) !important;
+  color: #ffffff !important;
 }
 
 /* Yellow / Accent CTA (vertical top #f9c72e -> bottom #f7b12c) with matching soft glow */

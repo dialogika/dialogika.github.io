@@ -606,6 +606,7 @@ const mentorData = [
   const PAGE_SIZE = 8;
   let activeFilter = "all";
   let showAll = false;
+  let activeMentors = Array.isArray(mentorData) ? mentorData.slice() : [];
 
   const gridEl = document.getElementById("mentor-grid");
   const countEl = document.getElementById("mentor-count-label");
@@ -634,7 +635,7 @@ const mentorData = [
 
   function render() {
     const query = (searchInput ? searchInput.value : "").toLowerCase().trim();
-    const filtered = mentorData.filter((m) => {
+    const filtered = activeMentors.filter((m) => {
       if (!m.statusAktif) return false;
       const hay = (m.name + " " + m.city + " " + m.skill + " " + m.role + " " + m.summary).toLowerCase();
       const matchQuery = !query || hay.includes(query);
@@ -659,10 +660,12 @@ const mentorData = [
     gridEl.innerHTML = visibleList
       .map((m) => {
         const meta = escapeHtml(m.skill) + " &bull; " + escapeHtml(m.city);
+        const imgSrc = escapeHtml(m.image || "assets/img/mentor/placeholder.webp");
+        const profileHref = escapeHtml(m.url || "#contact");
         return `
           <article class="mr-mentor-card">
             <div class="mr-card-media">
-              <img src="${escapeHtml(m.image)}" alt="${escapeHtml(m.alt)}" loading="lazy" />
+              <img src="${imgSrc}" alt="${escapeHtml(m.alt || m.name)}" loading="lazy" onerror="this.onerror=null;this.src='assets/img/mentor/placeholder.webp';" />
               <span class="mr-card-badge ${badgeClass(m.mode)}">${escapeHtml(m.badge)}</span>
             </div>
             <div class="mr-card-body">
@@ -670,7 +673,7 @@ const mentorData = [
               <h3 class="mr-card-name">${escapeHtml(m.name)}</h3>
               <p class="mr-card-bio">${escapeHtml(m.summary)}</p>
               <div class="mr-card-footer">
-                <a href="${escapeHtml(m.url)}" class="mr-btn mr-btn-royal mr-btn-full">
+                <a href="${profileHref}" class="mr-btn mr-btn-royal mr-btn-full">
                   Lihat Profil
                 </a>
               </div>
@@ -692,6 +695,105 @@ const mentorData = [
         loadMoreWrap.hidden = true;
       }
     }
+  }
+
+  function applyCmsPayload(payload) {
+    if (!payload || typeof payload !== "object") return;
+
+    if (Array.isArray(payload.mentors) && payload.mentors.length > 0) {
+      activeMentors = payload.mentors;
+      render();
+    }
+
+    if (payload.hero && typeof payload.hero === "object") {
+      const h = payload.hero;
+      const titleEl = document.querySelector(".mr-hero-title");
+      if (titleEl && h.title_prefix) {
+        titleEl.innerHTML =
+          escapeHtml(h.title_prefix) +
+          ' <span class="mr-accent-italic">' +
+          escapeHtml(h.title_accent || "") +
+          "</span>";
+      }
+      const subEl = document.querySelector(".mr-hero-subtitle");
+      if (subEl && h.subtitle) subEl.textContent = h.subtitle;
+
+      const spotLink = document.querySelector(".mr-spotlight-head");
+      if (spotLink && h.spotlight_url) spotLink.setAttribute("href", h.spotlight_url);
+      const spotImg = document.querySelector(".mr-spotlight-avatar");
+      if (spotImg && h.spotlight_photo) spotImg.setAttribute("src", h.spotlight_photo);
+      const spotName = document.querySelector(".mr-spotlight-info h2");
+      if (spotName && h.spotlight_name) spotName.textContent = h.spotlight_name;
+      const spotRole = document.querySelector(".mr-spotlight-info p");
+      if (spotRole && h.spotlight_role) spotRole.textContent = h.spotlight_role;
+
+      const metricVals = document.querySelectorAll(".mr-spotlight-metrics .mr-metric-value");
+      if (metricVals[0] && h.metric_mentors) metricVals[0].textContent = h.metric_mentors;
+      if (metricVals[1] && h.metric_alumni) metricVals[1].textContent = h.metric_alumni;
+      const guaranteeSpan = document.querySelector(".mr-guarantee-bar span:last-child");
+      if (guaranteeSpan && h.guarantee_text) guaranteeSpan.textContent = h.guarantee_text;
+    }
+
+    if (Array.isArray(payload.partner_names) && payload.partner_names.length > 0) {
+      const pGrid = document.querySelector(".mr-partner-grid");
+      if (pGrid) {
+        pGrid.innerHTML = payload.partner_names
+          .map((name) => `<div class="mr-partner-item">${escapeHtml(name)}</div>`)
+          .join("");
+      }
+    }
+
+    if (payload.achievements && typeof payload.achievements === "object") {
+      const a = payload.achievements;
+      const statNums = document.querySelectorAll(".mr-stats-grid .mr-stat-num");
+      if (statNums[0] && a.total_classes) statNums[0].textContent = a.total_classes;
+      if (statNums[1] && a.satisfaction_rate) statNums[1].textContent = a.satisfaction_rate;
+      if (statNums[2] && a.total_alumni) statNums[2].textContent = a.total_alumni;
+      if (statNums[3] && a.active_mentors) statNums[3].textContent = a.active_mentors;
+    }
+
+    if (Array.isArray(payload.faqs) && payload.faqs.length > 0) {
+      const faqList = document.querySelector(".mr-faq-list");
+      if (faqList) {
+        faqList.innerHTML = payload.faqs
+          .map(
+            (faq, idx) => `
+            <details ${idx === 0 ? "open" : ""} class="mr-faq-item">
+              <summary>
+                <span class="mr-faq-q">
+                  <span class="material-symbols-outlined" aria-hidden="true">help</span>
+                  <span>${escapeHtml(faq.question)}</span>
+                </span>
+                <span class="material-symbols-outlined mr-faq-chevron" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="mr-faq-a">${escapeHtml(faq.answer)}</div>
+            </details>
+          `,
+          )
+          .join("");
+      }
+    }
+
+    if (payload.cta_banner && typeof payload.cta_banner === "object") {
+      const c = payload.cta_banner;
+      const ctaTitle = document.querySelector(".mr-cta-copy h2");
+      if (ctaTitle && c.title) ctaTitle.textContent = c.title;
+      const ctaDesc = document.querySelector(".mr-cta-copy p");
+      if (ctaDesc && c.description) ctaDesc.textContent = c.description;
+      const waBtn = document.querySelector(".mr-cta-actions a.mr-btn-accent");
+      if (waBtn && c.wa_url) waBtn.setAttribute("href", c.wa_url);
+    }
+  }
+
+  function fetchWithTimeout(url, ms) {
+    const controller = typeof AbortController !== "undefined" ? new AbortController() : null;
+    const timer = controller ? setTimeout(() => controller.abort(), ms) : null;
+    return fetch(url, { cache: "no-store", signal: controller ? controller.signal : undefined })
+      .then((res) => (res.ok ? res.json() : null))
+      .catch(() => null)
+      .finally(() => {
+        if (timer) clearTimeout(timer);
+      });
   }
 
   document.querySelectorAll(".mr-chip[data-filter]").forEach((btn) => {
@@ -734,5 +836,15 @@ const mentorData = [
     render();
   };
 
+  // 1. Instant render from embedded fallback
   render();
+
+  // 2. Hydrate from static mentor-cms.json (published via Mentor Website studio)
+  //    then overlay live Mentor Management OS data from tim.dialogika.co/api/public/mentors
+  fetchWithTimeout("assets/data/mentor-cms.json", 3500).then((staticData) => {
+    if (staticData) applyCmsPayload(staticData);
+    return fetchWithTimeout("https://tim.dialogika.co/api/public/mentors", 5000);
+  }).then((liveData) => {
+    if (liveData) applyCmsPayload(liveData);
+  });
 })();
