@@ -96,12 +96,12 @@ class Header extends HTMLElement {
     <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
       <div class="offcanvas-header">
         <a href="../index.html">
-          <img src="../assets/img/logo.webp" class="offcanvas-title" id="offcanvasNavbarLabel"/>
+          <img src="https://www.dialogika.co/assets/img/logo.webp" class="offcanvas-title" id="offcanvasNavbarLabel"/>
         </a>
         <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
       </div>
       <div class="offcanvas-body">
-        <a href="#hero"><div class="card"><div class="card-body">Home</div></div></a>
+        <a href="../index.html"><div class="card"><div class="card-body">Home</div></div></a>
         <div class="card">
           <a href="#program-collapse" data-bs-toggle="collapse">
             <div class="card-body d-flex justify-content-between">
@@ -225,7 +225,7 @@ class Footer extends HTMLElement {
     super();
   }
   connectedCallback() {
-    let footerElement = this.querySelector("footer");
+    let footerElement = document.querySelector("footer");
     if (!footerElement) {
       footerElement = document.createElement("footer");
       footerElement.id = "footer";
@@ -257,7 +257,6 @@ class Footer extends HTMLElement {
           <p>Punya pertanyaan mengenai Dialogika?</p>
           <br>
           <p>
-            <!-- TODO: samakan kontak global via site_settings -->
             <strong>Phone:</strong> +62 851-6299-2597<br>
             <strong>Whatsapp: </strong> +62 857-8000-7799<br>
             <strong>Email:</strong> hello@dialogika.co<br>
@@ -314,7 +313,7 @@ class Footer extends HTMLElement {
                 <a href="../program/index-tangsel.html">Bintaro</a>
               </li>
               <li><i class="bx bx-chevron-right"></i>
-                <a href="../program/index-surabaya.html">Surabaya</a>
+                <a href="https://www.dialogika.co/page/kelas-public-speaking-surabaya-new">Surabaya</a>
               </li>
             </ul>
           </div><br>
@@ -382,7 +381,7 @@ class Footer extends HTMLElement {
                 <li class="clearfix">
                   <img loading="lazy" src="https://www.dialogika.co/assets/img/ig/1.jpg" alt="" class="rounded ig-post float-left" style="margin-right: 10px;width: 70px;height: 70px; border-radius: 10px;">
                   <div class="post float-left">
-                    <a target="_blank" rel="noopener noreferrer" href="https://www.instagram.com/p/Claa6CPISTB/">Gambaran kelas praktek public speaking secara offline</a>
+                    <a target="__blank" href="https://www.instagram.com/p/Claa6CPISTB/">Gambaran kelas praktek public speaking secara offline</a>
                     <div class="date"><i class="bx bx-calendar" aria-hidden="true"></i> Nov 26, 2022</div>
                   </div>
                 </li>
@@ -390,7 +389,7 @@ class Footer extends HTMLElement {
                 <li class="clearfix">
                   <img loading="lazy" src="https://www.dialogika.co/assets/img/ig/2.jpg" alt="" class="rounded ig-post float-left" style="margin-right: 10px;width: 70px;height: 70px; border-radius: 10px;">
                   <div class="post float-left">
-                    <a target="_blank" rel="noopener noreferrer" href="https://www.instagram.com/p/CyXfjtkrJe7/">Tips-tips agar di notice dosen didalam kelas dan latihan membangun persona.</a>
+                    <a target="__blank" href="https://www.instagram.com/p/CyXfjtkrJe7/">Tips-tips agar di notice dosen didalam kelas dan latihan membangun persona.</a>
                     <div class="date"><i class="bx bx-calendar" aria-hidden="true"></i> Oct 14, 2023</div>
                   </div>
                 </li>
@@ -398,7 +397,7 @@ class Footer extends HTMLElement {
                 <li class="clearfix">
                   <img loading="lazy" src="https://www.dialogika.co/assets/img/ig/3.jpg" alt="" class="rounded ig-post float-left" style="margin-right: 10px;width: 70px;height: 70px; border-radius: 10px;">
                   <div class="post float-left">
-                    <a target="_blank" rel="noopener noreferrer" href="https://www.instagram.com/p/CzAf73qr2mj/">5 tips jitu atasi otak yang ngeblank saat berbicara di depan umum</a>
+                    <a target="__blank" href="https://www.instagram.com/p/CzAf73qr2mj/">5 tips jitu atasi otak yang ngeblank saat berbicara di depan umum</a>
                     <div class="date"><i class="bx bx-calendar" aria-hidden="true"></i> Oct 30, 2023</div>
                   </div>
                 </li>
@@ -406,7 +405,7 @@ class Footer extends HTMLElement {
                 <li class="clearfix">
                   <img loading="lazy" src="https://i.pinimg.com/736x/c6/f9/78/c6f978feb7a8f99fb4df7753983d7e63.jpg" alt="3 Kemampuan Komunikasi Dalam Dunia Kerja" class="rounded ig-post float-left" style="margin-right: 10px;width: 70px;height: 70px; object-fit: cover; border-radius: 10px;">
                   <div class="post float-left">
-                    <a target="_blank" rel="noopener noreferrer" href="https://www.dialogika.co/blog/3-kemampuan-komunikasi-dalam-dunia-kerja-yang-paling-diperlukan-rugi-kalau-gak-tahu-teori-komunikasi-organisasi">3 Kemampuan Komunikasi Dalam Dunia Kerja yang Paling Diperlukan, Rugi Kalau Gak Tahu!</a>
+                    <a target="__blank" href="https://www.dialogika.co/blog/3-kemampuan-komunikasi-dalam-dunia-kerja-yang-paling-diperlukan-rugi-kalau-gak-tahu-teori-komunikasi-organisasi">3 Kemampuan Komunikasi Dalam Dunia Kerja yang Paling Diperlukan, Rugi Kalau Gak Tahu!</a>
                     <div class="date"><i class="bx bx-calendar" aria-hidden="true"></i> Oct 25, 2026</div>
                   </div>
                 </li>
@@ -471,70 +470,57 @@ class Footer extends HTMLElement {
       <a href="https://www.facebook.com/dialogika.co" class="facebook" target="_blank" rel="noopener noreferrer"><i class="bi bi-facebook"></i></a>
       <a href="https://instagram.com/dialogika.co" class="instagram" target="_blank" rel="noopener noreferrer"><i class="bi bi-instagram"></i></a>
       <a href="https://wa.me/6285162992597" class="google-plus" target="_blank" rel="noopener noreferrer"><i class="bx bxl-whatsapp"></i></a>
-      <a href="https://linkedin.com/company/dialogika" class="linkedin" target="_blank" rel="noopener noreferrer"><i class="bx bxl-linkedin"></i></a>
+      <a href="https://linkedin.com/company/dialogika" class="linkedin" target="_blank" rel="noopener noreferrer"><i class="bx bxl-linkedin"></i></i></a>
     </div>
   </div>
   <!-- End Footer -->
 
     `;
 
-    const subscribeForm = this.querySelector("#subscriptionForm") || document.getElementById("subscriptionForm");
-    const subscribeButton = this.querySelector("#footerSubscribeButton") || document.getElementById("footerSubscribeButton");
-    const emailInput = this.querySelector("#footerEmail") || document.getElementById("footerEmail");
-    const messageElement = this.querySelector("#footerSubscribeMessage") || document.getElementById("footerSubscribeMessage");
+    const subscribeButton = document.getElementById("footerSubscribeButton");
+    if (subscribeButton) {
+      subscribeButton.addEventListener("click", function () {
+        const emailInput = document.getElementById("footerEmail");
+        const messageElement = document.getElementById("footerSubscribeMessage");
+        const email = emailInput ? emailInput.value.trim() : "";
 
-    const handleFooterSubscribe = () => {
-      const email = emailInput ? emailInput.value.trim() : "";
-
-      if (!validateEmail(email)) {
-        if (messageElement) {
-          messageElement.textContent = "Email tidak valid";
-          messageElement.classList.remove("text-success");
-          messageElement.classList.add("text-danger");
-        }
-        return;
-      }
-
-      if (messageElement) {
-        messageElement.textContent = "Menyimpan email...";
-        messageElement.classList.remove("text-danger");
-        messageElement.classList.remove("text-success");
-      }
-
-      saveSubscriptionEmail(email)
-        .then(function () {
+        if (!validateEmail(email)) {
           if (messageElement) {
-            messageElement.textContent = "Berhasil subscribe";
-            messageElement.classList.remove("text-danger");
-            messageElement.classList.add("text-success");
-          }
-          if (emailInput) {
-            emailInput.value = "";
-          }
-        })
-        .catch(function (error) {
-          if (messageElement) {
-            if (error && error.code === "email-exists") {
-              messageElement.textContent = "Email sudah terdaftar";
-              messageElement.classList.remove("text-success");
-              messageElement.classList.add("text-danger");
-              return;
-            }
-            messageElement.textContent = "Terjadi kesalahan saat menyimpan email";
+            messageElement.textContent = "Email tidak valid";
             messageElement.classList.remove("text-success");
             messageElement.classList.add("text-danger");
           }
-        });
-    };
-
-    if (subscribeButton) {
-      subscribeButton.addEventListener("click", handleFooterSubscribe);
-    }
-
-    if (subscribeForm) {
-      subscribeForm.addEventListener("submit", function (e) {
-        e.preventDefault();
-        handleFooterSubscribe();
+        } else {
+          if (messageElement) {
+            messageElement.textContent = "Menyimpan email...";
+            messageElement.classList.remove("text-danger");
+            messageElement.classList.remove("text-success");
+          }
+          saveSubscriptionEmail(email)
+            .then(function () {
+              if (messageElement) {
+                messageElement.textContent = "Berhasil subscribe";
+                messageElement.classList.remove("text-danger");
+                messageElement.classList.add("text-success");
+              }
+              if (emailInput) {
+                emailInput.value = "";
+              }
+            })
+            .catch(function (error) {
+              if (messageElement) {
+                if (error && error.code === "email-exists") {
+                  messageElement.textContent = "Email sudah terdaftar";
+                  messageElement.classList.remove("text-success");
+                  messageElement.classList.add("text-danger");
+                  return;
+                }
+                messageElement.textContent = "Terjadi kesalahan saat menyimpan email";
+                messageElement.classList.remove("text-success");
+                messageElement.classList.add("text-danger");
+              }
+            });
+        }
       });
     }
   }

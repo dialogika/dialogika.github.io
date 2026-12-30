@@ -175,17 +175,16 @@
   /**
    * Initiate glightbox 
    */
-  const glightbox = GLightbox({
-    selector: '.glightbox'
-  });
+  if (typeof GLightbox !== 'undefined') {
+    GLightbox({
+      selector: '.glightbox'
+    });
+    GLightbox({
+      selector: '.galelry-lightbox'
+    });
+  }
 
-  /**
-   * Initiate Gallery Lightbox 
-   */
-  const galelryLightbox = GLightbox({
-    selector: '.galelry-lightbox'
-  });
-
+  if (typeof Swiper !== 'undefined') {
   /**
    * Clients Slider
    */
@@ -437,14 +436,13 @@
     effect: "cards",
     grabCursor: true,
   });
-
-
-  
-
+  }
 
   /**
    * Initiate Pure Counter 
    */
-  new PureCounter();
+  if (typeof PureCounter !== 'undefined') {
+    new PureCounter();
+  }
 
 })()
