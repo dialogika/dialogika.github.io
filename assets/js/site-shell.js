@@ -65,28 +65,38 @@
 
       this.innerHTML = `
     <!-- [G1-topbar | Biru: Global] TOP BAR -->
-    <div data-cms-id="G1-topbar" data-cms-type="global" class="bg-primary text-on-primary border-b border-on-primary/10">
+    <div data-cms-id="G1-topbar" data-cms-type="global" class="bg-surface text-on-surface border-b border-outline-variant">
       <div
-        class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 py-1.5 lg:py-2 flex items-center justify-between gap-2 lg:gap-4 font-body text-label-sm lg:text-body-sm">
-        <div class="flex items-center justify-between lg:justify-start w-full lg:w-auto gap-2 lg:gap-6">
+        class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 py-2 flex items-center justify-between gap-2 lg:gap-4 font-body text-label-sm lg:text-body-sm">
+        <div data-cms-topbar-contacts class="flex items-center justify-between lg:justify-start w-full lg:w-auto gap-3 lg:gap-6">
           <a href="mailto:admin@dialogika.co"
-            class="inline-flex items-center gap-1 lg:gap-1.5 text-primary-container hover:text-accent transition-colors">
-            <span class="material-symbols-outlined text-body-sm lg:text-body-md">mail</span>
+            class="inline-flex items-center gap-1.5 text-on-surface-variant hover:text-primary transition-colors">
+            <span class="material-symbols-outlined text-primary text-body-md">mail</span>
             <span>admin@dialogika.co</span>
           </a>
           <a href="https://wa.me/6285162992597" target="_blank" rel="noopener noreferrer"
-            class="inline-flex items-center gap-1 lg:gap-1.5 text-primary-container hover:text-accent transition-colors">
-            <span class="material-symbols-outlined text-body-sm lg:text-body-md">call</span>
-            <span>+62 851-6299-2597</span>
+            class="inline-flex items-center gap-1.5 text-on-surface-variant hover:text-primary transition-colors">
+            <span class="material-symbols-outlined text-primary text-body-md">smartphone</span>
+            <span>+62 851 6299 2597</span>
           </a>
         </div>
-        <div class="hidden lg:flex items-center gap-4 font-label text-label-sm text-primary-container">
-          <a href="https://instagram.com/dialogika.co" target="_blank" rel="noopener noreferrer"
-            class="hover:text-accent transition-colors">Instagram</a>
-          <a href="https://wa.me/6285162992597" target="_blank" rel="noopener noreferrer"
-            class="hover:text-accent transition-colors">WhatsApp</a>
-          <a href="https://linkedin.com/company/dialogika" target="_blank" rel="noopener noreferrer"
-            class="hover:text-accent transition-colors">LinkedIn</a>
+        <div data-cms-topbar-socials class="hidden lg:flex items-center gap-4 text-primary">
+          <a href="https://x.com/dialogika_co" target="_blank" rel="noopener noreferrer" aria-label="Twitter / X"
+            class="inline-flex items-center justify-center hover:text-secondary transition-colors">
+            <svg viewBox="0 0 24 24" class="w-4 h-4 fill-current" aria-hidden="true"><path d="M22.46 6c-.77.35-1.6.58-2.46.69a4.3 4.3 0 0 0 1.88-2.38 8.59 8.59 0 0 1-2.72 1.04 4.28 4.28 0 0 0-7.29 3.9A12.14 12.14 0 0 1 3.15 4.9a4.28 4.28 0 0 0 1.32 5.71 4.24 4.24 0 0 1-1.94-.54v.05a4.28 4.28 0 0 0 3.43 4.2 4.3 4.3 0 0 1-1.93.07 4.28 4.28 0 0 0 4 2.97A8.58 8.58 0 0 1 2 19.54a12.1 12.1 0 0 0 6.56 1.92c7.88 0 12.2-6.53 12.2-12.2 0-.19 0-.37-.01-.56A8.72 8.72 0 0 0 22.46 6z"/></svg>
+          </a>
+          <a href="https://facebook.com/dialogika.co" target="_blank" rel="noopener noreferrer" aria-label="Facebook"
+            class="inline-flex items-center justify-center hover:text-secondary transition-colors">
+            <svg viewBox="0 0 24 24" class="w-4 h-4 fill-current" aria-hidden="true"><path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.77-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12z"/></svg>
+          </a>
+          <a href="https://instagram.com/dialogika.co" target="_blank" rel="noopener noreferrer" aria-label="Instagram"
+            class="inline-flex items-center justify-center hover:text-secondary transition-colors">
+            <svg viewBox="0 0 24 24" class="w-4 h-4 fill-current" aria-hidden="true"><path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2zm0 2A3.75 3.75 0 0 0 4 7.75v8.5A3.75 3.75 0 0 0 7.75 20h8.5A3.75 3.75 0 0 0 20 16.25v-8.5A3.75 3.75 0 0 0 16.25 4h-8.5zm8.75 1.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/></svg>
+          </a>
+          <a href="https://linkedin.com/company/dialogika" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"
+            class="inline-flex items-center justify-center hover:text-secondary transition-colors">
+            <svg viewBox="0 0 24 24" class="w-4 h-4 fill-current" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+          </a>
         </div>
       </div>
     </div>

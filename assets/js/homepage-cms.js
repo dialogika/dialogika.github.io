@@ -62,26 +62,20 @@
       if (waLink && settings.wa_display) {
         waLink.setAttribute("href", waUrl);
         var waSpan = waLink.querySelector("span:last-child");
-        if (waSpan) waSpan.textContent = settings.wa_display;
+        if (waSpan) waSpan.textContent = settings.wa_display.replace(/-/g, " ");
       }
-      var socialWrap = topbar.querySelector("div > div:last-child");
+      var socialWrap = topbar.querySelector("[data-cms-topbar-socials]");
       if (socialWrap && Array.isArray(settings.socials)) {
-        var topSocials = settings.socials.filter(function (s) {
-          return s && s.show_in_topbar;
+        var urlByPlatform = {};
+        settings.socials.forEach(function (s) {
+          if (s && s.platform && s.url) urlByPlatform[s.platform] = safeUrl(s.url, "#");
         });
-        if (topSocials.length) {
-          socialWrap.innerHTML = topSocials
-            .map(function (s) {
-              return (
-                '<a href="' +
-                escHtml(safeUrl(s.url, "#")) +
-                '" target="_blank" rel="noopener noreferrer" class="hover:text-accent transition-colors">' +
-                escHtml(s.label || s.platform) +
-                "</a>"
-              );
-            })
-            .join("");
-        }
+        var xLink = socialWrap.querySelector('a[aria-label*="Twitter"]');
+        if (xLink && urlByPlatform.x) xLink.setAttribute("href", urlByPlatform.x);
+        var igLink = socialWrap.querySelector('a[aria-label="Instagram"]');
+        if (igLink && urlByPlatform.instagram) igLink.setAttribute("href", urlByPlatform.instagram);
+        var liLink = socialWrap.querySelector('a[aria-label="LinkedIn"]');
+        if (liLink && urlByPlatform.linkedin) liLink.setAttribute("href", urlByPlatform.linkedin);
       }
     }
 
