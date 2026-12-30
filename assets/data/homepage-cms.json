@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-30T10:39:25.553Z",
+  "generated_at": "2026-12-30T10:52:00.841Z",
   "site_settings": {
     "email": "admin@dialogika.co",
     "wa_number": "6285162992597",
@@ -255,20 +255,6 @@
   ],
   "mentors": [
     {
-      "id": "ron-ashrovy",
-      "source_mentor_id": "",
-      "name": "Ron Ashrovy",
-      "role_label": "Founder & CEO",
-      "short_bio": "Inisiator wadah pengembangan diri Dialogika.",
-      "photo_url": "assets/img/team/ron.jpg",
-      "cta_label": "Konsultasi Kelas",
-      "cta_url": "",
-      "location_badge": "Dialogika",
-      "is_featured_home": true,
-      "sort_order": 1,
-      "is_active": true
-    },
-    {
       "id": "fanny-carolina",
       "source_mentor_id": "",
       "name": "Fanny Carolina",
@@ -279,21 +265,35 @@
       "cta_url": "program/first-class.html",
       "location_badge": "Yogyakarta",
       "is_featured_home": true,
-      "sort_order": 2,
+      "sort_order": 1,
       "is_active": true
     },
     {
-      "id": "rio-fariza",
-      "source_mentor_id": "",
-      "name": "Rio Fariza",
-      "role_label": "Mentor Solo",
-      "short_bio": "Trainer Komunikasi & Presentasi Bisnis.",
-      "photo_url": "assets/img/mentor/rio.jpg",
-      "cta_label": "Lihat Kelas Solo",
-      "cta_url": "program/index-solo.html",
-      "location_badge": "Solo",
+      "id": "os-mentor-Naufal Dzaky",
+      "source_mentor_id": "Naufal Dzaky",
+      "name": "Naufal Dzaky",
+      "role_label": "Mentor Dialogika",
+      "short_bio": "Mentor praktisi Public Speaking & Komunikasi Dialogika.",
+      "photo_url": "https://www.dialogika.co/assets/img/mentor/muhammad-naufal-dzaky.webp",
+      "cta_label": "Konsultasi Kelas",
+      "cta_url": "",
+      "location_badge": "Dialogika",
       "is_featured_home": true,
       "sort_order": 3,
+      "is_active": true
+    },
+    {
+      "id": "os-mentor-Husnul Fatiya",
+      "source_mentor_id": "Husnul Fatiya",
+      "name": "Husnul Fatiya",
+      "role_label": "Mentor Dialogika",
+      "short_bio": "Mentor praktisi Public Speaking & Komunikasi Dialogika.",
+      "photo_url": "https://www.dialogika.co/assets/img/mentor/tiya.jpg",
+      "cta_label": "Konsultasi Kelas",
+      "cta_url": "",
+      "location_badge": "Dialogika",
+      "is_featured_home": true,
+      "sort_order": 6,
       "is_active": true
     }
   ]
