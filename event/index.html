@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Event Dialogika — Public Speaking Day &amp; Komunitas</title>
+  <meta name="description" content="Rangkaian acara interaktif dan edukatif dari Dialogika — Webinar Public Speaking gratis, E-Certificate, dan event komunitas Yogyakarta.">
+  <meta property="og:title" content="Event Dialogika — Public Speaking Day &amp; Komunitas">
+  <meta property="og:description" content="Ikuti rangkaian webinar gratis dan acara komunitas dari Dialogika untuk mengasah soft skill, personal branding, dan kesiapan karier.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.dialogika.co/event/">
+  <link rel="icon" href="../assets/img/favicon.webp">
+
+  <!-- Shared dialogika.co Footer CSS (scoped to #footer, zero conflict with Tailwind) -->
+  <link href="../assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="../assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
+  <link href="../assets/css/footer-legacy.css" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'brand-navy': '#0B2B6A',
+            'brand-amber': '#F6B12B',
+            'on-brand-amber': '#281900',
+            'success': '#15803D',
+            'on-success': '#FFFFFF',
+            'light-primary': '#001746',
+            'light-on-primary': '#FFFFFF',
+            'light-primary-container': '#0B2B6A',
+            'light-on-primary-container': '#DAE2FF',
+            'light-secondary': '#7E5700',
+            'light-on-secondary': '#FFFFFF',
+            'light-secondary-container': '#FDB731',
+            'light-on-secondary-container': '#281900',
+            'light-surface': '#FAF8FF',
+            'light-surface-container-lowest': '#FFFFFF',
+            'light-surface-container-low': '#F4F3F9',
+            'light-surface-container': '#EEEDF3',
+            'light-surface-container-high': '#E9E7ED',
+            'light-on-surface': '#1A1B20',
+            'light-on-surface-variant': '#444650',
+            'light-outline': '#757781',
+            'light-outline-variant': '#C5C6D2',
+          },
+          borderRadius: {
+            'sm': '8px',
+            'DEFAULT': '12px',
+            'md': '12px',
+            'lg': '16px',
+            'xl': '24px',
+            'full': '9999px',
+          },
+          spacing: {
+            'gutter-xs': '4px',
+            'gutter-sm': '8px',
+            'gutter-md': '16px',
+            'gutter-lg': '24px',
+            'gutter-xl': '32px',
+            'section-md': '48px',
+            'section-lg': '72px',
+          },
+          fontFamily: {
+            'display': ['"Sora"', 'sans-serif'],
+            'headline': ['"Sora"', 'sans-serif'],
+            'title': ['"DM Sans"', 'sans-serif'],
+            'body': ['"DM Sans"', 'sans-serif'],
+            'label': ['"DM Sans"', 'sans-serif'],
+            'mono': ['"Space Mono"', 'monospace'],
+          },
+          fontSize: {
+            'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-1px', fontWeight: '700' }],
+            'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+            'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+            'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+            'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+            'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+            'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+            'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+            'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+            'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+            'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+            'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+            'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+            'mono-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+          },
+          transitionDuration: {
+            'state-change': '150ms',
+            'surface-enter': '250ms',
+          },
+          transitionTimingFunction: {
+            'state-change': 'ease-out',
+            'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+          },
+        },
+      },
+    };
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Exact dialogika.co Topbar + Header -->
+    <dialogika-header base=".." class="contents"></dialogika-header>
+
+    <main id="top" class="flex-1">
+
+      <!-- Asymmetric Split Hero -->
+      <section class="py-gutter-xl lg:py-section-md px-5 sm:px-gutter-lg lg:px-gutter-xl">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-6 flex flex-col gap-gutter-md lg:gap-gutter-lg">
+            <div class="inline-flex items-center gap-gutter-sm self-start px-3 sm:px-gutter-md py-1.5 rounded-full bg-light-surface-container text-light-primary">
+              <span class="material-symbols-outlined text-title-md text-light-secondary" aria-hidden="true">campaign</span>
+              <span id="event-hero-badge" class="font-body text-label-sm sm:text-label-md">Event Terdekat: Webinar 28.0 • 29 April 2026</span>
+            </div>
+
+            <h1 id="event-hero-title" class="font-headline text-display-lg-mobile lg:text-display-lg text-light-primary text-balance">
+              Dialogika Public Speaking Day
+            </h1>
+
+            <p id="event-hero-subtitle" class="font-body text-body-md lg:text-body-lg text-light-on-surface-variant text-pretty max-w-prose">
+              Rangkaian acara interaktif dan edukatif dari Dialogika untuk membantu generasi muda mengasah soft skill, personal branding, dan kesiapan karier secara nyata.
+            </p>
+
+            <div class="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-gutter-sm sm:gap-gutter-md pt-gutter-xs">
+              <button type="button" onclick="window.openQuickModal('webinar')" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-3.5 rounded-full bg-brand-amber text-on-brand-amber font-body hover:bg-light-secondary-container active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">how_to_reg</span>
+                <span id="event-hero-primary-cta" class="text-label-lg">Daftar Event Gratis</span>
+              </button>
+
+              <a href="#jadwal-event" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-3.5 rounded-full bg-light-primary-container text-light-on-primary-container font-body hover:bg-light-primary active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-amber transition-colors duration-state-change ease-state-change">
+                <span id="event-hero-secondary-cta" class="text-label-lg">Lihat Jadwal Acara</span>
+              </a>
+            </div>
+
+            <!-- Quick Trust Strip -->
+            <div id="event-hero-trust" class="grid grid-cols-3 gap-gutter-sm sm:gap-gutter-md pt-gutter-sm lg:pt-gutter-md">
+              <div class="bg-light-surface-container-low rounded-lg p-3 sm:p-gutter-md">
+                <p class="font-headline text-title-md sm:text-title-lg text-light-primary tabular-nums">FREE</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Akses + E-Certificate</p>
+              </div>
+              <div class="bg-light-surface-container-low rounded-lg p-3 sm:p-gutter-md">
+                <p class="font-headline text-title-md sm:text-title-lg text-light-primary tabular-nums">28+ Seri</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Webinar &amp; Komunitas</p>
+              </div>
+              <div class="bg-light-surface-container-low rounded-lg p-3 sm:p-gutter-md">
+                <p class="font-headline text-title-md sm:text-title-lg text-light-primary tabular-nums">Live Q&amp;A</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Mentor Praktisi</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6 flex justify-center">
+            <div class="bg-light-surface-container-low rounded-xl p-gutter-md lg:p-gutter-lg w-full max-w-lg flex items-center justify-center">
+              <img id="event-hero-img" src="assets/img/Grafis_Web_Dialogika.png" alt="Tampilan Aplikasi dan Event Dialogika" class="w-full h-auto max-h-72 lg:max-h-[520px] object-contain rounded-lg">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Event Schedule & Curriculum Section (Interactive Tabs) -->
+      <section id="jadwal-event" class="py-section-md lg:py-section-lg px-5 sm:px-gutter-lg lg:px-gutter-xl bg-light-surface-container-low">
+        <div class="max-w-7xl mx-auto flex flex-col gap-gutter-lg lg:gap-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md lg:gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-xs sm:gap-gutter-sm">
+              <h2 id="event-schedule-title" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-primary">Event Schedule</h2>
+              <p id="event-schedule-subtitle" class="font-body text-body-md text-light-on-surface-variant max-w-prose">
+                Pilih event yang ingin kamu ikuti untuk melihat jadwal lengkap, narasumber, dan poin pembahasan.
+              </p>
+            </div>
+
+            <div id="event-schedule-tablist" role="tablist" aria-label="Pilih Jadwal Event" class="inline-flex flex-wrap p-1.5 rounded-full bg-light-surface-container-lowest gap-gutter-xs shadow-sm self-start md:self-auto">
+              <button type="button" role="tab" aria-selected="true" class="inline-flex items-center gap-gutter-sm px-gutter-lg py-2.5 rounded-full bg-light-primary-container text-light-on-primary-container font-body">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">videocam</span>
+                <span class="text-label-lg">Webinar 28.0</span>
+              </button>
+            </div>
+          </div>
+
+          <div id="event-schedule-panels">
+            <!-- Hydrated by assets/js/event-cms.js -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Community Video Tour Bento Section -->
+      <section id="video-tour" class="py-section-md lg:py-section-lg px-5 sm:px-gutter-lg lg:px-gutter-xl">
+        <div class="max-w-7xl mx-auto flex flex-col gap-gutter-lg lg:gap-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <h2 id="video-tour-title" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-primary">Take a Video Tour of Our Activity</h2>
+              <p id="video-tour-subtitle" class="font-body text-body-md text-light-on-surface-variant max-w-prose">
+                Melalui tur video ini, kamu dapat melihat langsung bagaimana acara dan kelas komunitas kami berlangsung penuh semangat dan energi.
+              </p>
+            </div>
+            <a href="#daftar-event" class="inline-flex items-center gap-gutter-xs font-body text-label-lg text-light-primary hover:text-light-secondary transition-colors duration-state-change">
+              <span>Ikut Kegiatan Berikutnya</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_outward</span>
+            </a>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-stretch">
+            <!-- Primary Video Card -->
+            <div class="lg:col-span-7 relative rounded-xl overflow-hidden bg-brand-navy group min-h-[260px] sm:min-h-[360px]">
+              <img id="video-tour-thumb" src="assets/img/thumbnail.webp" alt="Video Tour Aktivitas Dialogika" class="w-full h-full object-cover opacity-85 group-hover:scale-105 transition-transform duration-surface-enter">
+              <div class="absolute inset-0 bg-gradient-to-t from-brand-navy/85 via-brand-navy/25 to-transparent flex flex-col justify-between p-gutter-lg">
+                <div class="self-start px-3 py-1 rounded-full bg-light-surface-container-lowest/90 text-light-primary font-mono text-label-sm">
+                  VIDEO TOUR
+                </div>
+                <div class="flex items-end justify-between gap-gutter-md">
+                  <div>
+                    <p id="video-tour-caption" class="font-headline text-title-lg text-light-on-primary">Cuplikan Keseruan Event &amp; Kelas Dialogika</p>
+                    <p class="font-body text-body-sm text-light-on-primary-container">Tonton bagaimana komunitas kami berlatih public speaking bersama.</p>
+                  </div>
+                  <button type="button" onclick="window.openVideoTourModal()" aria-label="Putar Video Tour" class="inline-flex items-center justify-center w-14 h-14 rounded-full bg-brand-amber text-on-brand-amber shadow-lg hover:bg-light-secondary-container active:scale-95 transition-transform shrink-0">
+                    <span class="material-symbols-outlined text-headline-md" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">play_arrow</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Two Secondary Community Cards -->
+            <div id="video-tour-cards" class="lg:col-span-5 grid grid-cols-1 gap-gutter-lg">
+              <article class="bg-light-surface-container-low rounded-xl p-gutter-md flex items-center gap-gutter-md">
+                <img src="assets/img/foto-member-kiri.webp" alt="Komunitas Aktif" class="w-28 h-28 sm:w-32 sm:h-32 object-cover rounded-lg shrink-0" loading="lazy">
+                <div class="flex flex-col gap-gutter-xs">
+                  <h3 class="font-headline text-title-md text-light-primary">Komunitas Aktif &amp; Sesi Praktik</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant">Berinteraksi langsung dengan peserta dari berbagai latar belakang untuk melatih rasa percaya diri dan komunikasi nyata.</p>
+                </div>
+              </article>
+              <article class="bg-light-surface-container-low rounded-xl p-gutter-md flex items-center gap-gutter-md">
+                <img src="assets/img/foto-mentor-kanan.webp" alt="Dibimbing Mentor Praktisi" class="w-28 h-28 sm:w-32 sm:h-32 object-cover rounded-lg shrink-0" loading="lazy">
+                <div class="flex flex-col gap-gutter-xs">
+                  <h3 class="font-headline text-title-md text-light-primary">Dibimbing Mentor Praktisi</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant">Dapatkan umpan balik konkret dan strategi karier yang bisa langsung dipraktikkan bersama mentor berpengalaman.</p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Inline Registration Section -->
+      <section id="daftar-event" class="py-section-md lg:py-section-lg px-5 sm:px-gutter-lg lg:px-gutter-xl bg-light-surface-container-low">
+        <div class="max-w-7xl mx-auto bg-light-surface-container-lowest rounded-xl shadow-md overflow-hidden grid grid-cols-1 lg:grid-cols-12">
+          <!-- Left Navy Panel -->
+          <div class="lg:col-span-5 bg-brand-navy text-light-on-primary p-gutter-lg sm:p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-md">
+              <div id="reg-event-tabs" class="inline-flex flex-wrap p-1 rounded-full bg-light-primary/60 gap-gutter-xs self-start">
+                <button type="button" onclick="window.switchRegEvent('webinar')" class="px-gutter-md py-1.5 rounded-full bg-brand-amber text-on-brand-amber font-body text-label-md">Webinar 28.0</button>
+                <button type="button" onclick="window.switchRegEvent('senam')" class="px-gutter-md py-1.5 rounded-full text-light-on-primary-container hover:text-light-on-primary font-body text-label-md">Senam Scrollback</button>
+              </div>
+
+              <h2 id="reg-title" class="font-headline text-headline-lg-mobile text-light-on-primary">
+                Register for Webinar 28.0 Now
+              </h2>
+              <p id="reg-desc" class="font-body text-body-md text-light-on-primary-container">
+                Lengkapi formulir singkat di samping untuk mendapatkan akses Zoom Meeting dan undangan grup WhatsApp peserta.
+              </p>
+            </div>
+
+            <img id="reg-banner-img" src="assets/img/event-form-banner.webp" alt="Banner Pendaftaran Event Dialogika" class="w-full h-52 sm:h-56 object-cover rounded-lg">
+
+            <div class="grid grid-cols-2 gap-gutter-md pt-gutter-sm border-t border-light-on-primary-container/20">
+              <div>
+                <p class="font-body text-label-sm text-light-on-primary-container">Call Us</p>
+                <p id="reg-contact-phone" class="font-mono text-mono-md text-light-on-primary">+62 851 6299 2597</p>
+              </div>
+              <div>
+                <p class="font-body text-label-sm text-light-on-primary-container">Email Us</p>
+                <p id="reg-contact-email" class="font-body text-body-sm text-light-on-primary">hello@dialogika.co</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Registration Form -->
+          <div class="lg:col-span-7 p-gutter-lg sm:p-gutter-xl">
+            <form id="inline-reg-form" onsubmit="window.handleFormSubmit(event)" class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="font-body text-label-md text-light-on-surface">Nama Lengkap *</span>
+                <input id="reg-input-name" type="text" required placeholder="Isi nama lengkap Anda" class="w-full px-gutter-md py-3 rounded-md bg-light-surface-container-low border border-light-outline-variant text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-2 focus:ring-light-primary-container/20 focus:outline-none">
+              </label>
+
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="font-body text-label-md text-light-on-surface">Nomor WhatsApp *</span>
+                <div class="relative flex items-center">
+                  <span class="font-mono text-body-sm text-light-on-surface-variant absolute left-3 pointer-events-none">+62</span>
+                  <input id="reg-input-wa" type="tel" required inputmode="numeric" placeholder="812 3456 7890" class="w-full pl-12 pr-gutter-md py-3 rounded-md bg-light-surface-container-low border border-light-outline-variant text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-2 focus:ring-light-primary-container/20 focus:outline-none">
+                </div>
+              </label>
+
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="font-body text-label-md text-light-on-surface">Domisili Saat Ini *</span>
+                <input id="reg-input-domisili" type="text" required placeholder="Contoh: Yogyakarta / Jakarta" class="w-full px-gutter-md py-3 rounded-md bg-light-surface-container-low border border-light-outline-variant text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-2 focus:ring-light-primary-container/20 focus:outline-none">
+              </label>
+
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="font-body text-label-md text-light-on-surface">Profesi *</span>
+                <select id="reg-input-profesi" required class="w-full px-gutter-md py-3 rounded-md bg-light-surface-container-low border border-light-outline-variant text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-2 focus:ring-light-primary-container/20 focus:outline-none">
+                  <option value="">Pilih Profesi</option>
+                  <option>University Student</option>
+                  <option>Freshgraduate</option>
+                  <option>Jobseeker</option>
+                  <option>Employee</option>
+                  <option>High School</option>
+                  <option>Other</option>
+                </select>
+              </label>
+
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="font-body text-label-md text-light-on-surface">Pernah ikut program Dialogika? *</span>
+                <select id="reg-input-pernah" required class="w-full px-gutter-md py-3 rounded-md bg-light-surface-container-low border border-light-outline-variant text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-2 focus:ring-light-primary-container/20 focus:outline-none">
+                  <option value="">Pilih Pilihan</option>
+                  <option>YA</option>
+                  <option>TIDAK</option>
+                </select>
+              </label>
+
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="font-body text-label-md text-light-on-surface">Sumber Informasi *</span>
+                <input id="reg-input-sumber" type="text" required placeholder="Instagram / TikTok / Teman" class="w-full px-gutter-md py-3 rounded-md bg-light-surface-container-low border border-light-outline-variant text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-2 focus:ring-light-primary-container/20 focus:outline-none">
+              </label>
+
+              <label id="oncam-field" class="sm:col-span-2 flex flex-col gap-gutter-xs">
+                <span class="font-body text-label-md text-light-on-surface">Komitmen Oncam Saat Acara *</span>
+                <input id="reg-input-oncam" type="text" placeholder="Ketik: Saya Bersedia Oncam Selama Zoom Meeting" class="w-full px-gutter-md py-3 rounded-md bg-light-surface-container-low border border-light-outline-variant text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-2 focus:ring-light-primary-container/20 focus:outline-none">
+              </label>
+
+              <div class="sm:col-span-2 flex flex-col gap-gutter-sm pt-gutter-sm">
+                <button id="inline-reg-submit" type="submit" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-3.5 rounded-full bg-brand-amber text-on-brand-amber font-body hover:bg-light-secondary-container active:scale-95 transition-colors duration-state-change">
+                  <span class="text-label-lg">Daftar &amp; Gabung Grup WhatsApp</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </button>
+                <p class="font-body text-body-sm text-light-on-surface-variant text-center">
+                  Butuh alur pendaftaran 2 langkah yang lebih fokus? <a href="daftar.html" class="text-light-primary font-semibold underline">Buka halaman Alur Pendaftaran</a>.
+                </p>
+              </div>
+            </form>
+
+            <!-- Success State -->
+            <div id="inline-reg-success" hidden class="bg-light-surface-container-low rounded-xl p-gutter-xl text-center flex flex-col items-center gap-gutter-md">
+              <span class="material-symbols-outlined text-display-lg text-success" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">check_circle</span>
+              <h3 class="font-headline text-headline-md text-light-primary">Data Berhasil Diunggah!</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant max-w-md">
+                Terima kasih telah mendaftar. Silakan gabung ke grup WhatsApp peserta untuk mendapatkan link Zoom dan pengingat jadwal.
+              </p>
+              <div class="flex flex-wrap items-center justify-center gap-gutter-sm">
+                <button type="button" onclick="window.resetInlineForm()" class="px-gutter-lg py-3 rounded-full bg-light-surface-container text-light-primary font-body text-label-md">
+                  Daftar Event Lain
+                </button>
+                <a id="inline-reg-wa-link" href="https://chat.whatsapp.com/J8X5GfRM3VV5pXniG4YMvJ" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-sm px-gutter-xl py-3 rounded-full bg-brand-amber text-on-brand-amber font-body">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+                  <span class="text-label-lg">Gabung Grup WhatsApp</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Shared dialogika.co Footer -->
+    <main-footer data-cms-id="S12-footer" data-cms-type="static"></main-footer>
+
+  </div>
+
+  <!-- Quick Register Modal -->
+  <dialog id="quick-register-modal" class="rounded-xl bg-light-surface-container-lowest text-light-on-surface p-gutter-lg sm:p-gutter-xl max-w-lg w-[92vw] shadow-xl backdrop:bg-light-primary/60">
+    <div class="flex items-start justify-between gap-gutter-md mb-gutter-md">
+      <div>
+        <h2 class="font-headline text-title-lg text-light-primary">Pendaftaran Cepat Event</h2>
+        <p class="font-body text-body-sm text-light-on-surface-variant">Amankan kursi gratis dan dapatkan link grup WhatsApp.</p>
+      </div>
+      <button type="button" onclick="document.getElementById('quick-register-modal').close()" aria-label="Tutup dialog" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container text-light-on-surface">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+      </button>
+    </div>
+    <form onsubmit="window.handleQuickModalSubmit(event)" class="flex flex-col gap-gutter-md">
+      <label class="flex flex-col gap-gutter-xs">
+        <span class="font-body text-label-md text-light-on-surface">Pilih Event</span>
+        <select id="modal-event-select" class="w-full px-gutter-md py-2.5 rounded-md bg-light-surface-container-low border border-light-outline-variant text-light-on-surface font-body text-body-md">
+          <option value="webinar">Webinar 28.0 — Cara LinkedIn Dilirik HRD</option>
+          <option value="senam">Senam Scrollback 2025 — Kantor Dialogika</option>
+        </select>
+      </label>
+      <label class="flex flex-col gap-gutter-xs">
+        <span class="font-body text-label-md text-light-on-surface">Nama Lengkap</span>
+        <input id="modal-reg-name" type="text" required placeholder="Nama lengkap Anda" class="w-full px-gutter-md py-2.5 rounded-md bg-light-surface-container-low border border-light-outline-variant text-light-on-surface font-body text-body-md">
+      </label>
+      <label class="flex flex-col gap-gutter-xs">
+        <span class="font-body text-label-md text-light-on-surface">Nomor WhatsApp</span>
+        <input id="modal-reg-wa" type="tel" required placeholder="+62 812 3456 7890" class="w-full px-gutter-md py-2.5 rounded-md bg-light-surface-container-low border border-light-outline-variant text-light-on-surface font-body text-body-md">
+      </label>
+      <div class="flex items-center justify-end gap-gutter-sm pt-gutter-sm">
+        <button type="button" onclick="document.getElementById('quick-register-modal').close()" class="px-gutter-lg py-2.5 rounded-full bg-light-surface-container text-light-primary font-body">
+          <span class="text-label-lg">Batal</span>
+        </button>
+        <button type="submit" class="px-gutter-lg py-2.5 rounded-full bg-brand-amber text-on-brand-amber font-body">
+          <span class="text-label-lg">Lanjut Daftar</span>
+        </button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- Video Tour Modal -->
+  <dialog id="video-tour-modal" class="rounded-xl bg-light-on-surface text-light-on-primary p-3 sm:p-4 max-w-3xl w-[94vw] shadow-2xl backdrop:bg-light-primary/70">
+    <div class="flex items-center justify-between gap-gutter-md pb-2">
+      <span class="font-headline text-title-md text-light-on-primary">Video Tour Dialogika</span>
+      <button type="button" onclick="window.closeVideoTourModal()" aria-label="Tutup video" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-white/15 text-white hover:bg-white/25">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+      </button>
+    </div>
+    <div class="aspect-video w-full rounded-lg overflow-hidden bg-black">
+      <iframe id="video-tour-iframe" class="w-full h-full" src="" title="Video Tour Dialogika" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    </div>
+  </dialog>
+
+  <script src="../assets/js/site-shell.js" defer></script>
+  <script src="../assets/js/headerfooter.js" defer></script>
+  <script src="assets/js/event-cms.js" defer></script>
+</body>
+</html>

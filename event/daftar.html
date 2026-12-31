@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alur Pendaftaran Event — Dialogika</title>
+  <meta name="description" content="Selesaikan 2 langkah singkat untuk mengamankan kursi Event Dialogika, mendapatkan link Zoom Meeting, dan bergabung ke grup WhatsApp peserta.">
+  <link rel="icon" href="../assets/img/favicon.webp">
+
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'brand-navy': '#0B2B6A',
+            'brand-amber': '#F6B12B',
+            'on-brand-amber': '#281900',
+            'success': '#15803D',
+            'on-success': '#FFFFFF',
+            'light-primary': '#001746',
+            'light-on-primary': '#FFFFFF',
+            'light-primary-container': '#0B2B6A',
+            'light-on-primary-container': '#DAE2FF',
+            'light-secondary': '#7E5700',
+            'light-secondary-container': '#FDB731',
+            'light-surface': '#FAF8FF',
+            'light-surface-container-lowest': '#FFFFFF',
+            'light-surface-container-low': '#F4F3F9',
+            'light-surface-container': '#EEEDF3',
+            'light-surface-container-high': '#E9E7ED',
+            'light-on-surface': '#1A1B20',
+            'light-on-surface-variant': '#444650',
+            'light-outline-variant': '#C5C6D2',
+          },
+          borderRadius: {
+            'sm': '8px',
+            'DEFAULT': '12px',
+            'md': '12px',
+            'lg': '16px',
+            'xl': '24px',
+            'full': '9999px',
+          },
+          spacing: {
+            'gutter-xs': '4px',
+            'gutter-sm': '8px',
+            'gutter-md': '16px',
+            'gutter-lg': '24px',
+            'gutter-xl': '32px',
+            'section-md': '48px',
+          },
+          fontFamily: {
+            'headline': ['"Sora"', 'sans-serif'],
+            'body': ['"DM Sans"', 'sans-serif'],
+            'mono': ['"Space Mono"', 'monospace'],
+          },
+          fontSize: {
+            'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-1px', fontWeight: '700' }],
+            'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+            'title-lg': ['20px', { lineHeight: '28px', fontWeight: '600' }],
+            'title-md': ['16px', { lineHeight: '24px', fontWeight: '700' }],
+            'body-md': ['15px', { lineHeight: '24px', fontWeight: '400' }],
+            'body-sm': ['13px', { lineHeight: '20px', fontWeight: '400' }],
+            'label-lg': ['15px', { lineHeight: '20px', fontWeight: '600' }],
+            'label-md': ['13px', { lineHeight: '18px', fontWeight: '600' }],
+            'label-sm': ['12px', { lineHeight: '16px', fontWeight: '600' }],
+          },
+        },
+      },
+    };
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Focused Task Flow Header -->
+    <header class="bg-light-surface-container-lowest border-b border-light-outline-variant/40 px-5 sm:px-gutter-xl py-gutter-md">
+      <div class="max-w-5xl mx-auto flex items-center justify-between gap-gutter-md">
+        <a href="index.html" class="inline-flex items-center gap-gutter-xs text-light-primary hover:text-light-secondary transition-colors">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_back</span>
+          <span class="font-body text-label-md sm:text-label-lg">Kembali ke Halaman Event</span>
+        </a>
+        <img src="../assets/img/logo.webp" alt="Dialogika" class="h-7 sm:h-8 w-auto object-contain">
+      </div>
+    </header>
+
+    <main class="flex-1 py-gutter-lg sm:py-section-md px-5 sm:px-gutter-xl flex items-center justify-center">
+      <div class="max-w-4xl w-full bg-light-surface-container-lowest rounded-xl shadow-lg overflow-hidden grid grid-cols-1 md:grid-cols-12">
+
+        <!-- Left Step Summary -->
+        <aside class="md:col-span-5 bg-brand-navy text-light-on-primary p-gutter-lg sm:p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-md">
+            <span class="font-mono text-label-sm text-brand-amber">PENDAFTARAN CEPAT</span>
+            <h1 class="font-headline text-headline-md text-light-on-primary">
+              Amankan Kursi Event Dialogika
+            </h1>
+            <p class="font-body text-body-sm text-light-on-primary-container">
+              Selesaikan 2 langkah singkat untuk mendapatkan link Zoom Meeting dan bergabung ke grup WhatsApp peserta.
+            </p>
+          </div>
+
+          <!-- Step Indicator -->
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <span id="step-dot-1" class="w-7 h-7 rounded-full bg-brand-amber text-on-brand-amber font-mono text-label-sm flex items-center justify-center font-bold">1</span>
+              <span class="font-body text-label-md text-light-on-primary">Pilih Event &amp; Data Diri</span>
+            </div>
+            <div class="flex items-center gap-gutter-sm">
+              <span id="step-dot-2" class="w-7 h-7 rounded-full bg-light-primary/60 text-light-on-primary-container font-mono text-label-sm flex items-center justify-center">2</span>
+              <span class="font-body text-label-md text-light-on-primary-container">Gabung Grup WhatsApp</span>
+            </div>
+          </div>
+
+          <img id="flow-banner-img" src="assets/img/event-form-banner.webp" alt="Event Dialogika" class="w-full h-44 object-cover rounded-lg">
+        </aside>
+
+        <!-- Right Interactive Form Steps -->
+        <section class="md:col-span-7 p-gutter-lg sm:p-gutter-xl flex flex-col justify-center">
+          <!-- Step 1 -->
+          <div id="flow-step-1" class="flex flex-col gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-mono text-label-sm text-light-secondary">LANGKAH 1 DARI 2</span>
+              <h2 class="font-headline text-title-lg text-light-primary">Pilih Event &amp; Isi Data Diri</h2>
+            </div>
+
+            <div id="flow-event-cards" class="grid grid-cols-2 gap-gutter-sm">
+              <button type="button" onclick="window.pickFlowEvent('webinar')" class="p-gutter-md rounded-lg bg-light-primary-container text-light-on-primary-container text-left flex flex-col gap-1">
+                <span class="font-headline text-label-lg">Webinar 28.0</span>
+                <span class="font-mono text-label-sm">29 Apr • Zoom</span>
+              </button>
+              <button type="button" onclick="window.pickFlowEvent('senam')" class="p-gutter-md rounded-lg bg-light-surface-container text-light-on-surface text-left flex flex-col gap-1">
+                <span class="font-headline text-label-lg">Senam 2025</span>
+                <span class="font-mono text-label-sm">25 Mei • Jogja</span>
+              </button>
+            </div>
+
+            <form onsubmit="window.handleFlowSubmit(event)" class="flex flex-col gap-gutter-md">
+              <label class="flex flex-col gap-1">
+                <span class="font-body text-label-md text-light-on-surface">Nama Lengkap *</span>
+                <input id="flow-input-name" type="text" required placeholder="Contoh: Rania Putri" class="w-full px-gutter-md py-2.5 rounded-md bg-light-surface-container-low border border-light-outline-variant text-body-md">
+              </label>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm">
+                <label class="flex flex-col gap-1">
+                  <span class="font-body text-label-md text-light-on-surface">Nomor WhatsApp *</span>
+                  <input id="flow-input-wa" type="tel" required placeholder="+62 812 3456 7890" class="w-full px-gutter-md py-2.5 rounded-md bg-light-surface-container-low border border-light-outline-variant text-body-md">
+                </label>
+                <label class="flex flex-col gap-1">
+                  <span class="font-body text-label-md text-light-on-surface">Domisili *</span>
+                  <input id="flow-input-domisili" type="text" required placeholder="Yogyakarta" class="w-full px-gutter-md py-2.5 rounded-md bg-light-surface-container-low border border-light-outline-variant text-body-md">
+                </label>
+              </div>
+
+              <label class="flex flex-col gap-1">
+                <span class="font-body text-label-md text-light-on-surface">Profesi *</span>
+                <select id="flow-input-profesi" required class="w-full px-gutter-md py-2.5 rounded-md bg-light-surface-container-low border border-light-outline-variant text-body-md">
+                  <option value="">Pilih Profesi</option>
+                  <option>University Student</option>
+                  <option>Freshgraduate</option>
+                  <option>Jobseeker</option>
+                  <option>Employee</option>
+                  <option>High School</option>
+                  <option>Other</option>
+                </select>
+              </label>
+
+              <button id="flow-submit-btn" type="submit" class="w-full py-3 rounded-full bg-brand-amber text-on-brand-amber font-body hover:bg-light-secondary-container transition-colors">
+                <span class="text-label-lg">Konfirmasi Pendaftaran</span>
+              </button>
+            </form>
+          </div>
+
+          <!-- Step 2: WhatsApp Confirmation -->
+          <div id="flow-step-2" hidden class="flex flex-col items-center text-center gap-gutter-md py-gutter-lg">
+            <span class="material-symbols-outlined text-display-lg text-success" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">check_circle</span>
+            <h2 class="font-headline text-headline-md text-light-primary">Pendaftaran Berhasil!</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant">
+              Kursi kamu sudah tercatat. Klik tombol di bawah untuk langsung masuk ke Grup WhatsApp peserta agar tidak ketinggalan link Zoom dan E-Certificate.
+            </p>
+            <div class="flex flex-wrap items-center justify-center gap-gutter-sm pt-gutter-sm">
+              <button type="button" onclick="window.goToStep1()" class="px-gutter-lg py-3 rounded-full bg-light-surface-container text-light-primary font-body">
+                <span class="text-label-lg">Daftar Event Lain</span>
+              </button>
+              <a id="flow-wa-link" href="https://chat.whatsapp.com/J8X5GfRM3VV5pXniG4YMvJ" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-sm px-gutter-xl py-3 rounded-full bg-brand-amber text-on-brand-amber font-body">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+                <span class="text-label-lg">Gabung Grup WhatsApp</span>
+              </a>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </main>
+
+  </div>
+
+  <script src="assets/js/event-cms.js" defer></script>
+</body>
+</html>

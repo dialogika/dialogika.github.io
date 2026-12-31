@@ -1,0 +1,147 @@
+{
+  "auto_sync_os": true,
+  "hero": {
+    "badge": "Event Terdekat: Webinar 28.0 • 29 April 2026",
+    "title": "Dialogika Public Speaking Day",
+    "subtitle": "Rangkaian acara interaktif dan edukatif dari Dialogika untuk membantu generasi muda mengasah soft skill, personal branding, dan kesiapan karier secara nyata.",
+    "primary_cta_label": "Daftar Event Gratis",
+    "secondary_cta_label": "Lihat Jadwal Acara",
+    "hero_image": "assets/img/Grafis_Web_Dialogika.png",
+    "trust_items": [
+      { "value": "FREE", "label": "Akses + E-Certificate" },
+      { "value": "28+ Seri", "label": "Webinar & Komunitas" },
+      { "value": "Live Q&A", "label": "Mentor Praktisi" }
+    ]
+  },
+  "schedule_header": {
+    "title": "Event Schedule",
+    "subtitle": "Pilih event yang ingin kamu ikuti untuk melihat jadwal lengkap, narasumber, dan poin pembahasan."
+  },
+  "events": [
+    {
+      "id": "webinar",
+      "tab_label": "Webinar 28.0",
+      "short_label": "Webinar 28.0",
+      "short_meta": "29 Apr • Zoom",
+      "icon": "videocam",
+      "badge_entry": "FREE ENTRY",
+      "badge_code": "WEBINAR 28.0",
+      "title": "Cara LinkedIn Kamu Dilirik HRD: Strategi Optimasi Profil untuk Menarik Rekruter",
+      "description": "Pelajari strategi mengoptimasi profil LinkedIn agar lebih dilirik HRD dan rekruter, mulai dari headline hingga personal branding.",
+      "date_time": "Rabu, 29 April 2026 • 19.30 - 20.30",
+      "location_label": "Platform",
+      "location_value": "Via Zoom Meeting (Wajib Oncam)",
+      "speaker_label": "Narasumber",
+      "speaker_value": "Waode Zalfa (Mentor Dialogika)",
+      "extra_label": "Host",
+      "extra_value": "Shaira (Content Creator Intern)",
+      "audience": "Audiens: Fresh graduate, mahasiswa semester 6–8, career switcher, & umum.",
+      "cta_label": "Daftar Webinar 28.0",
+      "form_title": "Register for Webinar 28.0 Now",
+      "form_desc": "Lengkapi formulir singkat di samping untuk mendapatkan akses Zoom Meeting dan undangan grup WhatsApp peserta.",
+      "poster_url": "assets/img/Webinar28.0.png",
+      "banner_url": "assets/img/event-form-banner.webp",
+      "gallery": [
+        "assets/img/webinar1-3.jpg",
+        "assets/img/webinar2-1.jpg"
+      ],
+      "whatsapp_group_url": "https://chat.whatsapp.com/J8X5GfRM3VV5pXniG4YMvJ",
+      "require_oncam": true,
+      "takeaways_title": "Poin-poin Pembahasan Webinar",
+      "takeaways": [
+        {
+          "icon": "search",
+          "title": "Cara HRD Menilai Kandidat",
+          "description": "Memahami bagaimana rekruter mencari dan menyaring kandidat di LinkedIn."
+        },
+        {
+          "icon": "error_outline",
+          "title": "Kesalahan Umum di LinkedIn",
+          "description": "Mengenali kesalahan profil dan konten yang menghambat peluang karier."
+        },
+        {
+          "icon": "edit_note",
+          "title": "Headline & Summary Menjual",
+          "description": "Merancang headline dan ringkasan diri yang singkat, jelas, dan profesional."
+        },
+        {
+          "icon": "hub",
+          "title": "Visibility & #OpenToWork",
+          "description": "Strategi memperluas koneksi dan membangun personal branding yang konsisten."
+        }
+      ],
+      "is_active": true,
+      "is_webinar_os": true
+    },
+    {
+      "id": "senam",
+      "tab_label": "Senam Scrollback 2025",
+      "short_label": "Senam 2025",
+      "short_meta": "25 Mei • Jogja",
+      "icon": "directions_run",
+      "badge_entry": "FREE ENTRY",
+      "badge_code": "KOMUNITAS OFFLINE",
+      "title": "Senam SCROLLBACK 2025: Senam Cegah Rebahan, Mulai Bergerak",
+      "description": "Ruang temu komunitas yang ringan, sehat, dan penuh energi positif bersama teman-teman Dialogika di Yogyakarta.",
+      "date_time": "Minggu, 25 Mei 2025 • 07.00 - 09.00 WIB",
+      "location_label": "Lokasi",
+      "location_value": "Kantor Dialogika (Yogyakarta)",
+      "speaker_label": "Format",
+      "speaker_value": "Senam Bersama & Networking",
+      "extra_label": "HTM",
+      "extra_value": "FREE",
+      "audience": "Audiens: Mahasiswa, pekerja muda, komunitas Yogyakarta, & umum.",
+      "cta_label": "Daftar Senam Scrollback",
+      "form_title": "Register for Event Scrollback 2025 Now",
+      "form_desc": "Daftarkan dirimu sekarang untuk bergabung bersama komunitas sehat & positif Dialogika di Yogyakarta.",
+      "poster_url": "assets/img/senam1-1.jpg",
+      "banner_url": "assets/img/senam3-3.jpg",
+      "gallery": [
+        "assets/img/senam1-2.jpg",
+        "assets/img/senam2-1.jpg"
+      ],
+      "whatsapp_group_url": "https://chat.whatsapp.com/GEH72ZRx03r2Rpk8906l2L",
+      "require_oncam": false,
+      "takeaways_title": "Tentang Senam SCROLLBACK",
+      "takeaways": [
+        {
+          "icon": "self_improvement",
+          "title": "Apa Itu SCROLLBACK?",
+          "description": "Gerakan komunitas untuk menciptakan momen jeda yang ringan, menyenangkan, dan membebaskan dari rutinitas layar."
+        },
+        {
+          "icon": "groups",
+          "title": "Tujuan SCROLLBACK",
+          "description": "Membangun interaksi nyata, memperluas koneksi sosial secara langsung, dan menciptakan ruang aman berenergi positif."
+        }
+      ],
+      "is_active": true,
+      "is_webinar_os": false
+    }
+  ],
+  "video_tour": {
+    "title": "Take a Video Tour of Our Activity",
+    "subtitle": "Melalui tur video ini, kamu dapat melihat langsung bagaimana acara dan kelas komunitas kami berlangsung penuh semangat dan energi.",
+    "cta_label": "Ikut Kegiatan Berikutnya",
+    "youtube_url": "https://www.youtube.com/watch?v=MLd8EniprNI",
+    "thumbnail_url": "assets/img/thumbnail.webp",
+    "video_caption": "Cuplikan Keseruan Event & Kelas Dialogika",
+    "cards": [
+      {
+        "title": "Komunitas Aktif & Sesi Praktik",
+        "description": "Berinteraksi langsung dengan peserta dari berbagai latar belakang untuk melatih rasa percaya diri dan komunikasi nyata.",
+        "image_url": "assets/img/foto-member-kiri.webp"
+      },
+      {
+        "title": "Dibimbing Mentor Praktisi",
+        "description": "Dapatkan umpan balik konkret dan strategi karier yang bisa langsung dipraktikkan bersama mentor berpengalaman.",
+        "image_url": "assets/img/foto-mentor-kanan.webp"
+      }
+    ]
+  },
+  "contact": {
+    "phone_display": "+62 851 6299 2597",
+    "phone_raw": "+6285162992597",
+    "email": "hello@dialogika.co"
+  }
+}
