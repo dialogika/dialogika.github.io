@@ -321,6 +321,12 @@
     })
     .catch(function () {});
 
+  window.__dialogikaCmsPreviewApply = function (corpData) {
+    if (!corpData || typeof corpData !== "object") return;
+    hydrateCorporateIndex(corpData);
+    hydrateCorporateDetail(corpData);
+  };
+
   // Hydrate corporate CMS data
   fetch("assets/data/corporate-cms.json", { cache: "no-store" })
     .then(function (r) {
@@ -330,6 +336,9 @@
       if (!corpData) return;
       hydrateCorporateIndex(corpData);
       hydrateCorporateDetail(corpData);
+      if (typeof window.__dialogikaCmsPreviewRefresh === "function") {
+        window.__dialogikaCmsPreviewRefresh();
+      }
     })
     .catch(function () {});
 })();

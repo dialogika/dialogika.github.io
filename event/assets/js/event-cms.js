@@ -706,12 +706,21 @@
     if (dot2) dot2.className = "w-7 h-7 rounded-full bg-light-primary/60 text-light-on-primary-container font-mono text-label-sm flex items-center justify-center";
   };
 
+  window.__dialogikaCmsPreviewApply = function (cmsData) {
+    if (!cmsData || typeof cmsData !== "object") return;
+    state.cms = cmsData;
+    renderAll();
+  };
+
   async function init() {
     try {
       var res = await fetch("assets/data/event-cms.json", { cache: "no-store" });
       if (res.ok) {
         state.cms = await res.json();
         renderAll();
+        if (typeof window.__dialogikaCmsPreviewRefresh === "function") {
+          window.__dialogikaCmsPreviewRefresh();
+        }
       }
     } catch {
       // keep static fallback markup
