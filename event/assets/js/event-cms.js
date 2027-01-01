@@ -22,6 +22,86 @@
     });
   }
 
+  function renderRichDescription(raw) {
+    var str = String(raw == null ? "" : raw).trim();
+    if (!str) return "";
+    // If Quill/rich-text HTML is present, sanitize & render clean readable paragraphs
+    if (/<[a-z][\s\S]*>/i.test(str) && typeof DOMParser !== "undefined") {
+      try {
+        var doc = new DOMParser().parseFromString(str, "text/html");
+        var blocks = [];
+        var allowedInline = { STRONG: "strong", B: "strong", EM: "em", I: "em", BR: "br", A: "a" };
+
+        function serializeInline(node) {
+          if (node.nodeType === 3) return esc(node.nodeValue || "");
+          if (node.nodeType !== 1) return "";
+          var tag = node.tagName.toUpperCase();
+          if (tag === "BR") return "<br>";
+          var inner = "";
+          for (var c = 0; c < node.childNodes.length; c++) {
+            inner += serializeInline(node.childNodes[c]);
+          }
+          if (tag === "A") {
+            var href = String(node.getAttribute("href") || "").trim();
+            if (/^https?:\/\//i.test(href)) {
+              return '<a href="' + esc(href) + '" target="_blank" rel="noopener noreferrer" class="text-primary underline hover:text-secondary">' + inner + "</a>";
+            }
+            return inner;
+          }
+          if (allowedInline[tag]) {
+            var outTag = allowedInline[tag];
+            return "<" + outTag + ">" + inner + "</" + outTag + ">";
+          }
+          return inner;
+        }
+
+        function walk(parent) {
+          for (var i = 0; i < parent.childNodes.length; i++) {
+            var child = parent.childNodes[i];
+            if (child.nodeType === 3) {
+              var txt = (child.nodeValue || "").trim();
+              if (txt) blocks.push("<p>" + esc(txt) + "</p>");
+            } else if (child.nodeType === 1) {
+              var t = child.tagName.toUpperCase();
+              if (t === "SCRIPT" || t === "STYLE") continue;
+              if (t === "UL" || t === "OL") {
+                var items = [];
+                var lis = child.querySelectorAll("li");
+                for (var j = 0; j < lis.length; j++) {
+                  var liHtml = serializeInline(lis[j]).trim();
+                  if (liHtml) items.push("<li>" + liHtml + "</li>");
+                }
+                if (items.length) {
+                  var listTag = t === "OL" ? "ol" : "ul";
+                  var listCls = t === "OL" ? "list-decimal pl-5 space-y-1" : "list-disc pl-5 space-y-1";
+                  blocks.push('<' + listTag + ' class="' + listCls + '">' + items.join("") + "</" + listTag + ">");
+                }
+              } else if (t === "P" || t === "DIV" || /^H[1-6]$/.test(t)) {
+                var html = serializeInline(child).replace(/^(?:<br\s*\/?>|\s)+|(?:<br\s*\/?>|\s)+$/gi, "");
+                if (html) blocks.push("<p>" + html + "</p>");
+              } else {
+                var inlineHtml = serializeInline(child).trim();
+                if (inlineHtml) blocks.push("<p>" + inlineHtml + "</p>");
+              }
+            }
+          }
+        }
+
+        walk(doc.body);
+        if (blocks.length) return blocks.join("");
+      } catch {
+        // fallback below
+      }
+    }
+    return str
+      .split(/\n{2,}/)
+      .map(function (para) {
+        return "<p>" + esc(para.trim()).replace(/\n/g, "<br>") + "</p>";
+      })
+      .filter(Boolean)
+      .join("");
+  }
+
   function resolveAsset(raw) {
     var val = String(raw || "").trim();
     if (!val) return "";
@@ -126,10 +206,10 @@
           (active ? "0" : "-1") +
           '" onclick="window.switchEventTab(\'' +
           esc(ev.id) +
-          '\')" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md sm:px-gutter-lg py-2.5 rounded-full font-body transition-colors duration-state-change ease-state-change ' +
+          '\')" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md sm:px-gutter-lg py-2.5 rounded-full font-label transition-colors cursor-pointer ' +
           (active
-            ? "bg-light-primary-container text-light-on-primary-container"
-            : "text-light-on-surface-variant hover:text-light-primary") +
+            ? "bg-primary text-on-primary shadow-sm"
+            : "text-on-surface-variant hover:text-primary") +
           '">' +
           '<span class="material-symbols-outlined text-title-md" aria-hidden="true">' +
           esc(ev.icon || "event") +
@@ -224,9 +304,9 @@
           '<h3 class="font-headline text-headline-md text-light-primary text-balance">' +
           esc(ev.title) +
           "</h3>" +
-          '<p class="font-body text-body-md text-light-on-surface-variant text-pretty">' +
-          esc(ev.description) +
-          "</p>" +
+          '<div class="font-body text-body-md text-light-on-surface-variant text-pretty space-y-2.5 leading-relaxed">' +
+          renderRichDescription(ev.description) +
+          "</div>" +
           "</div>" +
           '<div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md bg-light-surface-container-low rounded-lg p-gutter-md">' +
           '<div class="flex items-start gap-gutter-sm">' +
@@ -270,13 +350,13 @@
           '<div class="flex flex-wrap items-center gap-gutter-sm">' +
           '<a href="daftar.html?event=' +
           encodeURIComponent(ev.id) +
-          '" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-3 rounded-full bg-light-surface-container text-light-primary font-body text-label-md hover:bg-light-surface-container-high transition-colors">' +
+          '" class="inline-flex items-center justify-center gap-gutter-xs px-5 py-2.5 rounded-full bg-surface border border-outline-variant text-primary font-label text-label-md shadow-sm hover:bg-primary hover:text-on-primary transition-colors cursor-pointer">' +
           "<span>Alur Cepat</span>" +
           "</a>" +
           '<button type="button" onclick="window.selectEventAndScroll(\'' +
           esc(ev.id) +
-          '\')" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-3 rounded-full bg-brand-amber text-on-brand-amber font-body hover:bg-light-secondary-container active:scale-95 transition-colors duration-state-change">' +
-          '<span class="text-label-lg">' +
+          '\')" class="inline-flex items-center justify-center gap-2 px-6 py-2.5 rounded-full bg-primary text-on-primary font-label text-label-md lg:text-label-lg shadow-sm hover:bg-secondary active:scale-[0.98] transition-all cursor-pointer">' +
+          "<span>" +
           esc(ev.cta_label || "Daftar Sekarang") +
           "</span>" +
           '<span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>' +

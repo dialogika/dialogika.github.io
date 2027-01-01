@@ -13,6 +13,23 @@
       theme: {
         extend: {
           colors: {
+            'surface': '#FFFFFF',
+            'surface-container-low': '#F1F7FD',
+            'surface-container': '#EFF5FF',
+            'surface-container-high': '#E5EFFC',
+            'surface-dark': '#0B2B6A',
+            'on-surface': '#151E2F',
+            'on-surface-variant': '#444650',
+            'primary': '#0B2B6A',
+            'on-primary': '#FFFFFF',
+            'primary-container': '#DAE2FF',
+            'on-primary-container': '#001848',
+            'secondary': '#0F61A8',
+            'on-secondary': '#FFFFFF',
+            'secondary-container': '#D3E4FF',
+            'accent': '#F6B12B',
+            'on-accent': '#281900',
+            'outline-variant': '#DAE2FA',
             'brand-navy': '#0B2B6A',
             'brand-amber': '#F6B12B',
             'on-brand-amber': '#281900',
@@ -52,6 +69,7 @@
           fontFamily: {
             'headline': ['"Sora"', 'sans-serif'],
             'body': ['"DM Sans"', 'sans-serif'],
+            'label': ['"DM Sans"', 'sans-serif'],
             'mono': ['"Space Mono"', 'monospace'],
           },
           fontSize: {
@@ -175,8 +193,8 @@
                 </select>
               </label>
 
-              <button id="flow-submit-btn" type="submit" class="w-full py-3 rounded-full bg-brand-amber text-on-brand-amber font-body hover:bg-light-secondary-container transition-colors">
-                <span class="text-label-lg">Konfirmasi Pendaftaran</span>
+              <button id="flow-submit-btn" type="submit" class="w-full py-3 rounded-full bg-primary text-on-primary font-label text-label-md lg:text-label-lg shadow-sm hover:bg-secondary active:scale-[0.98] transition-all cursor-pointer">
+                <span>Konfirmasi Pendaftaran</span>
               </button>
             </form>
           </div>
@@ -189,12 +207,12 @@
               Kursi kamu sudah tercatat. Klik tombol di bawah untuk langsung masuk ke Grup WhatsApp peserta agar tidak ketinggalan link Zoom dan E-Certificate.
             </p>
             <div class="flex flex-wrap items-center justify-center gap-gutter-sm pt-gutter-sm">
-              <button type="button" onclick="window.goToStep1()" class="px-gutter-lg py-3 rounded-full bg-light-surface-container text-light-primary font-body">
-                <span class="text-label-lg">Daftar Event Lain</span>
+              <button type="button" onclick="window.goToStep1()" class="px-5 py-2.5 rounded-full bg-surface border border-outline-variant text-primary font-label text-label-md shadow-sm hover:bg-primary hover:text-on-primary transition-colors cursor-pointer">
+                <span>Daftar Event Lain</span>
               </button>
-              <a id="flow-wa-link" href="https://chat.whatsapp.com/J8X5GfRM3VV5pXniG4YMvJ" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-sm px-gutter-xl py-3 rounded-full bg-brand-amber text-on-brand-amber font-body">
+              <a id="flow-wa-link" href="https://chat.whatsapp.com/J8X5GfRM3VV5pXniG4YMvJ" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-6 py-2.5 rounded-full bg-primary text-on-primary font-label text-label-md lg:text-label-lg shadow-sm hover:bg-secondary transition-colors cursor-pointer">
                 <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
-                <span class="text-label-lg">Gabung Grup WhatsApp</span>
+                <span>Gabung Grup WhatsApp</span>
               </a>
             </div>
           </div>

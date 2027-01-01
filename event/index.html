@@ -22,6 +22,25 @@
       theme: {
         extend: {
           colors: {
+            /* Exact dialogika.co global tokens (used by <dialogika-header> & buttons) */
+            'surface': '#FFFFFF',
+            'surface-container-low': '#F1F7FD',
+            'surface-container': '#EFF5FF',
+            'surface-container-high': '#E5EFFC',
+            'surface-dark': '#0B2B6A',
+            'on-surface': '#151E2F',
+            'on-surface-variant': '#444650',
+            'primary': '#0B2B6A',
+            'on-primary': '#FFFFFF',
+            'primary-container': '#DAE2FF',
+            'on-primary-container': '#001848',
+            'secondary': '#0F61A8',
+            'on-secondary': '#FFFFFF',
+            'secondary-container': '#D3E4FF',
+            'accent': '#F6B12B',
+            'on-accent': '#281900',
+            'outline-variant': '#DAE2FA',
+            /* Event page tokens */
             'brand-navy': '#0B2B6A',
             'brand-amber': '#F6B12B',
             'on-brand-amber': '#281900',
@@ -108,6 +127,10 @@
       box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
     }
     [hidden] { display: none !important; }
+    dialogika-header > div:first-child,
+    dialogika-header header {
+      background-color: #FFFFFF !important;
+    }
   </style>
 </head>
 <body class="bg-light-surface text-light-on-surface font-body antialiased">
@@ -136,13 +159,13 @@
             </p>
 
             <div class="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-gutter-sm sm:gap-gutter-md pt-gutter-xs">
-              <button type="button" onclick="window.openQuickModal('webinar')" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-3.5 rounded-full bg-brand-amber text-on-brand-amber font-body hover:bg-light-secondary-container active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change ease-state-change">
+              <button type="button" onclick="window.openQuickModal('webinar')" class="inline-flex items-center justify-center gap-2 px-5 lg:px-6 py-3 lg:py-3.5 rounded-full bg-primary text-on-primary font-label text-label-md lg:text-label-lg shadow-sm hover:bg-secondary active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-all cursor-pointer">
                 <span class="material-symbols-outlined text-title-md" aria-hidden="true">how_to_reg</span>
-                <span id="event-hero-primary-cta" class="text-label-lg">Daftar Event Gratis</span>
+                <span id="event-hero-primary-cta">Daftar Event Gratis</span>
               </button>
 
-              <a href="#jadwal-event" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-3.5 rounded-full bg-light-primary-container text-light-on-primary-container font-body hover:bg-light-primary active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-amber transition-colors duration-state-change ease-state-change">
-                <span id="event-hero-secondary-cta" class="text-label-lg">Lihat Jadwal Acara</span>
+              <a href="#jadwal-event" class="inline-flex items-center justify-center gap-2 px-5 lg:px-6 py-3 lg:py-3.5 rounded-full bg-surface border border-outline-variant text-primary font-label text-label-md lg:text-label-lg shadow-sm hover:bg-primary hover:text-on-primary active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent transition-colors cursor-pointer">
+                <span id="event-hero-secondary-cta">Lihat Jadwal Acara</span>
               </a>
             </div>
 
@@ -340,12 +363,12 @@
               </label>
 
               <div class="sm:col-span-2 flex flex-col gap-gutter-sm pt-gutter-sm">
-                <button id="inline-reg-submit" type="submit" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-3.5 rounded-full bg-brand-amber text-on-brand-amber font-body hover:bg-light-secondary-container active:scale-95 transition-colors duration-state-change">
-                  <span class="text-label-lg">Daftar &amp; Gabung Grup WhatsApp</span>
+                <button id="inline-reg-submit" type="submit" class="w-full inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-primary text-on-primary font-label text-label-md lg:text-label-lg shadow-sm hover:bg-secondary active:scale-[0.98] transition-all cursor-pointer">
+                  <span>Daftar &amp; Gabung Grup WhatsApp</span>
                   <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
                 </button>
                 <p class="font-body text-body-sm text-light-on-surface-variant text-center">
-                  Butuh alur pendaftaran 2 langkah yang lebih fokus? <a href="daftar.html" class="text-light-primary font-semibold underline">Buka halaman Alur Pendaftaran</a>.
+                  Butuh alur pendaftaran 2 langkah yang lebih fokus? <a href="daftar.html" class="text-primary font-semibold underline hover:text-secondary">Buka halaman Alur Pendaftaran</a>.
                 </p>
               </div>
             </form>
@@ -358,12 +381,12 @@
                 Terima kasih telah mendaftar. Silakan gabung ke grup WhatsApp peserta untuk mendapatkan link Zoom dan pengingat jadwal.
               </p>
               <div class="flex flex-wrap items-center justify-center gap-gutter-sm">
-                <button type="button" onclick="window.resetInlineForm()" class="px-gutter-lg py-3 rounded-full bg-light-surface-container text-light-primary font-body text-label-md">
+                <button type="button" onclick="window.resetInlineForm()" class="px-5 py-2.5 rounded-full bg-surface border border-outline-variant text-primary font-label text-label-md shadow-sm hover:bg-primary hover:text-on-primary transition-colors cursor-pointer">
                   Daftar Event Lain
                 </button>
-                <a id="inline-reg-wa-link" href="https://chat.whatsapp.com/J8X5GfRM3VV5pXniG4YMvJ" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-sm px-gutter-xl py-3 rounded-full bg-brand-amber text-on-brand-amber font-body">
+                <a id="inline-reg-wa-link" href="https://chat.whatsapp.com/J8X5GfRM3VV5pXniG4YMvJ" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-6 py-2.5 rounded-full bg-primary text-on-primary font-label text-label-md lg:text-label-lg shadow-sm hover:bg-secondary transition-colors cursor-pointer">
                   <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
-                  <span class="text-label-lg">Gabung Grup WhatsApp</span>
+                  <span>Gabung Grup WhatsApp</span>
                 </a>
               </div>
             </div>
@@ -406,11 +429,11 @@
         <input id="modal-reg-wa" type="tel" required placeholder="+62 812 3456 7890" class="w-full px-gutter-md py-2.5 rounded-md bg-light-surface-container-low border border-light-outline-variant text-light-on-surface font-body text-body-md">
       </label>
       <div class="flex items-center justify-end gap-gutter-sm pt-gutter-sm">
-        <button type="button" onclick="document.getElementById('quick-register-modal').close()" class="px-gutter-lg py-2.5 rounded-full bg-light-surface-container text-light-primary font-body">
-          <span class="text-label-lg">Batal</span>
+        <button type="button" onclick="document.getElementById('quick-register-modal').close()" class="px-5 py-2.5 rounded-full bg-surface border border-outline-variant text-primary font-label text-label-md shadow-sm hover:bg-primary hover:text-on-primary transition-colors cursor-pointer">
+          <span>Batal</span>
         </button>
-        <button type="submit" class="px-gutter-lg py-2.5 rounded-full bg-brand-amber text-on-brand-amber font-body">
-          <span class="text-label-lg">Lanjut Daftar</span>
+        <button type="submit" class="px-5 py-2.5 rounded-full bg-primary text-on-primary font-label text-label-md shadow-sm hover:bg-secondary transition-colors cursor-pointer">
+          <span>Lanjut Daftar</span>
         </button>
       </div>
     </form>
